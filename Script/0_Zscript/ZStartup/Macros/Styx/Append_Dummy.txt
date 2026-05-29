@@ -1,0 +1,16 @@
+//ZBRUSH MACRO - Recorded in ZBrush version 2022
+
+
+[ISubPalette,"ZPlugin:Append_Dummy"]
+
+[
+
+IButton,"ZPlugin:Append_Dummy:Append_Dummy","Append_Dummy",
+
+[IShowActions,0]
+[IConfig,2022]
+
+[IPress,Tool:SubTool:Append]
+[IPress,PopUp:Cone3D]
+[IKeyPress,SHIFT,[IPress,Tool:SubTool:SelectDown]]
+]

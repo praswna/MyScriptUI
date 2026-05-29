@@ -1,0 +1,11 @@
+1.02
+-Fixed a bug that prevented modifiers like bend or twist to work 
+when they were placed after TurboSmooth Pro in the stack
+
+1.01
+-Added a visualize edge creases mode
+-Fixed a bug that caused faces set invisible to be displayed after they have been subdivided
+-Fixed a typo in the UI, "Linear" instead of "Liniar"
+
+1.0 
+- Initial release

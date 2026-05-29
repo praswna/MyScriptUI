@@ -1,0 +1,4 @@
+$.boxsize
+
+$.size
+$.scale 

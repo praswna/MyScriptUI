@@ -1,0 +1,95 @@
+﻿//ZBRUSH MACRO - Recorded in ZBrush version 4.6
+//Created by Daniel Molnar
+//Contact me: kmolnardaniel@gmail.com
+//www.artstation.com/artist/kmdan
+
+[ISubPalette,"ZPlugin:Styx"]
+[ISubPalette,"ZPlugin:Styx:ImportExport"]
+
+[IButton,"ZPlugin:Styx:ImportExport:ImpSeg","Import obj",
+[IShowActions,0]
+[IConfig,4.73]
+[IShowActions,0]
+[IConfig,4.6]
+
+//Marcus renaming solution
+[RoutineDef,NameSubTool,
+[If,[MemGetSize,SubT_Namer],[MemDelete,SubT_Namer]]//make sure this memory block isn't around
+[MemCreate,SubT_Namer,16]//create memblock
+[VarSet,newS,[MemWriteString,SubT_Namer," ",0,0]]//write empty string
+[MemResize,SubT_Namer,newS]//resize memblock
+[MemSaveToFile,SubT_Namer,#newName]//save to file
+[MemDelete,SubT_Namer]//delete memblcok
+,newName]//end routine
+
+
+
+
+
+[VarSet,newFile,"Segmentation"]
+[VarSet,groupName,""]
+[VarSet, currCurPos,0] //where is the cursor in the memory block
+[VarSet, lineNumber,0] //the number of lines in the file
+[VarSet, lineContent,""]
+[MemCreateFromFile, myTempData, "C:\temp\exported.OBJ"]
+
+//Szuri, hogy a 500000-nel kisebb fileokat scanneli csak nevre
+[If, [MemGetSize, myTempData]<3900000,
+	
+	
+	[Loop, [MemGetSize, myTempData],
+		[MemReadString, myTempData, lineContent, currCurPos, 1]
+		//[Note,lineContent]
+		[VarSet, currCurPos, currCurPos+[StrLength,lineContent]+1]
+		//[Note, currCurPos]
+		[VarSet, lineNumber, lineNumber+1]
+		//[Note, lineNumber]
+		
+		[VarSet, hit, [StrFind, "g ", lineContent]]
+		[If, hit==0,
+			[VarSet,groupName, [StrExtract, lineContent, 2, [StrLength,lineContent]-1]]
+			[VarSet,newFile,groupName]
+			[LoopExit]
+		]
+		[If, currCurPos+5>[MemGetSize, myTempData] ,
+			[LoopExit]
+		]
+	]	
+
+
+	
+
+, //Else sima import
+	
+	[VarSet,newFile, [StrMerge, "exported", [SubToolGetActiveIndex]]]
+	
+
+]
+[MemDelete, myTempData]
+
+[Loop,[StrLength,newFile],
+	[If, [StrFind,"|", newFile]>-1, 
+		[VarSet, newFile, [StrExtract,newFile, [StrFind,"|", newFile]+1, [StrLength, newFile]-1]] 
+	, //else
+	[LoopExit]
+	]	
+
+]
+
+		
+//Import obj
+[FileNameSetNext,"C:\temp\exported.OBJ"][IPress,Tool:Import]
+
+//Renaming
+[VarSet,newFile,[StrMerge,newFile, ".dat"]]
+[RoutineCall,NameSubTool,newFile]
+[FileNameSetNext,#newFile]
+[IPress,Tool:Import] 
+[FileDelete,newFile]
+
+
+
+
+
+
+]

@@ -1,0 +1,23 @@
+//ZBRUSH MACRO - Recorded in ZBrush version 2021
+
+[ISubPalette,"ZPlugin:Vcol_Displace"]
+
+[IButton,"ZPlugin:Vcol_Displace:Disp","Displace Masking Inflat Automation",
+
+[IShowActions,0]
+[IConfig,2021]
+
+[IPress,Tool:Masking:Mask By Intensity]
+
+
+[ISet,Tool:Deformation:Inflate,-1]
+
+[IPress,Tool:Masking:Inverse]
+
+
+[ISet,Tool:Deformation:Inflate,1]
+
+[IPress,Tool:Masking:Clear]
+
+
+]

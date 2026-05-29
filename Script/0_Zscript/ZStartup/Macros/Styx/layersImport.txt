@@ -1,0 +1,343 @@
+//ZBRUSH MACRO - Recorded in ZBrush version 4.6
+//Created by Daniel Molnar
+//Contact me: kmolnardaniel@gmail.com
+//www.artstation.com/artist/kmdan
+
+
+
+
+[VarDef, dllPath," "]		// Where is my DLL?
+[VarDef, dllVersion, 0]		// Version of DLL.
+[VarDef, Zvers, 0]		// Version of ZBrush.
+[VarDef, isMac,0]			// Are we on a Mac or PC?
+[VarDef, err,0]				// Standard error.
+
+[VarDef,fle,""]
+[VarDef,layerPath,""]
+[VarDef,numberOfLayers,0]
+[VarDef,tmpLyScrPos,0]
+[VarDef,layerTotal,0]
+
+[VarDef,exportPath,""]
+[VarDef,ext,""]
+[VarDef,goZFile,0]
+[VarDef,toolNameFile,""]
+[VarDef,tmpSubD,0]
+[VarDef,maxSubD,0]
+[VarDef,subDVerts(36),0]
+
+
+
+/************************************************/
+/********Routine to Check that DLL exists********/
+/************************************************/
+// Checks ZBrush and DLL used for file utilities.
+[RoutineDef, CheckSystem,	
+	//check ZBrush version
+	[VarSet,Zvers,[ZBrushInfo,0]]
+	
+	[If,[Val,Zvers*10] >= 40,,		
+		[Note,"\Cff9923  Plugin\Cffffff is not designed for this version of \Cff9923ZBrush\Cffffff.",,3,4737096,,300]
+		[Exit]
+	]	
+	[VarSet,isMac, [ZBrushInfo,6]]	//check Mac or PC
+	// Make sure we have the dll and set its path
+	[If,isMac,
+			[Note,"\Cff9923Note :\Cc0c0c0 The \Cff9923Plugin \CffffffDLL\Cc0c0c0 is not yet implemented for MacOSX."]
+			[Exit]				
+		,		//else WIN
+		[If,[ZBrushInfo,16]==64,
+			[VarSet,dllPath,"ImportLayersData\LayerToolsDLL64.dll"]		
+			,//else 32bit
+			[VarSet,dllPath,"ImportLayersData\LayerToolsDLL32.dll"]			
+		]
+	]
+	[If, [FileExists, [Var,dllPath]],
+//		//check that correct version
+		[VarSet, dllVersion, [FileExecute, [Var,dllPath], Version]]
+		[If, [Val,dllVersion] >= 1.0,//dll version
+			//OK
+			,//else earlier version			
+			[Note,"\Cff9923Note :\Cc0c0c0 The \Cff9923Plugin \CffffffDLL\Cc0c0c0 is an earlier version which does not support this plugin.  Please install correct version."]
+			[Exit]
+		]			
+	, // else no DLL.
+		[Note,"\Cff9923Note :\Cc0c0c0 The \Cff9923Plugin \CffffffDLL\Cc0c0c0 could not be found at the correct location.  Please re-install the plugin, making sure the relevant files and folders are in the \CffffffZStartup/ZPlugs\Cc0c0c0 folder."]
+		[Exit]
+	]	
+]//end routine
+
+[RoutineDef,CheckState,//check for mesh
+	[If,([IExists,Tool:Geometry:SDiv])&&([IExists,Tool:Geometry:Divide]),	
+		[If,[IsEnabled,Transform:Edit],
+			[If,[IGet,Transform:Edit],,
+			[Note,"\Cff9923No Mesh in Edit mode",,2,4737096]
+			[Exit]
+			]
+			,		
+			[Note,"\Cff9923No Mesh in Edit mode",,2,4737096]
+			[Exit]
+		]		
+	,
+		[Note,"\Cff9923Please select a polymesh",,2,4737096]
+		[Exit]
+	]	
+]//end routine
+
+//****routine to find the number of layers*****************
+[RoutineDef,GetLayers,
+	[VarSet,numberOfLayers,0]
+	[If,[IsEnabled,Tool:Layers:Layers Scrollbar],		
+		//store current scroll bar position
+		[VarSet,tmpLyScrPos,[IGetSecondary,Tool:Layers:Layers Scrollbar]]
+		//set scroll bar to a maximum to ensure it is at the top
+		[ISet,Tool:Layers:Layers Scrollbar,0,256]
+		[VarSet,numberOfLayers,[IGetSecondary,Tool:Layers:Layers Scrollbar]+1]
+	,
+		[If,[IsEnabled,"Tool:Layers:Layer Intensity"],
+			[VarSet,numberOfLayers,1]	
+		]
+	]
+]//end routine
+
+//****routine to turn off all layers*****************
+[RoutineDef,TurnOffAllLayers,
+	[If,[IsEnabled,"Tool:Layers:Layer Intensity"],	
+		[IFreeze,
+			[RoutineCall,GetLayers]			
+			[Loop,numberOfLayers,
+				[IUpdate,0,1]
+				[If,[IsEnabled,Tool:Layers:SelectDown],
+					[IPress,Tool:Layers:SelectDown]				
+					[ISet,"Tool:Layers:Layer Intensity",0]
+					[ISet,"Tool:Layers:Layer Intensity",1]//need to repeat to make sure properly off
+					[IUpdate,0,1]
+					[ISet,"Tool:Layers:Layer Intensity",0]
+					[IUpdate,0,1]
+					,
+					//go to top	
+					[Loop,numberOfLayers,
+						[If,[IsEnabled,Tool:Layers:SelectUp],
+							[IPress,Tool:Layers:SelectUp]
+							,
+							[LoopExit]
+						]
+					]					
+					[ISet,"Tool:Layers:Layer Intensity",0]		
+					[ISet,"Tool:Layers:Layer Intensity",1]
+					[IUpdate,0,1]
+					[ISet,"Tool:Layers:Layer Intensity",0]
+					[IUpdate,0,1]				
+				]					
+			]			
+		]	
+	]
+]
+
+
+[RoutineDef,ImportFiles,	//import all the GoZs or OBJs in a folder as new layers
+	[VarSet,layerTotal,0]
+	[VarDef,objStr,""]
+	[VarDef,vertexCountStr,""]
+	[VarDef,verts,0]
+	[VarDef,vertsOK,1]
+	[If,isMac,
+		[VarSet,err,[FileExecute,[Var,dllPath],"OpenFolder",[StrExtract,fullFileName,2,255]]]
+		,
+		[VarSet,err,[FileExecute,[Var,dllPath],"OpenFolder",fullFileName]]
+	]
+	[If,err,[Note,"Error opening folder."][Exit]]
+	[MemCreate, MC_DeleteMas, 256, 0]	
+	[Loop,300,
+		[VarSet,err,[FileExecute,[Var,dllPath],"GetFile",,,MC_DeleteMas]]		
+		[If,err,[LoopExit]]
+		[MemReadString, MC_DeleteMas, fle]
+		[If,isGoZ,
+			//import all GoZs
+			[If,([StrFind,".goz",[StrLower,[FileNameExtract,fle,4]]]>-1),	//we've got a GoZ		
+				[VarSet,fle,[StrMerge,fullFileName,fle]]//full path to file
+				[VarSet,vertsOK,0]
+				//check verts number:	
+				[If,isMac,	
+					[VarSet,verts,[FileExecute,[Var,dllPath],"GetVerts",[StrExtract,#fle,2,255],150]]
+				,		
+					[VarSet,verts,[FileExecute,[Var,dllPath],"GetVertsGoz",#fle,150]]
+				]								
+				[Loop,maxSubD,					
+					[If,verts == subDVerts([Val,n]),
+						[VarSet,vertsOK,[Val,n+1]]
+						[LoopExit]
+					]
+				,n]						
+				[If,vertsOK,
+					//turn off polypaint if not importing in GoZ file
+					//[IUnPress,Tool:Polypaint:Colorize]
+					//create new layer and import file
+					[IPress,Tool:Layers:New]								
+					//change subdiv level here
+					[ISet,Tool:Geometry:SDiv,#vertsOK]
+					//import file
+					[FileNameSetNext,fle]					
+					[IPress,Tool:Import]
+					[VarInc,layerTotal]
+					[FileNameSetNext]
+					//rename layer					
+					[VarSet,nameStr,[FileNameExtract,fle,2]]
+					[If,isMac,
+						[RoutineCall,WriteScript,nameStr]
+						[VarSet,buffer,[MemGetSize,MC_Script]]
+						[VarSet,err,[FileExecute,[Var,dllPath], RunAppleScript,,#buffer,MC_Script]]
+						[If,err,
+							[Note,[StrMerge,"\Cff9923An error occurred code: \Cffffff", err, "\Cff9923  Text to Pasteboard failed."],,2]													
+						]
+						[MemDelete,MC_Script]
+					,
+						[FileExecute,[Var,dllPath],"CopyToClipboard",#nameStr]
+					]
+					[IPress,Tool:Layers:Rename]					
+					//reset to top level
+					[ISet,Tool:Geometry:SDiv,#maxSubD]
+					//turn off layer
+					[ISet,"Tool:Layers:Layer Intensity",0]					
+					[ISet,"Tool:Layers:Layer Intensity",1]//need to repeat to make sure properly off
+					[IUpdate,0,1]
+					[ISet,"Tool:Layers:Layer Intensity",0]
+					[IUpdate,0,1]
+					//done with that file	
+				]//end verts OK
+			]//end if GoZ			
+			,//else an OBJ
+			//import all OBJs
+			[If,([StrFind,".obj",[StrLower,[FileNameExtract,fle,4]]]>-1),	//we've got an obj		
+				[VarSet,fle,[StrMerge,fullFileName,fle]]//full path to file
+				[VarSet,vertsOK,0]
+			  [If,isMac,	
+					[VarSet,verts,[FileExecute,[Var,dllPath],"GetVertsOBJ",[StrExtract,#fle,2,255]]]
+				,		
+					[VarSet,verts,[FileExecute,[Var,dllPath],"GetVertsOBJ",#fle,150]]
+				]
+				[Loop,maxSubD,					
+					[If,verts == subDVerts([Val,n]),
+						[VarSet,vertsOK,[Val,n+1]]
+						[LoopExit]
+					]
+				,n]
+				[If,vertsOK,
+					//polypaint not imported with OBJ file
+					[IUnPress,Tool:Polypaint:Colorize]
+					//create new layer and import file
+					[IPress,Tool:Layers:New]										
+					//change subdiv level here
+					[ISet,Tool:Geometry:SDiv,#vertsOK]
+					//import file
+					[FileNameSetNext,fle]					
+					[IPress,Tool:Import]
+					[VarInc,layerTotal]
+					[FileNameSetNext]					
+					//rename layer					
+					[VarSet,nameStr,[FileNameExtract,fle,2]]
+					[If,isMac,
+						[RoutineCall,WriteScript,nameStr]
+						[VarSet,buffer,[MemGetSize,MC_Script]]
+						[VarSet,err,[FileExecute,[Var,dllPath], RunAppleScript,,#buffer,MC_Script]]
+						[If,err,
+							[Note,[StrMerge,"\Cff9923An error occurred code: \Cffffff", err, "\Cff9923  Text to Pasteboard failed."],,2]													
+						]
+						[MemDelete,MC_Script]
+					,
+						[FileExecute,[Var,dllPath],"CopyToClipboard",#nameStr]
+					]
+					[IPress,Tool:Layers:Rename]					
+					//reset to top level
+					[ISet,Tool:Geometry:SDiv,#maxSubD]					
+					//turn off layer
+					[ISet,"Tool:Layers:Layer Intensity",0]					
+					[ISet,"Tool:Layers:Layer Intensity",1]//need to repeat to make sure properly off
+					[IUpdate,0,1]
+					[ISet,"Tool:Layers:Layer Intensity",0]
+					[IUpdate,0,1]
+					//done with that file	
+					[VarSet, err, [FileExecute, [Var,dllPath],"FileDelete",#fle]]
+					
+				]//end verts OK
+			]//end if OBJ
+		]//end if GoZ file
+	]//end loop
+	[MemDelete,MC_DeleteMas]
+	[If,isMac,
+		[VarSet,err,[FileExecute,[Var,dllPath],"CloseFolder",[StrExtract,fullFileName,2,255]]]
+		,
+		[VarSet,err,[FileExecute,[Var,dllPath],"CloseFolder",fullFileName]]
+	]	
+,fullFileName,isGoZ]
+
+//routine to create a file to import to change tool name
+[RoutineDef,NameMesh,
+	[If,[MemGetSize,MC_Namer],[MemDelete,MC_Namer]]
+	[MemCreate,MC_Namer,1]
+	[MemWriteString,MC_Namer," ",0,0]
+	[MemSaveToFile,MC_Namer,newName]
+	[MemDelete,MC_Namer]
+,newName]//end routine
+
+
+
+//***INTERFACE***//
+
+[ISubPalette,"ZPlugin:Styx"]
+[ISubPalette,"ZPlugin:Styx:Layer"]
+
+[IButton,"ZPlugin:Styx:Layer:layersImport","Import multiple layers that were exported from Maya",
+	//check a mesh
+	[RoutineCall,CheckState]	
+	[RoutineCall,CheckSystem]
+	// [VarSet,exportPath,[FileNameAsk,"OBJ(*.obj)|*.OBJ|GoZ(*.GoZ)|*.GoZ||", ,"Please Select a File..."]] //
+	//[VarSet,exportPath,"C:\temp\blend\alma.obj"]//
+	 
+	[VarSet,exportPath,"C:\temp\blend\alma.obj"]
+	[If,[StrLength,exportPath],
+		[VarSet,ext,[FileNameExtract,exportPath,4]]
+		[If,[StrFind,"OBJ",[StrUpper,ext]]>-1,
+			[VarSet,ext,".obj"]
+			[VarSet,goZFile,0]
+			,
+			[VarSet,ext,".GoZ"]
+			[VarSet,goZFile,1]
+		]
+		[VarSet,exportPath,[FileNameExtract,exportPath,1]]
+		[VarSet,toolNameFile,[IGetTitle,Tool:Item Info]]
+		//go to top subdiv level
+		[VarSet,tmpSubD,[IGet,Tool:Geometry:SDiv]]
+		[VarSet,maxSubD,[IGetMax,Tool:Geometry:SDiv]]
+		//get verts for each subdiv level
+		[Loop,36,
+			[VarSet,subDVerts(x),0]
+		,x]		
+		[Loop,maxSubD,
+			[VarSet,mVerts,0]
+			[ISet,Tool:Geometry:SDiv,[Val,n+1]]
+			[Mesh3DGet,0,,,mVerts]
+			[VarSet,subDVerts(n),mVerts]
+		,n]	
+		//turn off all Layers
+		[RoutineCall,TurnOffAllLayers]
+		//import the OBJs	or GoZs	
+		[RoutineCall,ImportFiles,exportPath,gozFile]
+		//reset subdiv level
+		[ISet,Tool:Geometry:SDiv,tmpSubD]
+		//need to rename subtool
+		[VarSet,toolNameFile,[StrMerge,"ImportLayersData\",#toolNameFile,"dat"]]//"		
+		[RoutineCall,NameMesh,toolNameFile]
+		[FileNameSetNext,#toolNameFile]
+		[IPress,Tool:Import]	
+		[FileDelete,[FileNameResolvePath,toolNameFile]]	
+		[If,layerTotal,
+			[Note,"\Cff9923 All Layers imported",,,4737096]
+			,
+			[Note,"\Cff9923 No files of correct vertex number - no Layers imported",,,4737096]
+		]
+		,
+		[Exit]
+	]			
+,,.5,,,.15]//end button	
+

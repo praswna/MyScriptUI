@@ -1,0 +1,1329 @@
+<buttons>
+<!-- TITLE -->
+  <button path="Zplugin:FJTools:Title">
+    <title text="Title" trans="제목"/>
+    <info text="Opens your browser and forwards to the plugin's help page, where you can find tutorial videos explaining all aspects of the plugin" trans="브라우저를 열고 플러그인의 도움말 페이지로 이동하여 플러그인의 모든 기능을 설명하는 튜토리얼 비디오를 볼 수 있습니다."/>
+  </button>
+<!-- TITLE END-->
+
+<!-- SETTINGS -->
+  <button path="Zplugin:FJTools:SettingsToggle">
+      <title text="SettingsToggle" trans="설정 토글"/> 
+      <info text="Opens the settings, where you can adjust FJTools to your needs" trans="설정을 열고 FJTools를 필요에 맞게 조정할 수 있습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Quickmenu">
+      <title text="- Quickmenu" trans="- 빠른 메뉴"/> 
+      <info text="The settings below affect the Quickmenu" trans="아래 설정은 빠른 메뉴에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Start with Pie menu">
+      <title text="Start with Pie menu" trans="파이 메뉴로 시작"/> 
+      <info text="When enabled the Quickmenu will open up in the state it was left in. Otherwise the pie menu will be the starting point" trans="활성화하면 빠른 메뉴는 마지막 상태로 열리고, 그렇지 않으면 파이 메뉴가 시작점이 됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- QuickSelect">
+      <title text="- QuickSelect" trans="- 빠른 선택"/> 
+      <info text="The settings below affect the QuickSelect feature" trans="아래 설정은 빠른 선택 기능에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Prevent QHiding active Subtool">
+      <title text="Prevent QHiding active Subtool" trans="QHide 활성 서브툴 방지"/> 
+      <info text="When enabled, the currently selected Subtool will not be affected by QHide. Which prevents situations, where the selected Subtool got unintentionally hidden" trans="활성화되면 현재 선택된 서브툴은 QHide에 영향을 받지 않습니다. 이는 선택된 서브툴이 의도치 않게 숨겨지는 상황을 방지합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Color">
+      <title text="- Color" trans="- 색상"/> 
+      <info text="The settings below affect the Color section" trans="아래 설정은 색상 섹션에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Disable Texture when colorizing">
+      <title text="Disable Texture when colorizing" trans="색상 적용 시 텍스처 비활성화"/> 
+      <info text="When enabled, active Texturemaps will be disabled, as the Polypaint below would not be visible otherwise. The link to the textures will be still intact, and can be easily reenabled in Tool>Texture Map>Texture On" trans="활성화하면 활성 텍스처 맵이 비활성화되어 아래의 폴리페인트가 보이지 않게 됩니다. 텍스처 링크는 그대로 유지되며, Tool>Texture Map>Texture On에서 쉽게 다시 활성화할 수 있습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Naming">
+      <title text="- Naming" trans="- 이름 지정"/> 
+      <info text="The settings below affect the Naming section" trans="아래 설정은 이름 지정 섹션에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Prevent double affix">
+      <title text="Prevent double affix" trans="이중 접미사 방지"/> 
+      <info text="When toggled, Add Prefix and Add Suffix will skip adding an affix if the same one is already in place. \C828282 _high would be added to arm, but not to arm_high " trans="전환되면, 동일한 접미사가 이미 적용되어 있으면 접두사와 접미사를 추가하지 않습니다. \C828282 _high는 arm에 추가되지만 arm_high에는 추가되지 않습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Manage-Subtools">
+      <title text="- Manage-Subtools" trans="- 서브툴 관리"/> 
+      <info text="The settings below affect the Manage-Subtools section" trans="아래 설정은 서브툴 관리 섹션에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Paste folder structure">
+      <title text="Paste folder structure" trans="폴더 구조 붙여넣기"/> 
+      <info text="When active the Paste Selected -function will recreate the folder structure of all pasted Subtools. If disabled no folders will be created when pasting" trans="활성화되면 Paste Selected 기능이 붙여넣은 모든 서브툴의 폴더 구조를 재구성합니다. 비활성화되면 붙여넣기 시 폴더가 생성되지 않습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Modelling">
+      <title text="- Modelling" trans="- 모델링"/> 
+      <info text="The settings below affect the Modelling section" trans="아래 설정은 모델링 섹션에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Clear selection after placing">
+      <title text="Clear selection after placing" trans="배치 후 선택 지우기"/> 
+      <info text="The selection (mask/isolated areas) gets cleared after using EasyExtract/EasyRebuild and placing primitives" trans="EasyExtract/EasyRebuild를 사용하고 기본 도형을 배치한 후 선택(마스크/격리된 영역)이 지워집니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Technical">
+      <title text="- Technical" trans="- 기술"/> 
+      <info text="The functions below are intended to help, should you run into issues with FJTools" trans="아래 기능은 FJTools 사용 중 문제가 발생할 경우 도움을 주기 위해 설계되었습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Reload FJTools">
+      <title text="Reload FJTools" trans="FJTools 다시 로드"/> 
+      <info text="When pressed, FJTools will be reloaded. This can  help e.g. when switch buttons get unresponsive. After pressing FJTools be sorted to the buttom of the ZPlugin list and will remain there until the next restart" trans="누르면 FJTools가 다시 로드됩니다. 예를 들어, 버튼이 응답하지 않을 때 도움이 됩니다. FJTools를 누르면 ZPlugin 목록의 맨 아래로 이동하며 다음 시작까지 그 자리에 유지됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Reset FJTools">
+      <title text="Reset FJTools" trans="FJTools 초기화"/> 
+      <info text="Reset FJTools back to defaults" trans="FJTools를 기본값으로 초기화합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Monthly update check">
+      <title text="Monthly update check" trans="매월 업데이트 확인"/> 
+      <info text="When active once a month an update-check will be done" trans="활성화되면 매달 한 번 업데이트 확인이 수행됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Check for update">
+      <title text="Check for update" trans="업데이트 확인"/> 
+      <info text="Checks if there is a newer version of FJTools available" trans="새로운 버전의 FJTools가 있는지 확인합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Feedback">
+      <title text="- Feedback" trans="- 피드백"/> 
+      <info text="Use the buttons below to get in touch with other users and me to talk about the FJTools" trans="아래 버튼을 사용하여 다른 사용자 및 저와 연락하여 FJTools에 대해 이야기하십시오."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Polycount">
+      <title text="Polycount" trans="폴리곤 수"/> 
+      <info text="Opens your browser and forwards to the plugin's thread on Polycount" trans="브라우저를 열고 플러그인의 Polycount 스레드로 이동합니다."/>
+  </button>
+
+<button path="Zplugin:FJTools:Settings:Discord">
+    <title text="Discord" trans="Discord"/>
+    <info text="Opens your browser and forwards to the FJTools Discord server" trans="브라우저를 열고 FJTools Discord 서버로 전달합니다."/>
+</button>
+
+  <button path="Zplugin:FJTools:Settings:ArtStation">
+      <title text="ArtStation" trans="ArtStation"/>
+      <info text="Opens your browser and forwards to ArtStation" trans="브라우저를 열고 ArtStation으로 이동합니다."/>
+  </button>
+<!-- SETTINGS END-->
+
+
+
+
+<!-- QUICK MENU-->
+  <button path="Zplugin:FJTools:QuickMenu">
+      <info text="The QuickMenu offers an intuitive way to access all features of FJTool  via a pop-up menu\n\C828282assigning a hotkey is essential!" trans="QuickMenu는 팝업 메뉴를 통해 FJTool의 모든 기능에 직관적으로 접근할 수 있는 방법을 제공합니다.\n\C828282단축키를 할당하는 것이 필수입니다!"/>
+  </button>
+<!-- QUICK MENU END-->
+
+
+
+<!-- QUICKSELECT-->
+  <button path="Zplugin:FJTools:Quickselect">
+      <title text="QuickSelect" trans="빠른 선택"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QuickSelect">
+      <info text="Depending on the set mode, this button executes the selected function on the Subtool/Polygroup below the cursor\n\C828282 assigning a hotkey is essential!" trans="설정된 모드에 따라 이 버튼은 커서 아래에 있는 Subtool/Polygroup에서 선택된 기능을 실행합니다.\n\C828282단축키를 할당하는 것이 필수입니다!"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QHide">
+      <title text="QHide" trans="QHide"/> 
+      <info text="Hides the Subtool below the cursor" trans="커서 아래의 Subtool을 숨깁니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QHideGrp">
+      <title text="QHideGrp" trans="QHideGrp"/> 
+      <info text="Hides all Subtools of the same group as the one below your cursor. The group is defined by the setting of the Visibility section" trans="커서 아래의 Subtool과 같은 그룹에 속한 모든 Subtool을 숨깁니다. 그룹은 Visibility 섹션의 설정에 의해 정의됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QIsoGrp">
+      <title text="QIsoGrp" trans="QIsoGrp"/> 
+      <info text="Isolates all Subtools of the same group as the one below your cursor. The group is defined by the setting of the Visibility section" trans="커서 아래의 Subtool과 같은 그룹에 속한 모든 Subtool을 분리하여 표시합니다. 그룹은 Visibility 섹션의 설정에 의해 정의됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QMerge">
+      <title text="QMerge" trans="QMerge"/> 
+      <info text="Merges the currently selected Subtool with the Subtool below the cursor" trans="현재 선택된 Subtool을 커서 아래의 Subtool과 병합합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QSplit">
+      <title text="QSplit" trans="QSplit"/> 
+      <info text="Splits the Polygroup below the cursor of the currently selected Subtool" trans="현재 선택된 Subtool의 커서 아래에 있는 Polygroup을 분리합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QMask">
+      <title text="QMask" trans="QMask"/> 
+      <info text="Masks the Polygroup below the cursor of the selected Subtool" trans="선택된 Subtool의 커서 아래에 있는 Polygroup을 마스크합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QPick">
+      <title text="QPick" trans="QPick"/> 
+      <info text="QPick will allow you select multiple Subtools, which then can be used by other features of the plugin. To prevent issues, make sure not to have name duplicates. Naming>Fix name duplicates might come in handy" trans="QPick을 사용하면 여러 Subtools를 선택할 수 있으며, 이를 플러그인의 다른 기능에서 사용할 수 있습니다. 문제를 방지하려면 이름 중복이 없도록 해야 합니다. Naming>Fix name duplicates 기능이 유용할 수 있습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QColor">
+      <title text="QColor" trans="QColor"/> 
+      <info text="Colorize the Subtool below the cursor, with the color set in the Color section. Hovering over the selected Subtool will colorize the Polygroup below the cursor. Use QColor on the canvas to tint it as a whole" trans="커서 아래에 있는 Subtool을 색상 섹션에서 설정한 색상으로 색칠합니다. 선택된 Subtool 위에 마우스를 올리면 커서 아래의 Polygroup이 색칠됩니다. 캔버스에서 QColor를 사용하여 전체적으로 색조를 적용할 수 있습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QAlign">
+      <title text="QAlign" trans="QAlign"/> 
+      <info text="Aligns the selected Subtool with the one below the cursor. A popup will give you different alignment options" trans="선택된 Subtool을 커서 아래의 Subtool과 정렬합니다. 팝업에서 다양한 정렬 옵션을 제공합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:ClearQPick">
+      <title text="ClearQPick" trans="ClearQPick"/> 
+      <info text="Deselects all QPicked Subtools. Should there still be Subtools selected after running the function, it indicates that these Subtools don't have unique names. To clear remaining Subtools QPick them twice, or use Color>Clear Material" trans="모든 QPicked Subtools를 선택 해제합니다. 기능을 실행한 후에도 여전히 Subtools가 선택되어 있으면, 이러한 Subtools에 고유한 이름이 없음을 의미합니다. 남은 Subtools를 지우려면 QPick을 두 번 클릭하거나 Color>Clear Material을 사용하십시오."/>
+  </button>
+<!-- QUICKSELECT END-->
+
+
+
+
+
+<!-- COLOR -->
+  <button path="Zplugin:FJTools:Color">
+      <title text="Color" trans="색상"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Color:SwatchSet">
+      <title text="SwatchSet" trans="색상 세트"/> 
+      <info text="Use this slider to define which Swatch Set to load. The sets are defined in the FJTools_1_5_Data folder. New ones can easily be created by duplicating an existing set and counting up the number" trans="이 슬라이더를 사용하여 로드할 색상 세트를 정의합니다. 세트는 FJTools_1_5_Data 폴더에 정의되어 있습니다. 새 세트는 기존 세트를 복제하고 번호를 증가시켜 쉽게 만들 수 있습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:OpenSwatchSetFolder">
+      <title text="OpenSwatchSetFolder" trans="색상 세트 폴더 열기"/> 
+      <info text="Opens the folder in the explorer with the definition of the selected Swatch Set" trans="선택한 색상 세트의 정의가 포함된 폴더를 탐색기에서 엽니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Random">
+      <info text="Random - Generates a random color once for all Subtool \n\C828282(all Subtools will have the same random color applied)" trans="랜덤 - 모든 Subtool에 대해 한 번의 랜덤 색상을 생성합니다.\n\C828282(모든 Subtools에 동일한 랜덤 색상이 적용됩니다.)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Shuffle">
+      <info text="Shuffle - Generates a random color for each Subtool\n\C828282(each Subtool will have a unique color applied)" trans="셔플 - 각 Subtool에 대해 랜덤 색상을 생성합니다.\n\C828282(각 Subtool에 고유한 색상이 적용됩니다.)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:User">
+      <info text="User - Uses the currently selected Main Color as fill color" trans="사용자 - 현재 선택된 기본 색상을 채우기 색상으로 사용합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ApplyMaterial">
+      <info text="Apply Material - Applies the currently selected material. Does not affect Polypaint" trans="재질 적용 - 현재 선택된 재질을 적용합니다. Polypaint에는 영향을 미치지 않습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ClearMaterial">
+      <info text="Clear Material - Removes the currently applied material. Does not affect Polypaint" trans="재질 지우기 - 현재 적용된 재질을 제거합니다. Polypaint에는 영향을 미치지 않습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Range">
+      <info text="Range - Randomly selects colors within the defined range below" trans="범위 - 아래 정의된 범위 내에서 랜덤 색상을 선택합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ShuffleRandomToggle">
+      <info text="Shuffle Random - When active the Range-function doesn't select a random color of the defined range, but applies them in order. This makes sure the least multiples are applied" trans="셔플 랜덤 - 활성화된 경우, Range 기능은 정의된 범위 내에서 랜덤 색상을 선택하지 않고 순차적으로 적용합니다. 이를 통해 적은 수의 반복이 적용됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ShuffleRandomToggleActive">
+      <info text="Shuffle Random - When active the Range-function doesn't select a random color of the defined range, but applies them in order. This makes sure the least multiples are applied" trans="셔플 랜덤 - 활성화된 경우, Range 기능은 정의된 범위 내에서 랜덤 색상을 선택하지 않고 순차적으로 적용합니다. 이를 통해 적은 수의 반복이 적용됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ShowPolyPaint">
+      <info text="Displays Polypaint of all Subtool of the selected range" trans="선택된 범위의 모든 Subtool에 대한 Polypaint를 표시합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:HidePolyPaint">
+      <info text="Hides Polypaint of all Subtool of the selected range" trans="선택된 범위의 모든 Subtool에 대한 Polypaint를 숨깁니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:PolygroupToPolyPaint">
+      <info text="Uses the Subtools Polygroup colors to colorize the Subtools of the selected range" trans="Subtools의 Polygroup 색상을 사용하여 선택된 범위의 Subtools에 색상을 입힙니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:AutoGrpToggle">
+      <info text="Runs the ZBrush Auto Groups function before converting to Polypaint. \C828282All individual meshes of a subtool will get a different color" trans="Polypaint로 변환하기 전에 ZBrush Auto Groups 기능을 실행합니다.\C828282Subtool의 모든 개별 메쉬는 서로 다른 색상을 가집니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:RangeLength">
+      <title text="RangeLength" trans="범위 길이"/> 
+      <info text="Define the amount of colors which should be used for randomisation" trans="랜덤화에 사용될 색상의 개수를 정의합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:RangeOffset">
+      <title text="RangeOffset" trans="범위 오프셋"/> 
+      <info text="Offset the range of the selected colors which should be used for randomisation" trans="랜덤화에 사용될 선택된 색상의 범위를 오프셋합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:All">
+      <title text="All" trans="모두"/> 
+      <info text="Colorize all Subtools" trans="모든 Subtools에 색상 입히기"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Visible">
+      <info text="Colorize all visible Subtools" trans="모든 보이는 Subtools에 색상 입히기"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:QPick">
+      <info text="Colorize all Subtools that are selected via QPick" trans="QPick을 통해 선택된 모든 Subtools에 색상 입히기"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Folder">
+      <info text="Colorize all Subtools within the same folder" trans="같은 폴더에 있는 모든 Subtools에 색상 입히기"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:BGroup">
+      <info text="Colorize all Subtools within the same Boolean Group" trans="같은 Boolean Group에 속한 모든 Subtools에 색상 입히기"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Prefix">
+      <info text="Colorize all Subtools that share the same prefix as the selected" trans="선택된 것과 같은 접두사를 가진 모든 Subtools에 색상 입히기"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Suffix">
+      <info text="Colorize all Subtools that share the same suffix as the selected" trans="선택된 것과 같은 접미사를 가진 모든 Subtools에 색상 입히기"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Selected">
+      <title text="Selected" trans="선택됨"/> 
+      <info text="Colorize the selected Subtool" trans="선택된 Subtool에 색상 입히기"/>
+  </button>
+<!-- COLOR END-->
+
+
+
+
+
+<!-- NAMING -->
+  <button path="Zplugin:FJTools:Naming">
+      <title text="Naming" trans="이름 지정"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:All">
+      <info text="When toggled, the following naming functions will affect all Subtools" trans="토글 시, 다음 이름 지정 기능이 모든 Subtool에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Visible">
+      <info text="When toggled, the following naming functions will affect all visible Subtools" trans="토글 시, 다음 이름 지정 기능이 모든 보이는 Subtool에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:QPick">
+      <info text="When toggled, the following naming functions will affect all QPicked Subtools" trans="토글 시, 다음 이름 지정 기능이 모든 QPick된 Subtool에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Folder">
+      <info text="When toggled, the following naming functions will affect all Subtools within the same folder as the selected Subtool" trans="토글 시, 다음 이름 지정 기능이 선택된 Subtool과 동일한 폴더에 있는 모든 Subtool에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:BGroup">
+      <info text="When toggled, the following naming functions will affect all Subtools within the same boolean group as the selected Subtool" trans="토글 시, 다음 이름 지정 기능이 선택된 Subtool과 동일한 부울 그룹에 있는 모든 Subtool에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:New Name  >">
+      <title text="New Name  >" trans="새 이름  >"/> 
+      <info text="Renames all Subtools of the selected range to the defined name" trans="선택된 범위의 모든 Subtool을 정의된 이름으로 변경합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:NEWNAME">
+      <title text="NEWNAME" trans="NEWNAME"/> 
+      <info text="Click here to define a new name" trans="여기를 클릭하여 새 이름을 정의하세요."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Use Folder Name">
+      <title text="Use Folder Name" trans="폴더 이름 사용"/> 
+      <info text="Renames all Subtools of the selected range to the name of their parent folder" trans="선택된 범위의 모든 Subtool을 부모 폴더의 이름으로 변경합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:+  pref">
+      <title text="+  pref" trans="+  pref"/> 
+      <info text="Adds the defined prefix to the New Name and the Use Folder Name function" trans="정의된 접두사를 새 이름과 폴더 이름 사용 기능에 추가합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Add prefix >">
+      <title text="Add prefix >" trans="접두사 추가 >"/> 
+      <info text="Adds a prefix to all Subtools of the selected range" trans="선택된 범위의 모든 Subtool에 접두사를 추가합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Prefix ">
+      <info text="Click here to define a new prefix" trans="여기를 클릭하여 새 접두사를 정의하세요."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:+  suf">
+      <title text="+  suf" trans="+  suf"/> 
+      <info text="Adds the defined suffix to the New Name and the Use Folder Name function" trans="정의된 접미사를 새 이름과 폴더 이름 사용 기능에 추가합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Add suffix >">
+      <title text="Add suffix >" trans="접미사 추가 >"/> 
+      <info text="Adds a suffix to all Subtools of the selected range" trans="선택된 범위의 모든 Subtool에 접미사를 추가합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Suffix ">
+      <info text="Click here to define a new suffix" trans="여기를 클릭하여 새 접미사를 정의하세요."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Remove">
+      <title text="Remove" trans="삭제"/> 
+      <info text="Removes a name section of all Subtools of the selected mode" trans="선택된 모드의 모든 Subtool에서 이름 섹션을 제거합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Replace">
+      <title text="Replace" trans="대체"/> 
+      <info text="Replaces a name section of all Subtools of the selected mode, with a new one" trans="선택된 모드의 모든 Subtool에서 이름 섹션을 새로운 이름으로 대체합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:- Mode independet">
+      <title text="- Mode independet" trans="- 모드 독립적"/> 
+      <info text="The functions below are not affected by the selected mode" trans="아래 기능들은 선택된 모드에 영향을 받지 않습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Fix name duplicates">
+      <title text="Fix name duplicates" trans="이름 중복 수정"/> 
+      <info text="Checks the Subtools of the current Tool for name duplicates and fixes them by adding an index and a _duplicate suffix" trans="현재 Tool의 Subtool에서 이름 중복을 확인하고 인덱스와 _duplicate 접미사를 추가하여 수정합니다."/>
+  </button>
+<!-- NAMING END-->
+
+
+
+<!-- Visibility -->
+  <button path="Zplugin:FJTools:Visibility">
+      <title text="Visibility" trans="가시성"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:QPick">
+      <info text="When toggled, the following visibility functions will affect all QPicked Subtools \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="토글 시, 다음 가시성 기능이 모든 QPick된 Subtool에 영향을 미칩니다.\n\C828282(이는 QHideGrp 및 QIsoGrp에도 영향을 미칩니다.)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Folder">
+      <info text="When toggled, the following visibility functions will affect all Subtools within the same folder as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="토글 시, 다음 가시성 기능이 선택된 Subtool과 동일한 폴더에 있는 모든 Subtool에 영향을 미칩니다.\n\C828282(이는 QHideGrp 및 QIsoGrp에도 영향을 미칩니다.)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:BGroup">
+      <info text="When toggled, the following visibility functions will affect all Subtools within the same boolean group as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="토글 시, 다음 가시성 기능이 선택된 Subtool과 동일한 부울 그룹에 있는 모든 Subtool에 영향을 미칩니다.\n\C828282(이는 QHideGrp 및 QIsoGrp에도 영향을 미칩니다.)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Prefix">
+      <info text="When toggled, the following visibility functions will affect all Subtools with the same prefix as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="토글 시, 다음 가시성 기능이 선택된 Subtool과 동일한 접두사를 가진 모든 Subtool에 영향을 미칩니다.\n\C828282(이는 QHideGrp 및 QIsoGrp에도 영향을 미칩니다.)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Suffix">
+      <info text="When toggled, the following visibility functions will affect all Subtools with the same suffix as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="토글 시, 다음 가시성 기능이 선택된 Subtool과 동일한 접미사를 가진 모든 Subtool에 영향을 미칩니다.\n\C828282(이는 QHideGrp 및 QIsoGrp에도 영향을 미칩니다.)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Isolate">
+      <title text="Isolate" trans="분리"/> 
+      <info text="Shows all Subtools of the selected mode and hides all others" trans="선택된 모드의 모든 Subtool을 표시하고 다른 모든 Subtool을 숨깁니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:ShowBut">
+      <title text="ShowBut" trans="보여주지만"/> 
+      <info text="Hides all Subtools of the selected mode and shows all others" trans="선택된 모드의 모든 Subtool을 숨기고 다른 모든 Subtool을 표시합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Show">
+      <title text="Show" trans="보여주기"/> 
+      <info text="Shows all Subtools of the selected mode" trans="선택된 모드의 모든 Subtool을 표시합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Hide">
+      <title text="Hide" trans="숨기기"/> 
+      <info text="Hides all Subtools of the selected mode" trans="선택된 모드의 모든 Subtool을 숨깁니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:- Mode independet">
+      <info text="The functions below are not affected by the selected mode" trans="아래 기능들은 선택된 모드에 영향을 받지 않습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Hide all">
+      <title text="Hide all" trans="모두 숨기기"/> 
+      <info text="Hide all Subtools regardless of the selected range" trans="선택된 범위와 관계없이 모든 Subtool을 숨깁니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Show all">
+      <title text="Show all" trans="모두 표시하기"/> 
+      <info text="Show all Subtools regardless of the selected range" trans="선택된 범위와 관계없이 모든 Subtool을 표시합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:InvertVisibility">
+      <title text="InvertVisibility" trans="가시성 반전"/> 
+      <info text="Hides all unhidden and unhides all hidden Subtools" trans="숨겨지지 않은 모든 Subtool을 숨기고 숨겨진 모든 Subtool을 표시합니다."/>
+  </button>
+<!-- Visibility END-->
+
+
+<!-- MANAGE SUBTOOLS-->
+  <button path="Zplugin:FJTools:Manage-Subtools">
+      <title text="Manage-Subtools" trans="서브툴 관리"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:All">
+      <info text="When toggled, the following managing functions will affect all Subtools" trans="토글 시, 다음 관리 기능이 모든 서브툴에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Visible">
+      <info text="When toggled, the following managing functions will affect all visible Subtools" trans="토글 시, 다음 관리 기능이 모든 보이는 서브툴에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:QPick">
+      <info text="When toggled, the following managing functions will affect all QPicked Subtools" trans="토글 시, 다음 관리 기능이 모든 QPick된 서브툴에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Folder">
+      <info text="When toggled, the following managing functions will affect all Subtools within the same folder as the selected Subtool" trans="토글 시, 다음 관리 기능이 선택된 서브툴과 동일한 폴더에 있는 모든 서브툴에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:BGroup">
+      <info text="When toggled, the following managing functions will affect all Subtools within the same boolean group as the selected Subtool" trans="토글 시, 다음 관리 기능이 선택된 서브툴과 동일한 부울 그룹에 있는 모든 서브툴에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Prefix ">
+      <info text="When toggled, the following managing functions will affect all Subtools with the same prefix as the currently selected one" trans="토글 시, 다음 관리 기능이 선택된 서브툴과 동일한 접두사를 가진 모든 서브툴에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Suffix ">
+      <info text="When toggled, the following managing functions will affect all Subtools with the same suffix as the currently selected one" trans="토글 시, 다음 관리 기능이 선택된 서브툴과 동일한 접미사를 가진 모든 서브툴에 영향을 미칩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Group Visible">
+      <title text="Group Visible" trans="그룹 가시성"/> 
+      <info text="Runs the ZBrush GroupVisible function on all Subtools of the selected range" trans="선택된 범위의 모든 서브툴에 ZBrush GroupVisible 기능을 실행합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Auto Groups">
+      <title text="Auto Groups" trans="자동 그룹"/> 
+      <info text="Runs the ZBrush Auto Groups function on all Subtools of the selected range" trans="선택된 범위의 모든 서브툴에 ZBrush Auto Groups 기능을 실행합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Apply Dynamic">
+      <title text="Apply Dynamic" trans="동적 적용"/> 
+      <info text="Applies the Dynamic Subdivisions of all Subtools of the selected mode" trans="선택된 모드의 모든 서브툴에 동적 세분화를 적용합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Apply Array">
+      <title text="Apply Array" trans="배열 적용"/> 
+      <info text="Applies active Array Mesh of all Subtools of the selected mode" trans="선택된 모드의 모든 서브툴에 활성 배열 메쉬를 적용합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Clear Mask">
+      <title text="Clear Mask" trans="마스크 지우기"/> 
+      <info text="Applies the Dynamic Subdivisions of all Subtools of the selected mode" trans="선택된 모드의 모든 서브툴에 동적 세분화를 적용합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Bake Layers">
+      <title text="Bake Layers" trans="레이어 굽기"/> 
+      <info text="Bake All Layers of all Subtools of the selected mode" trans="선택된 모드의 모든 서브툴에 레이어를 굽습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:- Organize">
+      <title text="- Organize" trans="- 정리"/> 
+      <info text="The functions below help you to organize your subtools" trans="아래 기능들은 서브툴을 정리하는 데 도움이 됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:SortToTop*">
+      <title text="SortToTop*" trans="상단 정렬*"/> 
+      <info text="Sorts all Subtools of the selected mode to the top" trans="선택된 모드의 모든 서브툴을 상단으로 정렬합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:*KeepTopmost">
+      <title text="*KeepTopmost" trans="*상단 고정"/> 
+      <info text="When toggled SortToTop* will leave the current topmost Subtool at its position\n\C828282(Useful when saving via Tool>Save As)" trans="토글 시, SortToTop*은 현재 상단에 있는 서브툴을 그대로 위치에 유지합니다\n\C828282(도움말>다른 이름으로 저장 시 유용함)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:SortToBottom">
+      <title text="SortToBottom" trans="하단 정렬"/> 
+      <info text="Sorts all Subtools of the selected mode to the bottom" trans="선택된 모드의 모든 서브툴을 하단으로 정렬합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:SortBelow">
+      <title text="SortBelow" trans="아래에정렬"/> 
+      <info text="Sorts all Subtools of the selected mode below the currently selected Subtool" trans="선택된 모드의 모든 서브툴을 현재 선택된 서브툴 아래로 정렬합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Create Folder">
+      <title text="Create Folder" trans="폴더 생성"/> 
+      <info text="Creates a new folder at the bottom of the Subtool list with all Subtools of the selected mode" trans="선택된 모드의 모든 서브툴로 새로운 폴더를 서브툴 목록 하단에 생성합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Delete Selected">
+      <title text="Delete Selected" trans="선택된 항목 삭제"/> 
+      <info text="Deletes all Subtools of the selected mode" trans="선택된 모드의 모든 서브툴을 삭제합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Copy from Tool">
+      <title text="Copy from Tool" trans="도구에서 복사"/> 
+      <info text="Defines the currently selected tool as source to copy from" trans="현재 선택된 도구를 복사의 원본으로 정의합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Paste Selected">
+      <title text="Paste Selected" trans="선택된 항목 붙여넣기"/> 
+      <info text="Pastes all Subtools of the selected mode from the previously defined source, into the current Tool \n\C828282Subtools will keep their name, which may cause issues if duplicates are created by this" trans="이전에 정의된 원본에서 선택된 모드의 모든 서브툴을 현재 도구로 붙여넣습니다.\n\C828282서브툴은 이름을 유지하며, 이로 인해 중복이 발생할 수 있습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:- Mode independet">
+      <info text="The functions below are not affected by the selected mode" trans="아래 기능들은 선택된 모드에 영향을 받지 않습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Delete Other Tools">
+      <title text="Delete Other Tools" trans="다른 도구 삭제"/> 
+      <info text="Deletes all Tools except the selected one. This improves autosave stability and quicksave time" trans="선택된 도구를 제외한 모든 도구를 삭제합니다. 이는 자동 저장 안정성 및 빠른 저장 시간을 개선합니다."/>
+  </button>
+<!-- MANAGE SUBTOOLS END-->
+
+
+
+
+<!-- MODELLING-->
+  <button path="Zplugin:FJTools:Modelling">
+      <title text="Modelling" trans="모델링"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Mesh per Island">
+      <title text="Mesh per Island" trans="섬마다 메시"/> 
+      <info text="When active a mesh gets placed for every masked/isolated poly island" trans="활성화되면, 마스크/격리된 폴리섬마다 메시가 배치됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Use Brush Size">
+      <title text="Use Brush Size" trans="브러시 크기 사용"/> 
+      <info text="When active the placed meshes get scaled to fit the currently set brush size. Using this with dynamic brush size is highly recommended!" trans="활성화되면, 배치된 메시가 현재 설정된 브러시 크기에 맞게 크기가 조정됩니다. 동적 브러시 크기와 함께 사용하는 것이 강력히 권장됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Sphere">
+      <info text="Inserts a Sphere in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="선택한 서브툴의 중심에 구를 삽입합니다.\n\C828282마스크가 활성화되면 마스크의 중심이 사용됩니다. 크기는 서브툴/마스크 크기에 따라 달라집니다. 대칭이 활성화되면 그에 맞춰 여러 개의 구가 생성됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Cube">
+      <info text="Inserts a Cube in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="선택한 서브툴의 중심에 큐브를 삽입합니다.\n\C828282마스크가 활성화되면 마스크의 중심이 사용됩니다. 크기는 서브툴/마스크 크기에 따라 달라집니다. 대칭이 활성화되면 그에 맞춰 여러 개의 큐브가 생성됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Cylinder">
+      <info text="Inserts a Cylinder in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="선택한 서브툴의 중심에 원통을 삽입합니다.\n\C828282마스크가 활성화되면 마스크의 중심이 사용됩니다. 크기는 서브툴/마스크 크기에 따라 달라집니다. 대칭이 활성화되면 그에 맞춰 여러 개의 원통이 생성됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Ring">
+      <info text="Inserts a Ring in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="선택한 서브툴의 중심에 링을 삽입합니다.\n\C828282마스크가 활성화되면 마스크의 중심이 사용됩니다. 크기는 서브툴/마스크 크기에 따라 달라집니다. 대칭이 활성화되면 그에 맞춰 여러 개의 링이 생성됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Custom">
+      <title text="Custom" trans="사용자 정의"/> 
+      <info text="Inserts a Custom Mesh from an IMM Brush\n\C828282Select a mesh from an IMM Brush then click on this button. The mesh will be placed just like the other primitives" trans="IMM 브러시에서 사용자 정의 메시를 삽입합니다.\n\C828282IMM 브러시에서 메시를 선택한 후 이 버튼을 클릭합니다. 메시가 다른 기본형처럼 배치됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Resolution">
+      <title text="Resolution" trans="해상도"/> 
+      <info text="The Slider determines the resolution of the newly created mesh (EasyExtract/EasyRebuild). A value of 100 aims for a polycount of 100, though this is more of an estimate" trans="슬라이더는 새로 생성된 메시의 해상도를 결정합니다 (EasyExtract/EasyRebuild). 100 값은 100개의 폴리곤을 목표로 하지만, 이는 추정치입니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:+">
+      <title text="+" trans="+"/> 
+      <info text="Opens the settings, where you can define how the ZRemesher function of EasyExtract, Half and EasyRebuild behaves" trans="설정을 열어 EasyExtract, Half 및 EasyRebuild의 ZRemesher 기능이 어떻게 동작할지 정의할 수 있습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:AdaptiveSize">
+      <title text="AdaptiveSize" trans="적응형 크기"/> 
+      <info text="The lower this value, the more square ZRemesher will try to generate the Quads for EasyExtract, Half and EasyRebuild. Use a higher value for more filigree masks/meshes" trans="이 값을 낮출수록 ZRemesher는 EasyExtract, Half, EasyRebuild에 대해 더 사각형에 가까운 Quad를 생성하려고 시도합니다. 더 세밀한 마스크/메쉬를 위해 더 높은 값을 사용하십시오."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Curves Strength">
+      <title text="Curves Strength" trans="곡선 강도"/> 
+      <info text="This slider only needs to be adjusted when used together with ZRemesher Guid Curves. When guide curves are in place a higher value will try to match them more closely" trans="이 슬라이더는 ZRemesher 가이드 곡선과 함께 사용할 때만 조정해야 합니다. 가이드 곡선이 설정되면 더 높은 값이 이를 더 밀접하게 일치시키려고 합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:EasyExtract">
+      <title text="EasyExtract" trans="EasyExtract"/> 
+      <info text="Extracts the current selection and ZRemeshes the new Mesh to the set resolution. \C828282This is meant to be used on selections/single sided meshes and not with complete objects" trans="현재 선택 영역을 추출하고 새 메시를 설정된 해상도로 ZRemeshing합니다. \C828282이는 선택 영역/단면 메시에서 사용하도록 되어 있으며, 전체 객체에는 사용하지 않습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Half">
+      <title text="Half" trans="반으로 나누기"/> 
+      <info text="Halfs the polycount of the currently selected mesh. \C828282Uses ZRemesher" trans="현재 선택된 메시의 폴리곤 수를 반으로 나눕니다. \C828282ZRemesher를 사용합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:EasyRebuild">
+      <title text="EasyRebuild" trans="EasyRebuild"/> 
+      <info text="Clones and ZRemeshes the currently selected mesh to the set resolution. Then subdivides und reprojects the details" trans="현재 선택된 메시를 복제하고 ZRemeshing하여 설정된 해상도로 만듭니다. 그런 다음 세분화하고 디테일을 재투영합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling: Local">
+      <title text=" Local" trans="로컬"/> 
+      <info text="When active the mirror function will use the objects center as the mirror axis" trans="활성화되면, 미러 기능은 객체의 중심을 미러 축으로 사용합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:  X">
+      <title text="  X" trans="  X"/> 
+      <info text="When toggled Subtools will be mirrored on the X axis" trans="활성화되면, 서브툴이 X축을 기준으로 반사됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:  Y">
+      <title text="  Y" trans="  Y"/> 
+      <info text="When toggled Subtools will be mirrored on the Y axis" trans="활성화되면, 서브툴이 Y축을 기준으로 반사됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:  Z">
+      <title text="  Z" trans="  Z"/> 
+      <info text="When toggled Subtools will be mirrored on the Z axis" trans="활성화되면, 서브툴이 Z축을 기준으로 반사됩니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:<< Sync">
+      <title text="<< Sync" trans="<< 동기화"/> 
+      <info text="Syncs the currently set symmetry  settings of the Transform palette to be used for the mirror functions" trans="현재 설정된 대칭 설정을 변환 팔레트와 동기화하여 미러 기능에 사용할 수 있게 합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Mirror">
+      <title text="Mirror" trans="미러"/> 
+      <info text="Mirrors the currently selected Subtool along the below defined axis. Maintains active Subdivisions" trans="현재 선택된 서브툴을 아래 정의된 축을 따라 미러링합니다. 활성화된 서브디비전을 유지합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:M & Weld">
+      <title text="M & Weld" trans="미러 & 용접"/> 
+      <info text="Mirror and welds the currently selected Subtool along the below defined axis. Maintains active Subdivision" trans="현재 선택된 서브툴을 아래 정의된 축을 따라 미러링하고 용접합니다. 활성화된 서브디비전을 유지합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:M & Merge">
+      <title text="M & Merge" trans="미러 & 병합"/> 
+      <info text="Adds a mirrored copy to the subtool without fusing the symmetry axis. Maintains active Subdivisions" trans="서브툴에 대칭 축을 병합하지 않고 미러 복사본을 추가합니다. 활성화된 서브디비전을 유지합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Copy Panel">
+      <title text="Copy Panel" trans="패널 복사"/> 
+      <info text="Copies the Panel Loops settings of the selected Subtool including the Bevel Profile\n\C828282Tool:Geometry:EdgeLoop" trans="선택한 서브툴의 패널 루프 설정과 베벨 프로필을 복사합니다\n\C828282Tool:Geometry:EdgeLoop"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Paste Panel">
+      <title text="Paste Panel" trans="패널 붙여넣기"/> 
+      <info text="Applies the previously copied Panel Loops settings" trans="이전에 복사한 패널 루프 설정을 적용합니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Delete">
+      <title text="Delete" trans="삭제"/> 
+      <info text="Deletes the previously copied Panel Loops settings" trans="이전에 복사한 패널 루프 설정을 삭제합니다."/>
+  </button>
+
+<!-- MODELLING END-->
+
+
+
+
+<!-- EXPERT MODE-->
+  <button path="Zplugin:FJTools:ExpertMode">
+      <title text="ExpertMode" trans="전문 모드"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:ExpertMode:ExpertMode">
+      <info text="Hides/Unhides elements of the ZBrush UI, which can be defined below" trans="ZBrush UI 요소를 숨기거나 표시합니다. 아래에서 정의할 수 있습니다."/>
+  </button>
+
+  <button path="Zplugin:FJTools:ExpertMode:LTray">
+      <title text="LTray" trans="왼쪽 트레이"/> 
+      <info text="Includes the left Tray in the ExpertMode" trans="전문 모드에 왼쪽 트레이를 포함합니다."/>
+  </button>  
+
+  <button path="Zplugin:FJTools:ExpertMode:RTray">
+      <title text="RTray" trans="오른쪽 트레이"/> 
+      <info text="Includes the right Tray in the ExpertMode" trans="전문 모드에 오른쪽 트레이를 포함합니다."/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:Float">
+      <title text="Float" trans="플로트"/> 
+      <info text="Includes the Float Menu in the ExpertMode" trans="전문 모드에 플로트 메뉴를 포함합니다."/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:TBorder">
+      <title text="TBorder" trans="변형 경계"/> 
+      <info text="Includes the Transformation Border in the ExpertMode" trans="전문 모드에 변형 경계를 포함합니다."/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:Thbnail">
+      <title text="Thbnail" trans="썸네일"/> 
+      <info text="Includes the Thumbnail in the ExpertMode" trans="전문 모드에 썸네일을 포함합니다."/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:CamView">
+      <title text="CamView" trans="카메라 뷰"/> 
+      <info text="Includes the Camera View in the ExpertMode" trans="전문 모드에 카메라 뷰를 포함합니다."/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:UndoHis">
+      <title text="UndoHis" trans="실행 취소 히스토리"/> 
+      <info text="Includes the Undo History Bar in the ExpertMode" trans="전문 모드에 실행 취소 히스토리 바를 포함합니다."/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:Menus">
+      <title text="Menus" trans="메뉴들"/> 
+      <info text="Includes the Menus Bar in the ExpertMode" trans="전문 모드에 메뉴 바를 포함합니다."/>
+  </button> 
+<!-- EXPERT MODE END-->
+
+
+
+<!-- GENERAL BUTTONS-->
+    <button path="Zplugin:FJTools:Manage-Subtools:All">
+      <title text="All" trans="모두"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:Visible">
+      <title text="Visible" trans="보이는 것"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:QPick">
+      <title text="QPick" trans="QPick"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:Folder">
+      <title text="Folder" trans="폴더"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:BGroup">
+      <title text="BGroup" trans="BGroup"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:Prefix">
+      <title text="Prefix" trans="접두사"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:Suffix">
+      <title text="Suffix" trans="접미사"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Visibility:- Mode independet">
+      <title text="- Mode independet" trans="- 모드 독립적"/> 
+    </button>
+
+
+
+<!-- GENERAL BUTTONS END-->
+
+
+
+  <!-- <button tag="">
+    <title text="" trans=""/>
+    <info text="" trans=""/>
+  </button>  -->
+</buttons>
+
+<messages>
+    <message tag="processing">
+        <info text="..processing.." trans="..처리 중.."/>
+    </message>
+
+    <message tag="prefix_missing">
+        <info text="Could not find a proper prefix!" trans="적절한 접두사를 찾을 수 없습니다!"/>
+    </message>
+
+    <message tag="suffix_missing">
+        <info text="Could not find a proper suffix!" trans="적절한 접미사를 찾을 수 없습니다!"/>
+    </message>
+
+    <message tag="name_missing">
+        <info text="Please define a new name first!" trans="먼저 새 이름을 정의해 주세요!"/>
+    </message>
+
+    <message tag="no_qpick">
+        <info text="No QPicked meshes were found!" trans="QPicked 메시지가 발견되지 않았습니다!"/>
+    </message>
+
+    <message tag="no_bgroup">
+        <info text="Please select a Subtool within a Boolean Group!" trans="Boolean 그룹 내에서 Subtool을 선택해 주세요!"/>
+    </message>
+
+    <message tag="no_folder">
+        <info text="Please select a Subtool within a folder!" trans="폴더 내에서 Subtool을 선택해 주세요!"/>
+    </message>
+
+    <message tag="short_name">
+        <info text="Subtools where the resulting name would be less than 2 characters long got skipped!" trans="결과 이름이 2자 미만인 Subtool은 건너뛰었습니다!"/>
+    </message>
+
+    <message tag="qmerge">
+        <info text="Can't merge the Subtool with itself!" trans="Subtool을 자기 자신과 병합할 수 없습니다!"/>
+    </message>
+
+    <message tag="qpick_material">
+        <info text="QPick does not support the Apply/Clear Material functions!" trans="QPick은 재질 적용/삭제 기능을 지원하지 않습니다!"/>
+    </message>
+
+    <message tag="no_PolyMesh3D">
+        <info text="Please select a PolyMesh3D!" trans="PolyMesh3D를 선택해 주세요!"/>
+    </message>
+
+    <message tag="fjtools_rest">
+        <info text="FJTools was reset" trans="FJTools가 초기화되었습니다"/>
+    </message>
+
+    <message tag="update_check">
+        <info text="..checking for update.." trans="..업데이트 확인 중.."/>
+    </message>
+
+    <message tag="potential_update">
+        <info text="You can check one of the store pages to see if an update is available:\nTEST2" trans="업데이트가 있는지 확인하려면 상점 페이지를 확인하세요:\nTEST2"/>
+    </message>
+
+    <message tag="no_update">
+        <info text="There is no update available" trans="업데이트가 없습니다"/>
+    </message>
+
+    <message tag="new_update">
+        <info text="A new version of FJTools is available. You can get it from one of the stores below:\n" trans="새 버전의 FJTools가 출시되었습니다. 아래 상점에서 다운로드할 수 있습니다:\n"/>
+    </message>
+
+    <message tag="expert_modes">
+        <info text="Please select at least one mode from below" trans="아래에서 적어도 하나의 모드를 선택해 주세요"/>
+    </message>
+
+    <message tag="qpick_rename">
+        <info text="You have an active QPick selection. Renaming a selected mesh will cause issues. Do you want to clear the selection?" trans="활성화된 QPick 선택이 있습니다. 선택된 메쉬의 이름을 바꾸면 문제가 발생할 수 있습니다. 선택을 지우시겠습니까?"/>
+    </message>
+
+    <message tag="no_duplicates">
+        <info text="No duplicates were found" trans="중복 항목이 없습니다"/>
+    </message>
+
+    <message tag="some_duplicates">
+        <info text="Duplicate(s) was/were fixed and tagged with a _duplicate suffix" trans="중복 항목이 수정되어 _duplicate 접미사가 붙었습니다"/>
+    </message>
+
+    <message tag="sort_below">
+        <info text="Boolean Groups and folders are not supported!" trans="Boolean 그룹과 폴더는 지원되지 않습니다!"/>
+    </message>
+
+    <message tag="create_folder_folder">
+        <info text="Folders are not supported!" trans="폴더는 지원되지 않습니다!"/>
+    </message>
+
+    <message tag="create_folder_characters">
+        <info text="The name must contain at least 2 characters!" trans="이름은 최소 2자 이상이어야 합니다!"/>
+    </message>
+
+    <message tag="no_source">
+        <info text="Not a valid source to copy from" trans="복사할 유효한 소스가 아닙니다"/>
+    </message>
+
+    <message tag="no_valid_source">
+        <info text="Not a valid source to copy from" trans="복사할 유효한 소스가 아닙니다"/>
+    </message>
+
+    <message tag="no_source_defined">
+        <info text="You need to define a source via 'Copy from Tool'" trans="'Copy from Tool'을 통해 소스를 정의해야 합니다"/>
+    </message>
+
+    <message tag="same_target">
+        <info text="You can not paste in the same Tool you copied from!" trans="복사한 도구에 붙여넣을 수 없습니다!"/>
+    </message>
+
+    <message tag="delete_all">
+        <info text="Are you sure you want to proceed to delete all loaded tools, except the currently active one?" trans="현재 활성화된 도구를 제외한 모든 도구를 삭제하시겠습니까?"/>
+    </message>
+
+    <message tag="delete_all">
+        <info text="Are you sure you want to proceed to delete all loaded tools, except the currently active one?" trans="현재 활성화된 도구를 제외한 모든 도구를 삭제하시겠습니까?"/>
+    </message>
+
+    <message tag="swatch_txt_missing">
+        <info text="No Swatch_Values.txt was found" trans="Swatch_Values.txt 파일이 없습니다"/>
+    </message>
+
+    <message tag="no_imm">
+        <info text="Please Select an IMM Brush" trans="IMM 브러시를 선택해 주세요"/>
+    </message>
+
+    <message tag="writing_debug">
+        <info text="..writing debug file.." trans="..디버그 파일 작성 중.."/>
+    </message>
+
+    <message tag="debug_written">
+        <info text="A debug.txt file was added to the FJTools_1_5_Data folder" trans="디버그.txt 파일이 FJTools_1_5_Data 폴더에 추가되었습니다"/>
+    </message>
+
+
+
+
+
+<!-- QUICK MENU General -->
+    <message tag="qm_QuickSelect">
+        <info text="QuickSelect" trans="빠른 선택"/>
+    </message>
+
+    <message tag="qm_Color">
+        <info text="Color" trans="색상"/>
+    </message>
+
+    <message tag="qm_Naming">
+        <info text="Naming" trans="이름 지정"/>
+    </message>
+
+    <message tag="qm_Visibility">
+        <info text="Visibility" trans="가시성"/>
+    </message>
+
+    <message tag="qm_Manage">
+        <info text="Manage" trans="관리"/>
+    </message>
+
+    <message tag="qm_Modelling">
+        <info text="Modelling" trans="모델링"/>
+    </message>
+
+    <message tag="qm_All">
+        <info text="All" trans="전체"/>
+    </message>
+
+    <message tag="qm_Visible">
+        <info text="Visible" trans="보이는"/>
+    </message>
+
+    <message tag="qm_QPick">
+        <info text="QPick" trans="QPick"/>
+    </message>
+
+    <message tag="qm_Folder">
+        <info text="Folder" trans="폴더"/>
+    </message>
+
+    <message tag="qm_BGroup">
+        <info text="BGroup" trans="B그룹"/>
+    </message>
+
+    <message tag="qm_Prefix">
+        <info text="Prefix" trans="접두어"/>
+    </message>
+
+    <message tag="qm_Suffix">
+        <info text="Suffix" trans="접미어"/>
+    </message>
+
+    <message tag="qm_Selected">
+        <info text="Selected" trans="선택됨"/>
+    </message>
+
+<!-- QUICK MENU General END -->
+
+<!-- QUICK MENU -->
+    <message tag="qm_QMerge">
+        <info text="QMerge" trans="QMerge"/>
+    </message>
+
+    <message tag="qm_QColor">
+        <info text="QColor" trans="QColor"/>
+    </message>
+
+    <message tag="qm_QHideGrp">
+        <info text="QHideGrp" trans="QHideGrp"/>
+    </message>
+
+    <message tag="qm_QHide">
+        <info text="QHide" trans="QHide"/>
+    </message>
+
+    <message tag="qm_QIsoGrp">
+        <info text="QIsoGrp" trans="QIsoGrp"/>
+    </message>
+
+    <message tag="qm_QSplit">
+        <info text="QSplit" trans="QSplit"/>
+    </message>
+
+    <message tag="qm_QMask">
+        <info text="QMask" trans="QMask"/>
+    </message>
+
+    <message tag="qm_QPick">
+        <info text="QPick" trans="QPick"/>
+    </message>
+
+    <message tag="qm_QAlign">
+        <info text="QAlign" trans="QAlign"/>
+    </message>
+
+    <message tag="qm_ClearQpick">
+        <info text="ClearQpick" trans="ClearQpick"/>
+    </message>
+
+    <message tag="qm_Swatchset">
+        <info text="Swatchset:" trans="Swatchset:"/>
+    </message>
+
+    <message tag="qm_Length">
+        <info text="Length:" trans="길이:"/>
+    </message>
+
+    <message tag="qm_Offset">
+        <info text="Offset:" trans="오프셋:"/>
+    </message>
+
+
+    <message tag="qm_Isolate">
+        <info text="Isolate" trans="격리"/>
+    </message>
+
+    <message tag="qm_ShowBut">
+        <info text="ShowBut" trans="보여주지만"/>
+    </message>
+
+    <message tag="qm_Show">
+        <info text="Show" trans="보기"/>
+    </message>
+
+    <message tag="qm_SingleHide">
+        <info text="Hide" trans="숨기기"/>
+    </message>
+
+    <message tag="qm_HideAll">
+        <info text="Hide All" trans="모두 숨기기"/>
+    </message>
+
+    <message tag="qm_Show_All">
+        <info text="Show All" trans="모두 보기"/>
+    </message>
+
+    <message tag="qm_Invert_Visibility">
+        <info text="Invert Visibility" trans="가시성 반전"/>
+    </message>
+
+    <message tag="qm_New_Name">
+        <info text="New Name" trans="새 이름"/>
+    </message>
+
+    <message tag="qm_Match_folder_name">
+        <info text="Match folder name" trans="폴더 이름 맞추기"/>
+    </message>
+
+    <message tag="qm_add_prefix">
+        <info text="Add prefix >" trans="접두어 추가 >"/>
+    </message>
+
+    <message tag="qm_add_suffix">
+        <info text="Add suffix >" trans="접미어 추가 >"/>
+    </message>
+
+    <message tag="qm_Remove">
+        <info text="Remove" trans="제거"/>
+    </message>
+
+    <message tag="qm_Replace">
+        <info text="Replace" trans="교체"/>
+    </message>
+
+    <message tag="qm_Fix_name_duplicates">
+        <info text="Fix name duplicates" trans="이름 중복 수정"/>
+    </message>
+
+    <message tag="qm_Grp_Vis">
+        <info text="Grp Vis" trans="그룹 가시성"/>
+    </message>
+
+    <message tag="qm_Auto_Grp">
+        <info text="Auto Grp" trans="자동 그룹"/>
+    </message>
+
+    <message tag="qm_BakeLayers">
+        <info text="BakeLayers" trans="레이어 굽기"/>
+    </message>
+
+    <message tag="qm_ApplyDyn">
+        <info text="ApplyDyn" trans="동적 적용"/>
+    </message>
+
+    <message tag="qm_ApplyArray">
+        <info text="ApplyArray" trans="배열 적용"/>
+    </message>
+
+    <message tag="qm_Clear_Mask">
+        <info text="Clear Mask" trans="마스크 제거"/>
+    </message>   
+
+    <message tag="qm_SortToTop">
+        <info text="SortToTop*" trans="상단 정렬*"/>
+    </message>
+
+    <message tag="qm_KeepTop">
+        <info text="*KeepTop" trans="*상단 고정"/>
+    </message>
+
+    <message tag="qm_SortToBot">
+        <info text="SortToBot" trans="하단 정렬"/>
+    </message>   
+
+    <message tag="qm_SortBelow">
+        <info text="SortBelow*" trans="아래에정렬*"/>
+    </message>
+
+    <message tag="qm_ToFolder">
+        <info text="ToFolder" trans="폴더로 이동"/>
+    </message>
+
+    <message tag="qm_Delete">
+        <info text="Delete" trans="삭제"/>
+    </message>   
+
+    <message tag="qm_Copy_Subt">
+        <info text="Copy_Subt" trans="항목복사"/>
+    </message>
+
+    <message tag="qm_Paste_Subt">
+        <info text="PasteSubt" trans="항목붙여넣기"/>
+    </message>
+
+    <message tag="qm_Delete_other_Tools">
+        <info text="Delete other Tools" trans="다른 도구 삭제"/>
+    </message>  
+
+    <message tag="qm_Mesh_per_Island">
+        <info text="Mesh per Island" trans="섬별 메쉬"/>
+    </message>   
+
+    <message tag="qm_Use_Brush_Size">
+        <info text="Use Brush Size" trans="브러시 크기 사용"/>
+    </message>   
+
+    <message tag="qm_EasyExtract">
+        <info text="EasyExtract" trans="EasyExtract"/>
+    </message>    
+
+    <message tag="qm_Half">
+        <info text="Half" trans="절반"/>
+    </message>     
+
+    <message tag="qm_EasyRebuild">
+        <info text="EasyRebuild" trans="EasyRebuild"/>
+    </message>       
+
+    <message tag="qm_Mirror">
+        <info text="Mirror" trans="거울"/>
+    </message>      
+
+    <message tag="qm_M_Weld">
+        <info text="M&Weld" trans="미러&용접"/>
+    </message>      
+
+    <message tag="qm_M_Merge">
+        <info text="M&Merge" trans="미러&병합"/>
+    </message>    
+
+    <message tag="qm_Local">
+        <info text="Local" trans="로컬"/>
+    </message>    
+
+    <message tag="qm_X">
+        <info text="X" trans="X"/>
+    </message>    
+
+    <message tag="qm_Y">
+        <info text="Y" trans="Y"/>
+    </message>  
+
+    <message tag="qm_Z">
+        <info text="Z" trans="Z"/>
+    </message>  
+
+    <message tag="qm_Sync">
+        <info text="<< Sync" trans="<동기화"/>
+    </message>   
+
+    <message tag="qm_CopyPanel">
+        <info text="Copy Panel" trans="패널 복사"/>
+    </message>  
+
+    <message tag="qm_PastePanel">
+        <info text="Paste Panel" trans="패널 붙여넣기"/>
+    </message>  
+
+    <message tag="qm_Delete">
+        <info text="Delete" trans="삭제"/>
+    </message>  
+
+<!-- QUICK MENU END-->
+
+
+<!-- STR ASK -->
+    <message tag="ask_subtool_name">
+        <info text="How do you want to name your Subtools?" trans="서브툴의 이름을 어떻게 지정하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_subtool_prefix">
+        <info text="Which prefix should be added?" trans="어떤 접두어를 추가하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_subtool_suffix">
+        <info text="Which suffix should be added?" trans="어떤 접미어를 추가하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_color_range">
+        <info text="Who many colors should be randomized" trans="몇 가지 색상을 무작위로 지정하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_swatch_set">
+        <info text="Which Swatch Set do you want to use?" trans="어떤 색상 세트를 사용하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_color_offset">
+        <info text="How far do you want to offset your color range?" trans="색상 범위를 얼마나 이동시키시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_remesh_resolution">
+        <info text="How many polygonss are you aiming for?" trans="몇 개의 폴리곤을 목표로 하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_string_remove">
+        <info text="Which section of the name should be deleted?" trans="이름에서 어떤 부분을 삭제하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_string_replace_target">
+        <info text="Which section of the name should be replaced?" trans="이름에서 어떤 부분을 교체하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_string_replace_string">
+        <info text="With what should the section be replaced with?" trans="그 부분을 무엇으로 교체하시겠습니까?"/>
+    </message>  
+
+    <message tag="ask_folder_name">
+        <info text="How should the folder be named?" trans="폴더의 이름을 어떻게 지정하시겠습니까?"/>
+    </message>  
+
+<!-- STR ASK END-->
+
+<!-- System Messages -->
+    <message tag="old_version">
+        <info text="Your Version of ZBrush is not supporting FJTools" trans="현재 사용 중인 ZBrush 버전은 FJTools를 지원하지 않습니다"/>
+    </message>  
+
+    <message tag="new_version_availible">
+        <info text="There is a newer version of FJTools available!" trans="새로운 버전의 FJTools가 있습니다!"/>
+    </message> 
+
+    <message tag="reinstall_plugin">
+        <info text="Please Reinstall FJTools" trans="FJTools를 다시 설치해주세요"/>
+    </message> 
+
+    <message tag="thank_you">
+        <info text="Thank you for installing FJTools! ZBrush will be closed now, to complete the installation. On the next startup FJTools will be available in your Zplugin palette." trans="FJTools 설치해 주셔서 감사합니다! 이제 설치를 완료하기 위해 ZBrush가 종료됩니다. 다음 시작 시 Zplugin 패널에서 FJTools를 사용할 수 있습니다."/>
+    </message> 
+
+    <message tag="reset_plugin">
+        <info text="Are you sure you want to reset FJTools?" trans="FJTools를 초기화하시겠습니까?"/>
+    </message> 
+
+    <message tag="explorer_issue">
+        <info text="C:\Windows\explorer.exe was not found. Please select the Windows folder on your workstation" trans="C:\Windows\explorer.exe를 찾을 수 없습니다. 작업 중인 컴퓨터의 Windows 폴더를 선택해주세요"/>
+    </message>  
+
+
+<!-- System Messages End-->
+
+
+  <!-- <message tag=""
+    <title text="" trans=""/>
+    <info text="" trans=""/>
+  </message> -->
+
+
+</messages>

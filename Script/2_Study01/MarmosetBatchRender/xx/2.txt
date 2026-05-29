@@ -1,0 +1,8 @@
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\GO\CH_SKM_GO_GuardTowerSkull_A01\04_Marmoset\CH_SKM_GO_GuardTowerSkull_A01.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\GO\CH_SKM_GO_MainTowerEagle_B01\4_Marmoset\CH_SKM_GO_MainTowerEagle_B01.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\GO\CH_SKM_GO_MainTowerSkull_A01\04_Marmoset\CH_SKM_GO_MainTowerSkull_A01.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\GO\CH_SKM_GO_MainTowerEagle_C01\4_Marmoset\CH_SKM_GO_MainTowerEagle_C01.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\GO\CH_SKM_GO_MainTowerEagle_A01\04_Marmoset\CH_SKM_GO_MainTowerEagle_A01.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\GO\CH_SKM_GO_GuardTowerEagle_C01\4_Marmoset\CH_SKM_GO_GuardTowerEagle_C01.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\GO\CH_SKM_GO_GuardTowerEagle_A01\04_Marmoset\CH_SKM_GO_GuardTowerEagle_A01.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\GO\CH_SKM_GO_GuardTowerEagle_B01\4_Marmoset\CH_SKM_GO_GuardTowerEagle_B01.tbscene

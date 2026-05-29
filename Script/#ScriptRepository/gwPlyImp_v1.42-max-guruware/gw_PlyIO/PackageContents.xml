@@ -1,0 +1,41 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<ApplicationPackage 
+    SchemaVersion="1.0" 
+    ProductType="Application" 
+    AutodeskProduct="3ds Max" 
+    AppVersion="1.4.2"
+    ProductCode="5D8BE18A-34F2-42F2-82B3-14D73024C66A"
+    UpgradeCode="3F268A64-0DE9-47FF-88A0-0D43795AAE53"
+    Name="PlyIO for 3ds Max"
+    Description="PlyIO for 3ds Max">
+
+  <CompanyDetails Name='guruware' Url='http://guruware.at' />
+    <Components Description="plugins parts">
+      <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2017" SeriesMax="2017"/>
+      <ComponentEntry ModuleName=".\Contents\2017\gw_plyIO.dli" />
+    </Components>
+    <Components Description="plugins parts">
+      <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2018" SeriesMax="2018"/>
+      <ComponentEntry ModuleName=".\Contents\2018\gw_plyIO.dli" />
+    </Components>
+    <Components Description="plugins parts">
+      <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2019" SeriesMax="2019"/>
+      <ComponentEntry ModuleName=".\Contents\2019\gw_plyIO.dli" />
+    </Components>
+    <Components Description="plugins parts">
+      <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2020" SeriesMax="2020"/>
+      <ComponentEntry ModuleName=".\Contents\2020\gw_plyIO.dli" />
+    </Components>
+    <Components Description="plugins parts">
+      <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2021" SeriesMax="2021"/>
+      <ComponentEntry ModuleName=".\Contents\2021\gw_plyIO.dli" />
+    </Components>
+    <Components Description="plugins parts">
+      <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2022" SeriesMax="2022"/>
+      <ComponentEntry ModuleName=".\Contents\2022\gw_plyIO.dli" />
+    </Components>
+    <Components Description="plugins parts">
+      <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2023" SeriesMax="2023"/>
+      <ComponentEntry ModuleName=".\Contents\2023\gw_plyIO.dli" />
+    </Components>
+</ApplicationPackage>

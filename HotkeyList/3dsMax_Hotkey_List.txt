@@ -1,0 +1,48 @@
+SelectByAngle : ctl sht 1 
+NumericFace43F : 0
+
+connect : e
+
+screen view : sht o 
+local view : o 
+C
+FaceConvertConnectVertex : alt e
+target weld mode  : ctl t 
+
+cap  : sht c 
+FaceConvertConnectVertex : alt e
+
+------------------------------------------------------
+Poly Shift : Alt + S
+Poly Shift Selection only : F6
+
+Poly Shift : Alt + 1 
+Poly Shift Selection only : Alt + 2
+
+Conform : Alt + 3
+Conform Relax : Alt + 4 
+Conform Move : Alt + 5 
+
+Paint Deform : Alt + T
+------------------------------------------------------
+Constraints Edge : Sht + X 
+------------------------------------------------------
+Soft Selection : B
+Edge Distance : J
+Falloff : N
+------------------------------------------------------
+View <> Local : Y 
+Align Pivot : U
+Viewport Clipping Toggle  : ' 
+------------------------------------------------------
+Relax : Sht + R
+Bridge2 : Sht + B
+Split : Ctl + B
+Paint Connect : V
+Quick Slice Mode : Ctrl + Sft + Q 
+------------------------------------------------------
+Shift + J : Braket Toggle
+Alt + J : Highlights Toggle
+------------------------------------------------------
+UV Packing Layout : L
+------------------------------------------------------

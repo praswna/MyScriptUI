@@ -1,0 +1,7 @@
+name "AssemblyTool"
+version 1
+
+treeMove "AssemblyTool" to "$temp"
+
+run "AssemblyTool_Installer.ms"
+drop "AssemblyTool_Installer.ms"

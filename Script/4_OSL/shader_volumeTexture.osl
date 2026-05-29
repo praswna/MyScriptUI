@@ -1,0 +1,27 @@
+shader volumeTexture(
+  point Vector = P,
+  int num_planes = 1,
+  output color colorData = 1,
+  output float nonColorData = 1,
+  ){
+    float x = Vector[0];
+    float y = Vector[1];
+    float z = Vector[2];
+
+    int pos = (int)(z*num_planes);
+    if (pos < 0 || pos >= num_planes) {
+        colorData = -1;
+        nonColorData = -1;
+        return;
+    }
+    // Modify the lines below for your path and filenames
+    string path  = "D:/MD_Work/Body_Segmentation/Reference/RA30/d/1/";
+    string file  = format("img_%04d.png", pos + 1);
+    string fname = concat(path, file);
+
+    colorData    = texture(fname, x, 1.0 - y);
+    nonColorData = texture(fname, x, 1.0 - y);
+
+}
+
+

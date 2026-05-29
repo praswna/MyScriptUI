@@ -1,0 +1,2 @@
+
+if $.showVertexColors == true then 

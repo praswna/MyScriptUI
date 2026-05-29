@@ -1,0 +1,14 @@
+[Browser]
+cmd_properties
+cmd_settings
+cmd_about
+_separator_
+cmd_onTop
+
+[View]
+cmd_properties
+cmd_settings
+cmd_about
+_separator_
+cmd_onTop
+cmd_zoom100

@@ -1,0 +1,89 @@
+//ZBRUSH MACRO - Recorded in ZBrush version 4.6
+//Created by Daniel Molnar
+//Contact me: kmolnardaniel@gmail.com
+//www.artstation.com/artist/kmdan
+
+[ISubPalette,"ZPlugin:Styx"]
+[ISubPalette,"ZPlugin:Styx:ImportExport"]
+
+[IButton,"ZPlugin:Styx:ImportExport:ExpM","Export OBJ and allow multiple groups",
+[IShowActions,0]
+[IConfig,4.6]
+
+
+[FileNameSetNext,"C:\temp\exported.OBJ"][IPress,Tool:Export]
+
+
+[VarSet,subName,[IGetTitle,Tool:Item Info]]
+[VarSet,subName,[StrExtract, subName, 0, [StrLength,subName]-2]]
+[VarSet, subName, [StrMerge, "g ", subName]]
+
+
+[VarSet,newFile,"exported"]
+[VarSet,groupName,subName]
+[VarSet, currCurPos,0] //where is the cursor in the memory block
+[VarSet, lineNumber,0] //the number of lines in the file
+[VarSet, lineContent,""]
+[MemCreateFromFile, myTempData, "C:\temp\exported.OBJ"]
+
+
+[VarSet, emptyLine," "]
+
+//Szuri, hogy a 500000-nel kisebb fileokat scanneli csak nevre
+[If, [MemGetSize, myTempData]<3900000,
+	
+	
+	[Loop, [MemGetSize, myTempData],
+		[MemReadString, myTempData, lineContent, currCurPos, 1]
+		//[Note,lineContent]
+		
+		
+		[VarSet, hit, [StrFind, "g ", lineContent]]
+		[If, hit==0,
+			//[Loop, [StrLength,lineContent]-1, [VarSet,emptyLine,[StrMerge,emptyLine," "]]]
+			
+			
+			[If, [StrLength,groupName]+1>[StrLength,lineContent],
+				[MemResize, myTempData, [MemGetSize, myTempData]+([StrLength,groupName]+1-[StrLength,lineContent])]
+				[MemMove, myTempData, currCurPos+[StrLength,lineContent], currCurPos+[StrLength,lineContent]+([StrLength,groupName]+1-[StrLength,lineContent]), [MemGetSize, myTempData]-currCurPos-[StrLength,lineContent]]
+				[MemWriteString, myTempData, groupName, currCurPos, 1]
+			]
+			
+			[If, [StrLength,groupName]+1<[StrLength,lineContent],
+				[MemWriteString, myTempData, groupName, currCurPos, 1]
+				[MemMove, myTempData, currCurPos+[StrLength,lineContent], currCurPos+[StrLength,groupName], [MemGetSize, myTempData]-currCurPos-[StrLength,lineContent]]
+				[MemResize, myTempData, [MemGetSize, myTempData]-([StrLength,lineContent]-[StrLength, groupName])]
+			]
+			
+			[If, [StrLength,groupName]+1==[StrLength,lineContent],
+				[MemWriteString, myTempData, groupName, currCurPos, 1]
+				
+			]
+			
+			
+			
+			[MemSaveToFile, myTempData, "C:\temp\exported.OBJ",1]
+			[LoopExit]
+		]
+		[VarSet, currCurPos, currCurPos+[StrLength,lineContent]+1]
+		//[Note, currCurPos]
+		[VarSet, lineNumber, lineNumber+1]
+		//[Note, lineNumber]
+		
+		
+		[If, currCurPos+5>[MemGetSize, myTempData] ,
+			[LoopExit]
+		]
+	]	
+
+
+	
+
+, //Else sima import
+	
+	
+
+]
+[MemDelete, myTempData]
+
+]

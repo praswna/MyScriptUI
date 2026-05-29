@@ -1,0 +1,1335 @@
+<buttons>
+
+<!-- TITLE -->
+  <button path="Zplugin:FJTools:Title">
+    <title text="Title" trans="Título"/>
+    <info text="Opens your browser and forwards to the plugin's help page, where you can find tutorial videos explaining all aspects of the plugin" trans="Abre tu navegador y te lleva a la página de ayuda del plugin, donde puedes encontrar videos tutoriales que explican todos los aspectos del plugin"/>
+  </button>
+<!-- TITLE END-->
+
+
+
+<!-- SETTINGS -->
+  <button path="Zplugin:FJTools:SettingsToggle">
+      <title text="SettingsToggle" trans="Ajustes"/> 
+      <info text="Opens the settings, where you can adjust FJTools to you needs" trans="Abre los ajustes, donde puedes ajustar FJTools a tus necesidades"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Quickmenu">
+      <title text="- Quickmenu" trans="- Menú Rápido"/> 
+      <info text="The settings below affect the Quickmenu" trans="Los ajustes a continuación afectan al Menú Rápido"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Start with Pie menu">
+      <title text="Start with Pie menu" trans="Empezar con el Menú Circular"/> 
+      <info text="When enabled the Quickmenu will open up in the state it was left in. Otherwise the pie menu will be the starting point" trans="Cuando está activado, el Menú Rápido se abrirá en el estado en que lo dejaste. De lo contrario, el menú circular será el punto de inicio"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- QuickSelect">
+      <title text="- QuickSelect" trans="- QuickSelect"/> 
+      <info text="The settings below affect the QuickSelect feature" trans="Los ajustes a continuación afectan la función de Selección Rápida"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Prevent QHiding activ Subtool">
+      <title text="Prevent QHiding activ Subtool" trans="Prevenir que el Subtool activo sea ocultado por QHide"/> 
+      <info text="When enabled, the currently selected Subtool will not be affected by QHide. Which prevents situations, where the selected Subtool got unintentionally hidden" trans="Cuando está activado, el Subtool actualmente seleccionado no se verá afectado por QHide. Esto previene situaciones en las que el Subtool seleccionado se oculte accidentalmente"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Color">
+      <title text="- Color" trans="- Color"/> 
+      <info text="The settings below affect the Color section" trans="Los ajustes a continuación afectan la sección de Color"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Disable Texture when colorizing">
+      <title text="Disable Texture when colorizing" trans="Desactivar Textura al colorear"/> 
+      <info text="When enabled, active Texturemaps will be disabled, as the Polypaint below would not be visible otherwise. The link to the textures will be still intact, and can be easily reenabled in Tool>Texture Map>Texture On" trans="Cuando está activado, los mapas de textura activos serán desactivados, ya que el Polypaint debajo no sería visible de otra manera. El vínculo con las texturas permanecerá intacto y podrá reactivarse fácilmente en Tool>Mapa de Textura>Textura Activada"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Naming">
+      <title text="- Naming" trans="- Nombrado"/> 
+      <info text="The settings below affect the Naming section" trans="Los ajustes a continuación afectan la sección de Nombres"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Prevent double affix">
+      <title text="Prevent double affix" trans="Prevenir sufijo o prefijo doble"/> 
+      <info text="When toggled, Add Prefix and Add Suffix will skip adding an affix if the same one is already in place. \C828282 _high would be added to arm, but not to arm_high" trans="Cuando está activado, Añadir Prefijo y Añadir Sufijo omitirán añadir un sufijo o prefijo si ya está presente el mismo. \C828282 _high sería añadido a 'arm', pero no a 'arm_high'"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Manage-Subtools">
+      <title text="- Manage-Subtools" trans="- Gestionar Subtools"/> 
+      <info text="The settings below affect the Manage-Subtools section" trans="Los ajustes a continuación afectan la sección de Gestionar Subtools"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Paste folder structure">
+      <title text="Paste folder structure" trans="Pegar estructura de carpeta"/> 
+      <info text="When active the Paste Selected function will recreate the folder structure of all pasted Subtools. If disabled no folders will be created when pasting" trans="Cuando está activado, la función Pegar Seleccionado recreará la estructura de carpetas de todos los Subtools pegados. Si está desactivado no se crearán carpetas al pegar"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Modelling">
+      <title text="- Modelling" trans="- Modelado"/> 
+      <info text="The settings below affect the Modelling section" trans="Los ajustes a continuación afectan la sección de Modelado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Clear selection after placing">
+      <title text="Clear selection after placing" trans="Limpiar selección después de colocar"/> 
+      <info text="The selection (mask/isolated areas) gets cleared after using EasyExtract/EasyRebuild and placing primitives" trans="La selección (máscara/áreas aisladas) se limpia después de usar EasyExtract/EasyRebuild y colocar primitivas"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Technical">
+      <title text="- Technical" trans="- Técnico"/> 
+      <info text="The functions below are intended to help, should you run into issues with FJTools" trans="Las funciones a continuación están diseñadas para ayudar si tienes problemas con FJTools"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Reload FJTools">
+      <title text="Reload FJTools" trans="Recargar FJTools"/> 
+      <info text="When pressed, FJTools will be reloaded. This can help e.g. when switch buttons get unresponsive. After pressing FJTools be sorted to the bottom of the ZPlugin list and will remain there until the next restart" trans="Cuando se presiona, FJTools será recargado. Esto puede ayudar, por ejemplo, cuando los botones de cambio dejan de responder. Después de presionar, FJTools será ordenado al final de la lista de ZPlugin y permanecerá allí hasta el próximo reinicio"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Reset FJTools">
+      <title text="Reset FJTools" trans="Restablecer FJTools"/> 
+      <info text="Reset FJTools back to defaults" trans="Restablecer FJTools a los valores predeterminados"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Monthly update check">
+      <title text="Monthly update check" trans="Verificación mensual de actualizaciones"/> 
+      <info text="When active once a month an update-check will be done" trans="Cuando está activado, se realizará una verificación de actualizaciones una vez al mes"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Check for update">
+      <title text="Check for update" trans="Verificar actualizaciones"/> 
+      <info text="Checks if there is a newer version of FJTools available" trans="Verifica si hay una versión más nueva de FJTools disponible"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:- Feedback">
+      <title text="- Feedback" trans="- Comentarios"/> 
+      <info text="Use the buttons below to get in touch with other users and me to talk about the FJTools" trans="Usa los botones a continuación para ponerte en contacto con otros usuarios y conmigo para hablar sobre FJTools"/>
+  </button>
+
+
+  <button path="Zplugin:FJTools:Settings:- Social">
+      <title text="- Social" trans="- Social"/> 
+      <info text="Use the buttons below to get in touch with other users and me to talk about the FJTools" trans="Usa los botones a continuación para ponerte en contacto con otros usuarios y conmigo para hablar sobre FJTools"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Settings:Polycount">
+      <title text="Polycount" trans="Polycount"/> 
+      <info text="Opens your browser and forwards to the plugin's thread on Polycount" trans="Abre tu navegador y te lleva al hilo del plugin en Polycount"/>
+  </button>
+
+<button path="Zplugin:FJTools:Settings:Discord">
+    <title text="Discord" trans="Discord"/>
+    <info text="Opens your browser and forwards to the FJTools Discord server" trans="Abre tu navegador y reenvía al servidor Discord de FJTools"/>
+</button>
+
+  <button path="Zplugin:FJTools:Settings:ArtStation">
+      <title text="ArtStation" trans="ArtStation"/>
+      <info text="Opens your browser and forwards to ArtStation" trans="Abre tu navegador y te lleva a ArtStation"/>
+  </button>
+<!-- SETTINGS END-->
+
+
+
+
+<!-- QUICK MENU-->
+  <button path="Zplugin:FJTools:QuickMenu">
+      <info text="The QuickMenu offers an intuitive way to access all features of FJTool  via a pop-up menu\n\C828282assigning a hotkey is essential!" trans="El Menú Rápido ofrece una forma intuitiva de acceder a todas las funciones de FJTool a través de un menú emergente\n\C828282asignar una tecla de acceso rápido es esencial!"/>
+  </button>
+<!-- QUICK MENU END-->
+
+
+
+<!-- QUICKSELECT-->
+  <button path="Zplugin:FJTools:Quickselect">
+      <title text="QuickSelect" trans="QuickSelect"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QuickSelect">
+      <info text="Depending on the set mode, this button executes the selected function on the Subtool/Polygroup below the cursor\n\C828282 assigning a hotkey is essential!" trans="Dependiendo del modo establecido, este botón ejecuta la función seleccionada en el Subtool/Polygroup debajo del cursor\n\C828282 asignar una tecla de acceso rápido es esencial!"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QHide">
+      <title text="QHide" trans="QHide"/> 
+      <info text="Hides the Subtool below the cursor" trans="Oculta el Subtool debajo del cursor"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QHideGrp">
+      <title text="QHideGrp" trans="QHideGrp"/> 
+      <info text="Hides all Subtools of the same group as the one below your cursor. The group is defined by the setting of the Visibility section" trans="Oculta todos los Subtools del mismo grupo que el que está debajo de tu cursor. El grupo se define por la configuración de la sección de Visibilidad"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QIsoGrp">
+      <title text="QIsoGrp" trans="QIsoGrp"/> 
+      <info text="Isolates all Subtools of the same group as the one below your cursor. The group is defined by the setting of the Visibility section" trans="Aísla todos los Subtools del mismo grupo que el que está debajo de tu cursor. El grupo se define por la configuración de la sección de Visibilidad"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QMerge">
+      <title text="QMerge" trans="QMerge"/> 
+      <info text="Merges the currently selected Subtool with the Subtool below the cursor" trans="Fusiona el Subtool seleccionado actualmente con el Subtool debajo del cursor"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QSplit">
+      <title text="QSplit" trans="QSplit"/> 
+      <info text="Splits the Polygroup below the cursor of the currently selected Subtool" trans="Divide el Polygroup debajo del cursor del Subtool seleccionado actualmente"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QMask">
+      <title text="QMask" trans="QMask"/> 
+      <info text="Masks the Polygroup below the cursor of the selected Subtool" trans="Enmascara el Polygroup debajo del cursor del Subtool seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QPick">
+      <title text="QPick" trans="QPick"/> 
+      <info text="QPick will allow you select multiple Subtools, which then can be used by other features of the plugin. To prevent issues, make sure not to have name duplicates. Naming>Fix name duplicates might come in handy" trans="QPick te permitirá seleccionar múltiples Subtools, que luego podrán ser utilizados por otras funciones del plugin. Para evitar problemas, asegúrate de no tener duplicados de nombres. Naming>Corregir duplicados de nombres podría ser útil"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QColor">
+      <title text="QColor" trans="QColor"/> 
+      <info text="Colorize the Subtool below the cursor, with the color set in the Color section. Hovering over the selected Subtool will colorize the Polygroup below the cursor. Use QColor on the canvas to tint it as a whole" trans="Colorea el Subtool debajo del cursor, con el color establecido en la sección de Color. Al pasar el cursor sobre el Subtool seleccionado, se coloreará el Polygroup debajo del cursor. Usa QColor en el lienzo para teñirlo por completo"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:QAlign">
+      <title text="QAlign" trans="Alineación Q"/> 
+      <info text="Aligns the selected Subtool with the one below the cursor. A popup will give you different alignment options" trans="Alinea el Subtool seleccionado con el que está debajo del cursor. Un popup te dará diferentes opciones de alineación"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Quickselect:ClearQPick">
+      <title text="ClearQPick" trans="LimpQPick"/> 
+      <info text="Deselects all QPicked Subtools. Should there still be Subtools selected after running the function, it indicates that these Subtools don't have unique names. To clear remaining Subtools QPick them twice, or use Color>Clear Material" trans="Deselecciona todos los Subtools QPick. Si aún hay Subtools seleccionados después de ejecutar la función, indica que esos Subtools no tienen nombres únicos. Para limpiar los Subtools restantes, selecciona QPick dos veces o usa Color>Limpiar Material"/>
+  </button>
+<!-- QUICKSELECT END-->
+
+
+
+
+
+<!-- COLOR -->
+  <button path="Zplugin:FJTools:Color">
+      <title text="Color" trans="Color"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Color:SwatchSet">
+      <title text="SwatchSet" trans="Conjunto de muestras"/> 
+      <info text="Use this slider to define which Swatch Set to load. The sets are defined in the FJTools_1_5_Data folder. New ones can easily be created by duplicating an existing set and counting up the number" trans="Use este control deslizante para definir qué conjunto de muestras cargar. Los conjuntos están definidos en la carpeta FJTools_1_5_Data. Los nuevos se pueden crear fácilmente duplicando un conjunto existente y contando el número"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:OpenSwatchSetFolder">
+      <title text="OpenSwatchSetFolder" trans="Abrir carpeta de conjunto de muestras"/> 
+      <info text="Opens the folder in the explorer with the definition of the selected Swatch Set" trans="Abre la carpeta en el explorador con la definición del conjunto de muestras seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Random">
+      <info text="Random - Generates a random color once for all Subtool \n\C828282(all Subtools will have the same random color applied)" trans="Aleatorio - Genera un color aleatorio una vez para todos los Subtools \n\C828282(todos los Subtools tendrán el mismo color aleatorio aplicado)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Shuffle">
+      <info text="Shuffle - Generates a random color for each Subtool\n\C828282(each Subtool will have a unique color applied)" trans="Mezclar - Genera un color aleatorio para cada Subtool\n\C828282(cada Subtool tendrá un color único aplicado)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:User">
+      <info text="User - Uses the currently selected Main Color as fill color" trans="Usuario - Usa el color principal actualmente seleccionado como color de relleno"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ApplyMaterial">
+      <info text="Apply Material - Applies the currently selected material. Does not affect Polypaint" trans="Aplicar material - Aplica el material seleccionado actualmente. No afecta el Polypaint"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ClearMaterial">
+      <info text="Clear Material - Removes the currently applied material. Does not affect Polypaint" trans="Eliminar material - Elimina el material aplicado actualmente. No afecta el Polypaint"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Range">
+      <info text="Range - Randomly selects colors within the defined range below" trans="Rango - Selecciona colores aleatorios dentro del rango definido abajo"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ShuffleRandomToggle">
+      <info text="Shuffle Random - When active the Range-function doesn't select a random color of the defined range, but applies them in order. This makes sure the least multiples are applied" trans="Mezcla aleatoria - Cuando está activado, la función de rango no selecciona un color aleatorio dentro del rango definido, sino que los aplica en orden. Esto asegura que se apliquen las mínimas repeticiones"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ShuffleRandomToggleActive">
+      <info text="Shuffle Random - When active the Range-function doesn't select a random color of the defined range, but applies them in order. This makes sure the least multiples are applied" trans="Mezcla aleatoria - Cuando está activado, la función de rango no selecciona un color aleatorio dentro del rango definido, sino que los aplica en orden. Esto asegura que se apliquen las mínimas repeticiones"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:ShowPolyPaint">
+      <info text="Displays Polypaint of all Subtool of the selected range" trans="Muestra el Polypaint de todos los Subtools del rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:HidePolyPaint">
+      <info text="Hides Polypaint of all Subtool of the selected range" trans="Oculta el Polypaint de todos los Subtools del rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:PolygroupToPolyPaint">
+      <info text="Uses the Subtools Polygroup colors to colorize the Subtools of the selected range" trans="Usa los colores de los Polygroup de los Subtools para colorear los Subtools del rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:AutoGrpToggle">
+      <info text="Runs the ZBrush Auto Groups function before converting to Polypaint. \C828282All individual meshes of a subtool will get a different color" trans="Ejecuta la función de Auto Grupos de ZBrush antes de convertir a Polypaint. \C828282Todas las mallas individuales de un subtool recibirán un color diferente"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:RangeLength">
+      <title text="RangeLength" trans="LongitudRrango"/> 
+      <info text="Define the amount of colors which should be used for randomisation" trans="Define la cantidad de colores que deben ser utilizados para la aleatorización"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:RangeOffset">
+      <title text="RangeOffset" trans="RangoCompensación"/> 
+      <info text="Offset the range of the selected colors which should be used for randomisation" trans="Desplazar el rango de los colores seleccionados que deben usarse para la aleatorización"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:All">
+      <title text="All" trans="Todos"/> 
+      <info text="Colorize all Subtools" trans="Colorear todos los Subtools"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Visible">
+      <info text="Colorize all visible Subtools" trans="Colorear todos los Subtools visibles"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:QPick">
+      <info text="Colorize all Subtools that are selected via QPick" trans="Colorear todos los Subtools que están seleccionados mediante QPick"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Folder">
+      <info text="Colorize all Subtools within the same folder" trans="Colorear todos los Subtools dentro de la misma carpeta"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:BGroup">
+      <info text="Colorize all Subtools within the same Boolean Group" trans="Colorear todos los Subtools dentro del mismo grupo booleano"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Prefix">
+      <info text="Colorize all Subtools that share the same prefix as the selected" trans="Colorear todos los Subtools que comparten el mismo prefijo que el seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Suffix">
+      <info text="Colorize all Subtools that share the same suffix as the selected" trans="Colorear todos los Subtools que comparten el mismo sufijo que el seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Color:Selected">
+      <title text="Selected" trans="Seleccionado"/> 
+      <info text="Colorize the selected Subtool" trans="Colorear el Subtool seleccionado"/>
+  </button>
+<!-- COLOR END-->
+
+
+
+
+
+<!-- NAMING -->
+  <button path="Zplugin:FJTools:Naming">
+      <title text="Naming" trans="Nombrado"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:All">
+      <info text="When toggled, the following naming functions will affect all Subtools" trans="Cuando se activa, las siguientes funciones de nombrado afectarán a todos los Subtools"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Visible">
+      <info text="When toggled, the following naming functions will affect all visible Subtools" trans="Cuando se activa, las siguientes funciones de nombrado afectarán a todos los Subtools visibles"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:QPick">
+      <info text="When toggled, the following naming functions will affect all QPicked Subtools" trans="Cuando se activa, las siguientes funciones de nombrado afectarán a todos los Subtools QPickeados"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Folder">
+      <info text="When toggled, the following naming functions will affect all Subtools  within the same folder as the selected Subtool" trans="Cuando se activa, las siguientes funciones de nombrado afectarán a todos los Subtools dentro de la misma carpeta que el Subtool seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:BGroup">
+      <info text="When toggled, the following naming functions will affect all Subtools  within the same boolean group as the selected Subtool" trans="Cuando se activa, las siguientes funciones de nombrado afectarán a todos los Subtools dentro del mismo grupo booleano que el Subtool seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:New Name  >">
+      <title text="New Name  >" trans="NuevoNombre  >"/> 
+      <info text="Renames all Subtools of the selected range to the defined name" trans="Renombra todos los Subtools del rango seleccionado con el nombre definido"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:NEWNAME">
+      <title text="NEWNAME" trans="NUEVONOMBRE"/> 
+      <info text="Click here to define a new name" trans="Haz clic aquí para definir un nuevo nombre"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Use Folder Name">
+      <title text="Use Folder Name" trans="Usar nombre de carpeta"/> 
+      <info text="Renames all Subtools of the selected range to the name of their parent folder" trans="Renombra todos los Subtools del rango seleccionado con el nombre de la carpeta principal"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:+  pref">
+      <title text="+  pref" trans="+  pref"/> 
+      <info text="Adds the defined prefix to the New Name and the Use Folder Name function" trans="Agrega el prefijo definido a la función de Nuevo Nombre y Usar nombre de carpeta"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Add prefix >">
+      <title text="Add prefix >" trans="AgrePrefijo>"/> 
+      <info text="Adds a prefix to all Subtools of the selected range" trans="Agrega un prefijo a todos los Subtools del rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Prefix ">
+      <info text="Click here to define a new prefix" trans="Haz clic aquí para definir un nuevo prefijo"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:+  suf">
+      <title text="+  suf" trans="+  suf"/> 
+      <info text="Adds the defined suffix to the New Name and the Use Folder Name function" trans="Agrega el sufijo definido a la función de Nuevo Nombre y Usar nombre de carpeta"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Add suffix >">
+      <title text="Add suffix >" trans="AgreSufijo>"/> 
+      <info text="Adds a suffix to all Subtools of the selected range" trans="Agrega un sufijo a todos los Subtools del rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Suffix ">
+      <info text="Click here to define a new suffix" trans="Haz clic aquí para definir un nuevo sufijo"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Remove">
+      <title text="Remove" trans="Eliminar"/> 
+      <info text="Removes a name section of all Subtools of the selected mode" trans="Elimina una sección del nombre de todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Replace">
+      <title text="Replace" trans="Reemplazar"/> 
+      <info text="Replaces a name section of all Subtools of the selected mode, with a new one" trans="Reemplaza una sección del nombre de todos los Subtools del modo seleccionado por una nueva"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:- Mode independet">
+      <title text="- Mode independet" trans="- Independiente del modo"/> 
+      <info text="The functions below are not affected by the selected mode" trans="Las funciones a continuación no se ven afectadas por el modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Naming:Fix name duplicates">
+      <title text="Fix name duplicates" trans="Corregir duplicados de nombres"/> 
+      <info text="Checks the Subtools of the current Tool for name duplicates  and fixes them by added an index and a _duplicate suffix" trans="Verifica los Subtools de la herramienta actual en busca de duplicados de nombres y los corrige añadiendo un índice y un sufijo _duplicate"/>
+  </button>
+<!-- NAMING END-->
+
+
+<!-- VISIBILITY -->
+  <button path="Zplugin:FJTools:Visibility">
+      <title text="Visibility" trans="Visibilidad"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:QPick">
+      <info text="When toggled, the following visibility functions will affect all QPicked Subtools \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="Cuando se activa, las siguientes funciones de visibilidad afectarán a todos los Subtools QPickeados \n\C828282(Esto también afecta a QHideGrp y QIsoGrp)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Folder">
+      <info text="When toggled, the following visibility functions will affect all Subtools within the same folder as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="Cuando se activa, las siguientes funciones de visibilidad afectarán a todos los Subtools dentro de la misma carpeta que el Subtool seleccionado \n\C828282(Esto también afecta a QHideGrp y QIsoGrp)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:BGroup">
+      <info text="When toggled, the following visibility functions will affect all Subtools within the same boolean group as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="Cuando se activa, las siguientes funciones de visibilidad afectarán a todos los Subtools dentro del mismo grupo booleano que el Subtool seleccionado \n\C828282(Esto también afecta a QHideGrp y QIsoGrp)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Prefix">
+      <info text="When toggled, the following visibility functions will affect all Subtools with the same prefix as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="Cuando se activa, las siguientes funciones de visibilidad afectarán a todos los Subtools con el mismo prefijo que el Subtool seleccionado \n\C828282(Esto también afecta a QHideGrp y QIsoGrp)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Suffix">
+      <info text="When toggled, the following visibility functions will affect all Subtools with the same suffix as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="Cuando se activa, las siguientes funciones de visibilidad afectarán a todos los Subtools con el mismo sufijo que el Subtool seleccionado \n\C828282(Esto también afecta a QHideGrp y QIsoGrp)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Isolate">
+      <title text="Isolate" trans="Aislar"/> 
+      <info text="Shows all Subtools of the selected mode and hides all others" trans="Muestra todos los Subtools del modo seleccionado y oculta todos los demás"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:ShowBut">
+      <title text="ShowBut" trans="MostrarPero"/> 
+      <info text="Hides all Subtools of the selected mode and shows all others" trans="Oculta todos los Subtools del modo seleccionado y muestra todos los demás"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Show">
+      <title text="Show" trans="Mostrar"/> 
+      <info text="Shows all Subtools of the selected mode" trans="Muestra todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Hide">
+      <title text="Hide" trans="Ocultar"/> 
+      <info text="Hides all Subtools of the selected mode" trans="Oculta todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:- Mode independet">
+      <info text="The functions below are not affected by the selected mode" trans="Las funciones a continuación no se ven afectadas por el modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Hide all">
+      <title text="Hide all" trans="Ocultar todo"/> 
+      <info text="Hide all Subtools regardless of the selected range" trans="Oculta todos los Subtools sin importar el rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:Show all">
+      <title text="Show all" trans="Mostrar todo"/> 
+      <info text="Show all Subtools regardless of the selected range" trans="Muestra todos los Subtools sin importar el rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Visibility:InvertVisibility">
+      <title text="InvertVisibility" trans="InvertirVisibilidad"/> 
+      <info text="Hides all unhidden and unhides all hidden Subtools" trans="Oculta todos los Subtools no ocultos y muestra todos los Subtools ocultos"/>
+  </button>
+<!-- VISIBILITY END-->
+
+
+
+<!-- MANAGE SUBTOOLS-->
+  <button path="Zplugin:FJTools:Manage-Subtools">
+      <title text="Manage-Subtools" trans="Gestionar Subtools"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:All">
+      <info text="When toggled, the following managing functions will affect all Subtools" trans="Cuando se activa, las siguientes funciones de gestión afectarán a todos los Subtools"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Visible">
+      <info text="When toggled, the following managing functions will affect all visible Subtools" trans="Cuando se activa, las siguientes funciones de gestión afectarán a todos los Subtools visibles"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:QPick">
+      <info text="When toggled, the following managing functions will affect all QPicked Subtools" trans="Cuando se activa, las siguientes funciones de gestión afectarán a todos los Subtools QPicked"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Folder">
+      <info text="When toggled, the following managing functions will affect all Subtools within the same folder as the selected Subtool" trans="Cuando se activa, las siguientes funciones de gestión afectarán a todos los Subtools dentro de la misma carpeta que el Subtool seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:BGroup">
+      <info text="When toggled, the following managing functions will affect all Subtools within the same boolean group as the selected Subtool" trans="Cuando se activa, las siguientes funciones de gestión afectarán a todos los Subtools dentro del mismo grupo booleano que el Subtool seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Prefix ">
+      <info text="When toggled, the following managing functions will affect all Subtools with the same prefix as the currently selected one" trans="Cuando se activa, las siguientes funciones de gestión afectarán a todos los Subtools con el mismo prefijo que el Subtool seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Suffix ">
+      <info text="When toggled, the following managing functions will affect all Subtools with the same suffix as the currently selected one" trans="Cuando se activa, las siguientes funciones de gestión afectarán a todos los Subtools con el mismo sufijo que el Subtool seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Group Visible">
+      <title text="Group Visible" trans="Grupo Visible"/> 
+      <info text="Runs the ZBrush GroupVisible function on all Subtools of the selected range" trans="Ejecuta la función ZBrush GroupVisible en todos los Subtools del rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Auto Groups">
+      <title text="Auto Groups" trans="Grupos Automáticos"/> 
+      <info text="Runs the ZBrush Auto Groups function on all Subtools of the selected range" trans="Ejecuta la función ZBrush Auto Groups en todos los Subtools del rango seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Apply Dynamic">
+      <title text="Apply Dynamic" trans="Aplicar Dinámico"/> 
+      <info text="Applies the Dynamic Subdivisions of all Subtools of the selected mode" trans="Aplica las subdivisiones dinámicas de todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Apply Array">
+      <title text="Apply Array" trans="Aplicar Array"/> 
+      <info text="Applies active Array Mesh of all Subtools of the selected mode" trans="Aplica el Mesh de Array activo en todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Clear Mask">
+      <title text="Clear Mask" trans="Eliminar Máscara"/> 
+      <info text="Applies the Dynamic Subdivisions of all Subtools of the selected mode" trans="Aplica las subdivisiones dinámicas de todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Bake Layers">
+      <title text="Bake Layers" trans="Hornear Capas"/> 
+      <info text="Bake All Layers of all Subtools of the selected mode" trans="Hornear todas las capas de todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:- Organize">
+      <title text="- Organize" trans="- Organizar"/> 
+      <info text="The functions below help you to organize your subtools" trans="Las funciones a continuación te ayudan a organizar tus subtools"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:SortToTop*">
+      <title text="SortToTop*" trans="Ordenar Arriba*"/> 
+      <info text="Sorts all Subtools of the selected mode to the top" trans="Ordena todos los Subtools del modo seleccionado hacia arriba"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:*KeepTopmost">
+      <title text="*KeepTopmost" trans="*Mantener Arriba"/> 
+      <info text="When toggled SortToTop* will leave the current topmost Subtool at its position\n\C828282(Usefull when saving via Tool>Save As)" trans="Cuando se activa, SortToTop* dejará el Subtool más alto en su posición\n\C828282(Útil al guardar mediante Tool>Save As)"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:SortToBottom">
+      <title text="SortToBottom" trans="Ordenar Abajo"/> 
+      <info text="Sorts all Subtools of the selected mode to the bottom" trans="Ordena todos los Subtools del modo seleccionado hacia abajo"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:SortBelow">
+      <title text="SortBelow" trans="Ordenar Debajo"/> 
+      <info text="Sorts all Subtools of the selected mode below the currently selected Subtool" trans="Ordena todos los Subtools del modo seleccionado debajo del Subtool seleccionado actualmente"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Create Folder">
+      <title text="Create Folder" trans="Crear Carpeta"/> 
+      <info text="Creates a new folder at the bottom of the Subtool list with all Subtools of the selected mode" trans="Crea una nueva carpeta al final de la lista de Subtools con todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Delete Selected">
+      <title text="Delete Selected" trans="Eliminar Seleccionado"/> 
+      <info text="Deletes all Subtools of the selected mode" trans="Elimina todos los Subtools del modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Copy from Tool">
+      <title text="Copy from Tool" trans="CopSubt"/> 
+      <info text="Defines the currently selected tool as source to copy from" trans="Define la herramienta seleccionada como fuente para copiar"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Paste Selected">
+      <title text="Paste Selected" trans="PegSubt"/> 
+      <info text="Pastes all Subtools of the selected mode from the previously defined source, into the current Tool \n\C828282Subtools will keep their name, which may cause issues if duplicates are created by this" trans="Pega todos los Subtools del modo seleccionado desde la fuente previamente definida, en la herramienta actual \n\C828282Los Subtools mantendrán su nombre, lo cual puede causar problemas si se crean duplicados por esto"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:- Mode independet">
+      <info text="The functions below are not affected by the selected mode" trans="Las funciones a continuación no se ven afectadas por el modo seleccionado"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Manage-Subtools:Delete Other Tools">
+      <title text="Delete Other Tools" trans="Eliminar Otras Herramientas"/> 
+      <info text="Deletes all Tools all Tools except the selected one. This improves autosave stability and quicksave time" trans="Elimina todas las herramientas excepto la seleccionada. Esto mejora la estabilidad del autoguardado y el tiempo de guardado rápido"/>
+  </button>
+<!-- MANAGE SUBTOOLS END-->
+
+
+
+
+<!-- MODELLING-->
+  <button path="Zplugin:FJTools:Modelling">
+      <title text="Modelling" trans="Modelado"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Mesh per Island">
+      <title text="Mesh per Island" trans="Malla por Isla"/> 
+      <info text="When active a mesh gets placed for every masked/isolated poly island" trans="Cuando está activado, se coloca una malla para cada isla poligonal aislada/maskada"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Use Brush Size">
+      <title text="Use Brush Size" trans="TamañoBorcha"/> 
+      <info text="When active the placed meshes get scaled to fit the currently set brush size. Using this with dynamic brush size is highly recommended!" trans="Cuando está activado, las mallas colocadas se escalan para ajustarse al tamaño del pincel actual. ¡Se recomienda utilizar esto con tamaño de pincel dinámico!"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Sphere">
+      <info text="Inserts a Sphere in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="Inserta una esfera en el centro del Subtool seleccionado\n\C828282Cuando una máscara está activa, se usa su centro. El tamaño depende del tamaño del Subtool/Máscara. Cuando la simetría está activa, se crearán múltiples esferas de manera correspondiente"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Cube">
+      <info text="Inserts a Cube in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="Inserta un cubo en el centro del Subtool seleccionado\n\C828282Cuando una máscara está activa, se usa su centro. El tamaño depende del tamaño del Subtool/Máscara. Cuando la simetría está activa, se crearán múltiples esferas de manera correspondiente"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Cylinder">
+      <info text="Inserts a Cylinder in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="Inserta un cilindro en el centro del Subtool seleccionado\n\C828282Cuando una máscara está activa, se usa su centro. El tamaño depende del tamaño del Subtool/Máscara. Cuando la simetría está activa, se crearán múltiples esferas de manera correspondiente"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Ring">
+      <info text="Inserts a Ring in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="Inserta un anillo en el centro del Subtool seleccionado\n\C828282Cuando una máscara está activa, se usa su centro. El tamaño depende del tamaño del Subtool/Máscara. Cuando la simetría está activa, se crearán múltiples esferas de manera correspondiente"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Custom">
+      <title text="Custom" trans="Personalizado"/> 
+      <info text="Inserts a Custom Mesh from an IMM Brush\n\C828282Select a mesh from an IMM Brush then click on this button. The mesh will be placed just like the other primitives" trans="Inserta una malla personalizada desde un pincel IMM\n\C828282Selecciona una malla de un pincel IMM y luego haz clic en este botón. La malla se colocará igual que las demás primitivas"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Resolution">
+      <title text="Resolution" trans="Resolución"/> 
+      <info text="The Slider determines the resolution of the newly created mesh (EasyExtract/EasyRebuild). A value of 100 aims for a polycount of 100, though this is more of an estimate" trans="El control deslizante determina la resolución de la malla recién creada (EasyExtract/EasyRebuild). Un valor de 100 busca una cantidad de polígonos de 100, aunque esto es más una estimación"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:+">
+      <title text="+" trans="+"/> 
+      <info text="Opens the settings, where you can define how the ZRemesher function of EasyExtract, Half and EasyRebuild behaves" trans="Abre la configuración, donde puedes definir cómo funciona la función ZRemesher de EasyExtract, Half y EasyRebuild"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:AdaptiveSize">
+      <title text="AdaptiveSize" trans="Tamaño Adaptativo"/> 
+      <info text="The lower this value, the more square ZRemesher will try to generate the Quads for EasyExtract, Half and EasyRebuild. Use a higher value for more filigree masks/meshes" trans="Cuanto menor sea este valor, más cuadrada intentará generar ZRemesher los quads para EasyExtract, Half y EasyRebuild. Usa un valor más alto para máscaras/mallas más finas"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Curves Strength">
+      <title text="Curves Strength" trans="Fuerza de las Curvas"/> 
+      <info text="This slider only needs to be adjusted when used together with ZRemesher Guid Curves. When guide curves are in place a higher value will try to match them more closely" trans="Este control deslizante solo necesita ajustarse cuando se usa junto con las curvas guías de ZRemesher. Cuando las curvas guía están en su lugar, un valor más alto intentará ajustarse más a ellas"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:EasyExtract">
+      <title text="EasyExtract" trans="EasyExtract"/> 
+      <info text="Extracts the current selection and ZRemeshes the new Mesh to the set resolution. \C828282This is meant to be used on selections/single sided meshes and not with complete objects" trans="Extrae la selección actual y ZRemesha la nueva malla a la resolución establecida. \C828282Esto está diseñado para usarse con selecciones/mallas de un solo lado y no con objetos completos"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Half">
+      <title text="Half" trans="Mitad"/> 
+      <info text="Halfs the polycount of the currently selected mesh. \C828282Uses ZRemesher" trans="Mitad de la cantidad de polígonos de la malla seleccionada actualmente. \C828282Usa ZRemesher"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:EasyRebuild">
+      <title text="EasyRebuild" trans="EasyRebuild"/> 
+      <info text="Clones and ZRemeshes the currently selected mesh to the set resolution. Then subdivides und reprojects the details" trans="Clona y ZRemesha la malla seleccionada actualmente a la resolución establecida. Luego subdivide y proyecta nuevamente los detalles"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling: Local">
+      <title text=" Local" trans=" Local"/> 
+      <info text="When active the mirror function will use the objects center as the mirror axis" trans="Cuando está activada, la función de espejo usará el centro del objeto como eje de espejo"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:  X">
+      <title text="  X" trans="  X"/> 
+      <info text="When toggled Subtools will be mirrored on the X axis" trans="Cuando se activa, los Subtools se espejan en el eje X"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:  Y">
+      <title text="  Y" trans="  Y"/> 
+      <info text="When toggled Subtools will be mirrored on the Y axis" trans="Cuando se activa, los Subtools se espejan en el eje Y"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:  Z">
+      <title text="  Z" trans="  Z"/> 
+      <info text="When toggled Subtools will be mirrored on the Z axis" trans="Cuando se activa, los Subtools se espejan en el eje Z"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:<< Sync">
+      <title text="<< Sync" trans="<< Sinc"/> 
+      <info text="Syncs the currently set symmetry settings of the Transform palette to be used for the mirror functions" trans="Sincroniza la configuración actual de simetría de la paleta de Transformación para usarse con las funciones de espejo"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Mirror">
+      <title text="Mirror" trans="Espejo"/> 
+      <info text="Mirrors the currently selected Subtool along the below defined axis. Maintains active Subdivisions" trans="Espeja el Subtool seleccionado actualmente a lo largo del eje definido a continuación. Mantiene las subdivisiones activas"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:M & Weld">
+      <title text="M & Weld" trans="M&Soldar"/> 
+      <info text="Mirror and welds the currently selected Subtool along the below defined axis. Maintains active Subdivision" trans="Espeja y suelda el Subtool seleccionado actualmente a lo largo del eje definido a continuación. Mantiene la subdivisión activa"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:M & Merge">
+      <title text="M & Merge" trans="M&Fusion"/> 
+      <info text="Adds a mirrored copy to the subtool without fusing the symmetry axis. Maintains active Subdivisions" trans="Añade una copia espejada al Subtool sin fusionar el eje de simetría. Mantiene las subdivisiones activas"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Copy Panel">
+      <title text="Copy Panel" trans="CopPanel"/> 
+      <info text="Copies the Panel Loops settings of the selected Subtool including the Bevel Profile\n\C828282Tool:Geometry:EdgeLoop" trans="Copia la configuración de Panel Loops del Subtool seleccionado, incluyendo el perfil de bisel\n\C828282Tool:Geometry:EdgeLoop"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Paste Panel">
+      <title text="Paste Panel" trans="PegaPanel"/> 
+      <info text="Applies the previously copied Panel Loops settings" trans="Aplica la configuración de Panel Loops previamente copiada"/>
+  </button>
+
+  <button path="Zplugin:FJTools:Modelling:Delete">
+      <title text="Delete" trans="EliPanel"/> 
+      <info text="Deletes the previously copied Panel Loops settings" trans="Elimina la configuración de Panel Loops previamente copiada"/>
+  </button>
+
+<!-- MODELLING END-->
+
+
+
+
+<!--EXPOERT MODE-->
+  <button path="Zplugin:FJTools:ExpertMode">
+      <title text="ExpertMode" trans="Modo Experto"/> 
+  </button>
+
+  <button path="Zplugin:FJTools:ExpertMode:ExpertMode">
+      <info text="Hides/Unhides elements of the ZBrush UI, which can be defined below" trans="Oculta/Muestra elementos de la interfaz de usuario de ZBrush, que pueden ser definidos a continuación"/>
+  </button>
+
+  <button path="Zplugin:FJTools:ExpertMode:LTray">
+      <title text="LTray" trans="LTray"/> 
+      <info text="Includes the left Tray in the ExpertMode" trans="Incluye la bandeja izquierda en el Modo Experto"/>
+  </button>  
+
+  <button path="Zplugin:FJTools:ExpertMode:RTray">
+      <title text="RTray" trans="RTray"/> 
+      <info text="Includes the right Tray in the ExpertMode" trans="Incluye la bandeja derecha en el Modo Experto"/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:Float">
+      <title text="Float" trans="Flotante"/> 
+      <info text="Includes the Float Menu in the ExpertMode" trans="Incluye el Menú Flotante en el Modo Experto"/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:TBorder">
+      <title text="TBorder" trans="Borde de transformación"/> 
+      <info text="Includes the Transformation Border in the ExpertMode" trans="Incluye el Borde de Transformación en el Modo Experto"/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:Thbnail">
+      <title text="Thbnail" trans="Miniatura"/> 
+      <info text="Includes the Thumbnail in the ExpertMode" trans="Incluye la Miniatura en el Modo Experto"/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:CamView">
+      <title text="CamView" trans="Vista de Cámara"/> 
+      <info text="Includes the Camera View in the ExpertMode" trans="Incluye la Vista de Cámara en el Modo Experto"/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:UndoHis">
+      <title text="UndoHis" trans="Historial de Deshacer"/> 
+      <info text="Includes the Undo History Bar in the ExpertMode" trans="Incluye la Barra de Historial de Deshacer en el Modo Experto"/>
+  </button> 
+
+  <button path="Zplugin:FJTools:ExpertMode:Menus">
+      <title text="Menus" trans="Menús"/> 
+      <info text="Includes the Menus Bar in the ExpertMode" trans="Incluye la Barra de Menús en el Modo Experto"/>
+  </button> 
+<!-- EXPERT MODE END-->
+
+
+
+<!-- GENERAL BUTTONS-->
+    <button path="Zplugin:FJTools:Manage-Subtools:All">
+      <title text="All" trans="Todos"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:Visible">
+      <title text="Visible" trans="Visible"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:QPick">
+      <title text="QPick" trans="QPick"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:Folder">
+      <title text="Folder" trans="Carpeta"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:BGroup">
+      <title text="BGroup" trans="Grupo B"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:Prefix">
+      <title text="Prefix" trans="Prefijo"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Manage-Subtools:Suffix">
+      <title text="Suffix" trans="Sufijo"/> 
+    </button>
+
+    <button path="Zplugin:FJTools:Visibility:- Mode independet">
+      <title text="- Mode independet" trans="- Independiente del modo"/> 
+    </button>
+
+
+
+<!-- GENERAL BUTTONS END-->
+
+
+
+  <!-- <button tag="">
+    <title text="" trans=""/>
+    <info text="" trans=""/>
+  </button>  -->
+</buttons>
+
+<messages>
+    <message tag="processing">
+        <info text="..processing.." trans="..procesando.."/>
+    </message>
+
+    <message tag="prefix_missing">
+        <info text="Could not find a propper prefix!" trans="¡No se pudo encontrar un prefijo adecuado!"/>
+    </message>
+
+    <message tag="suffix_missing">
+        <info text="Could not find a propper suffix!" trans="¡No se pudo encontrar un sufijo adecuado!"/>
+    </message>
+
+    <message tag="name_missing">
+        <info text="Please define a new name first!" trans="¡Por favor, defina un nuevo nombre primero!"/>
+    </message>
+
+    <message tag="no_qpick">
+        <info text="No QPicked meshes were found!" trans="¡No se encontraron mallas QPicked!"/>
+    </message>
+
+    <message tag="no_bgroup">
+        <info text="Please select a Subtool within a Bolean Group!" trans="¡Por favor, seleccione un Subtool dentro de un Grupo Booleano!"/>
+    </message>
+
+    <message tag="no_folder">
+        <info text="Please select a Subtool within a folder!" trans="¡Por favor, seleccione un Subtool dentro de una carpeta!"/>
+    </message>
+
+    <message tag="short_name">
+        <info text="Subtools were the resulting name would be less then 2 characters long got skipped!" trans="¡Los Subtools cuyo nombre resultante fuera menor de 2 caracteres fueron omitidos!"/>
+    </message>
+
+    <message tag="qmerge">
+        <info text="Can't merge the Subtool with itself!" trans="¡No se puede fusionar el Subtool consigo mismo!"/>
+    </message>
+
+    <message tag="qpick_material">
+        <info text="QPick does not support the Apply/Clear Material functions!" trans="¡QPick no soporta las funciones de Aplicar/Borrar Material!"/>
+    </message>
+
+    <message tag="no_PolyMesh3D">
+        <info text="Please select a PolyMesh3D!" trans="¡Por favor, seleccione un PolyMesh3D!"/>
+    </message>
+
+    <message tag="fjtools_rest">
+        <info text="FJTools was reset" trans="FJTools fue restablecido"/>
+    </message>
+
+    <message tag="update_check">
+        <info text="..checking for update.." trans="..verificando actualizaciones.."/>
+    </message>
+
+    <message tag="potential_update">
+        <info text="You can check one of the store pages to see if an update is available:\nTEST2" trans="Puedes consultar una de las páginas de la tienda para ver si hay una actualización disponible:\nTEST2"/>
+    </message>
+
+    <message tag="no_update">
+        <info text="There is no update available" trans="No hay actualizaciones disponibles"/>
+    </message>
+
+    <message tag="new_update">
+        <info text="A new version of FJTools is available. You can get it from one of the stores below:\n" trans="Una nueva versión de FJTools está disponible. Puedes obtenerla desde una de las tiendas a continuación:\n"/>
+    </message>
+
+    <message tag="expert_modes">
+        <info text="Please select at least one mode from below" trans="Por favor, selecciona al menos un modo de los siguientes"/>
+    </message>
+
+    <message tag="qpick_rename">
+        <info text="You have an active QPick selection. Renaming a selected mesh will cause issues. Do you want to clear the selection?" trans="Tienes una selección activa de QPick. Cambiar el nombre de una malla seleccionada causará problemas. ¿Quieres limpiar la selección?"/>
+    </message>
+
+    <message tag="no_duplicates">
+        <info text="No duplicates were found" trans="No se encontraron duplicados"/>
+    </message>
+
+    <message tag="some_duplicates">
+        <info text="Duplicate(s) was/were fixed and tagged with a _duplicate suffix" trans="Se corrigió el/los duplicado(s) y se etiquetó con un sufijo _duplicate"/>
+    </message>
+
+    <message tag="sort_below">
+        <info text="Boolean Groups and folders are not supported!" trans="¡Los Grupos Booleanos y las carpetas no son soportados!"/>
+    </message>
+
+    <message tag="create_folder_folder">
+        <info text="Folders are not supported!" trans="¡Las carpetas no son soportadas!"/>
+    </message>
+
+    <message tag="create_folder_characters">
+        <info text="The name must contain at least 2 characters!" trans="¡El nombre debe contener al menos 2 caracteres!"/>
+    </message>
+
+    <message tag="no_source">
+        <info text="Not a valid source to copy from" trans="No es una fuente válida para copiar"/>
+    </message>
+
+    <message tag="no_valid_source">
+        <info text="Not a valid source to copy from" trans="No es una fuente válida para copiar"/>
+    </message>
+
+    <message tag="no_source_defined">
+        <info text="You need to define a source via 'Copy from Tool'" trans="Necesitas definir una fuente a través de 'Copiar desde la Herramienta'"/>
+    </message>
+
+    <message tag="same_target">
+        <info text="You can not paste in the same Tool you copied from!" trans="¡No puedes pegar en la misma Herramienta desde la que copiaste!"/>
+    </message>
+
+    <message tag="delete_all">
+        <info text="Are you sure you want to proceed to delete all loaded tools, except the currently active one?" trans="¿Estás seguro de que quieres eliminar todas las herramientas cargadas, excepto la actualmente activa?"/>
+    </message>
+
+    <message tag="delete_all">
+        <info text="Are you sure you want to proceed to delete all loaded tools, except the currently active one?" trans="¿Estás seguro de que quieres eliminar todas las herramientas cargadas, excepto la actualmente activa?"/>
+    </message>
+
+    <message tag="swatch_txt_missing">
+        <info text="No Swatch_Values.txt was found" trans="No se encontró Swatch_Values.txt"/>
+    </message>
+
+    <message tag="no_imm">
+        <info text="Please Select an IMM Brush" trans="Por favor, selecciona un pincel IMM"/>
+    </message>
+
+    <message tag="writing_debug">
+        <info text="..writing debug file.." trans="..escribiendo archivo de depuración.."/>
+    </message>
+
+    <message tag="debug_written">
+        <info text="A debug.txt file was added to the FJTools_1_5_Data folder" trans="Se añadió un archivo debug.txt a la carpeta FJTools_1_5_Data"/>
+    </message>
+
+
+
+
+
+<!-- QUICK MENU General -->
+    <message tag="qm_QuickSelect">
+        <info text="QuickSelect" trans="QuickSelect"/>
+    </message>
+
+    <message tag="qm_Color">
+        <info text="Color" trans="Color"/>
+    </message>
+
+    <message tag="qm_Naming">
+        <info text="Naming" trans="Nombrar"/>
+    </message>
+
+    <message tag="qm_Visibility">
+        <info text="Visibility" trans="Visibilidad"/>
+    </message>
+
+    <message tag="qm_Manage">
+        <info text="Manage" trans="Gestionar"/>
+    </message>
+
+    <message tag="qm_Modelling">
+        <info text="Modelling" trans="Modelado"/>
+    </message>
+
+    <message tag="qm_All">
+        <info text="All" trans="Todos"/>
+    </message>
+
+    <message tag="qm_Visible">
+        <info text="Visible" trans="Visible"/>
+    </message>
+
+    <message tag="qm_QPick">
+        <info text="QPick" trans="QPick"/>
+    </message>
+
+    <message tag="qm_Folder">
+        <info text="Folder" trans="Carpeta"/>
+    </message>
+
+    <message tag="qm_BGroup">
+        <info text="BGroup" trans="Grupo B"/>
+    </message>
+
+    <message tag="qm_Prefix">
+        <info text="Prefix" trans="Prefijo"/>
+    </message>
+
+    <message tag="qm_Suffix">
+        <info text="Suffix" trans="Sufijo"/>
+    </message>
+
+    <message tag="qm_Selected">
+        <info text="Selected" trans="Seleccionado"/>
+    </message>
+
+<!-- QUICK MENU General END -->
+
+<!-- QUICK MENU -->
+    <message tag="qm_QMerge">
+        <info text="QMerge" trans="QMerge"/>
+    </message>
+
+    <message tag="qm_QColor">
+        <info text="QColor" trans="QColor"/>
+    </message>
+
+    <message tag="qm_QHideGrp">
+        <info text="QHideGrp" trans="QHideGrp"/>
+    </message>
+
+    <message tag="qm_QHide">
+        <info text="QHide" trans="QHide"/>
+    </message>
+
+    <message tag="qm_QIsoGrp">
+        <info text="QIsoGrp" trans="QIsoGrp"/>
+    </message>
+
+    <message tag="qm_QSplit">
+        <info text="QSplit" trans="QSplit"/>
+    </message>
+
+    <message tag="qm_QMask">
+        <info text="QMask" trans="QMask"/>
+    </message>
+
+    <message tag="qm_QPick">
+        <info text="QPick" trans="QPick"/>
+    </message>
+
+    <message tag="qm_QAlign">
+        <info text="QAlign" trans="QAlign"/>
+    </message>
+
+    <message tag="qm_ClearQpick">
+        <info text="ClearQpick" trans="LimpQPick"/>
+    </message>
+
+    <message tag="qm_Swatchset">
+        <info text="Swatchset:" trans="Conjunto de muestras:"/>
+    </message>
+
+    <message tag="qm_Length">
+        <info text="Length:" trans="Longi:"/>
+    </message>
+
+    <message tag="qm_Offset">
+        <info text="Offset:" trans="Comp:"/>
+    </message>
+    
+    
+    <message tag="qm_Isolate">
+        <info text="Isolate" trans="Aislar"/>
+    </message>
+
+    <message tag="qm_ShowBut">
+        <info text="ShowBut" trans="MostPero"/>
+    </message>
+
+    <message tag="qm_Show">
+        <info text="Show" trans="Mostrar"/>
+    </message>
+
+    <message tag="qm_SingleHide">
+        <info text="Hide" trans="Ocultar"/>
+    </message>
+
+    <message tag="qm_HideAll">
+        <info text="Hide All" trans="OcultarTodo"/>
+    </message>
+
+    <message tag="qm_Show_All">
+        <info text="Show All" trans="MostrarTodo"/>
+    </message>
+
+    <message tag="qm_Invert_Visibility">
+        <info text="Invert Visibility" trans="InvVisibilidad"/>
+    </message>
+
+    <message tag="qm_New_Name">
+        <info text="New Name" trans="NuevoNombre"/>
+    </message>
+
+    <message tag="qm_Match_folder_name">
+        <info text="Match folder name" trans="Usar nombre de carpeta"/>
+    </message>
+
+    <message tag="qm_add_prefix">
+        <info text="Add prefix >" trans="AgrePrefijo >"/>
+    </message>
+
+    <message tag="qm_add_suffix">
+        <info text="Add suffix >" trans="AgreSufijo >"/>
+    </message>
+
+    <message tag="qm_Remove">
+        <info text="Remove" trans="Eliminar"/>
+    </message>
+
+    <message tag="qm_Replace">
+        <info text="Replace" trans="Reemplazar"/>
+    </message>
+
+    <message tag="qm_Fix_name_duplicates">
+        <info text="Fix name duplicates" trans="Corregir duplicados de nombres"/>
+    </message>
+
+    <message tag="qm_Grp_Vis">
+        <info text="Grp Vis" trans="GrupoVis"/>
+    </message>
+
+    <message tag="qm_Auto_Grp">
+        <info text="Auto Grp" trans="GrupoAuto"/>
+    </message>
+
+    <message tag="qm_BakeLayers">
+        <info text="BakeLayers" trans="CociCapas"/>
+    </message>
+
+    <message tag="qm_ApplyDyn">
+        <info text="ApplyDyn" trans="ApliDyn"/>
+    </message>
+
+    <message tag="qm_ApplyArray">
+        <info text="ApplyArray" trans="ApliArray"/>
+    </message>
+
+    <message tag="qm_Clear_Mask">
+        <info text="Clear Mask" trans="EliMásc"/>
+    </message>
+
+    <message tag="qm_SortToTop">
+        <info text="SortToTop*" trans="OrdInicio*"/>
+    </message>
+
+    <message tag="qm_KeepTop">
+        <info text="*KeepTop" trans="*ManteArriba"/>
+    </message>
+
+    <message tag="qm_SortToBot">
+        <info text="SortToBot" trans="OrdFinal"/>
+    </message>
+
+    <message tag="qm_SortBelow">
+        <info text="SortBelow*" trans="OrdAbajo*"/>
+    </message>
+
+    <message tag="qm_ToFolder">
+        <info text="ToFolder" trans="ACarpeta"/>
+    </message>
+
+    <message tag="qm_Delete">
+        <info text="Delete" trans="Eliminar"/>
+    </message>
+
+    <message tag="qm_Copy_Subt">
+        <info text="Copy_Subt" trans="CopSubt"/>
+    </message>
+
+    <message tag="qm_Paste_Subt">
+        <info text="PasteSubt" trans="PegSubt"/>
+    </message>
+
+    <message tag="qm_Delete_other_Tools">
+        <info text="Delete other Tools" trans="Eliminar otras herramientas"/>
+    </message>
+
+    <message tag="qm_Mesh_per_Island">
+        <info text="Mesh per Island" trans="Malla por isla"/>
+    </message>
+
+    <message tag="qm_Use_Brush_Size">
+        <info text="Use Brush Size" trans="TamañoBorcha"/>
+    </message>
+
+    <message tag="qm_EasyExtract">
+        <info text="EasyExtract" trans="EasyExtract"/>
+    </message>
+
+    <message tag="qm_Half">
+        <info text="Half" trans="Mitad"/>
+    </message>
+
+    <message tag="qm_EasyRebuild">
+        <info text="EasyRebuild" trans="EasyRebuild"/>
+    </message>
+
+    <message tag="qm_Mirror">
+        <info text="Mirror" trans="Espejo"/>
+    </message>
+
+    <message tag="qm_M_Weld">
+        <info text="M&Weld" trans="M&Sol"/>
+    </message>
+
+    <message tag="qm_M_Merge">
+        <info text="M&Merge" trans="M&Fus"/>
+    </message>
+
+    <message tag="qm_Local">
+        <info text="Local" trans="Local"/>
+    </message>
+
+    <message tag="qm_X">
+        <info text="X" trans="X"/>
+    </message>
+
+    <message tag="qm_Y">
+        <info text="Y" trans="Y"/>
+    </message>
+
+    <message tag="qm_Z">
+        <info text="Z" trans="Z"/>
+    </message>
+
+    <message tag="qm_Sync">
+        <info text="<< Sync" trans="<< Sinc"/>
+    </message>
+
+    <message tag="qm_CopyPanel">
+        <info text="Copy Panel" trans="CopPanel"/>
+    </message>
+
+    <message tag="qm_PastePanel">
+        <info text="Paste Panel" trans="PegaPanel"/>
+    </message>
+
+    <message tag="qm_Delete">
+        <info text="Delete" trans="Eliminar"/>
+    </message>
+<!-- QUICK MENU END-->
+<!-- STR ASK -->
+    <message tag="ask_subtool_name">
+        <info text="How do you want to name your Subtools?" trans="¿Cómo deseas nombrar tus Subherramientas?"/>
+    </message>  
+
+    <message tag="ask_subtool_prefix">
+        <info text="Which prefix should be added?" trans="¿Qué prefijo debería agregarse?"/>
+    </message>  
+
+    <message tag="ask_subtool_suffix">
+        <info text="Which suffix should be added?" trans="¿Qué sufijo debería agregarse?"/>
+    </message>  
+
+    <message tag="ask_color_range">
+        <info text="Who many colors should be randomized" trans="¿Cuántos colores deberían ser aleatorizados?"/>
+    </message>  
+
+    <message tag="ask_swatch_set">
+        <info text="Which Swatch Set do you want to use?" trans="¿Qué conjunto de muestras deseas usar?"/>
+    </message>  
+
+    <message tag="ask_color_offset">
+        <info text="How far do you want to offset your color range?" trans="¿Qué tanto deseas desplazar tu rango de colores?"/>
+    </message>  
+
+    <message tag="ask_remesh_resolution">
+        <info text="How many polygonss are you aiming for?" trans="¿A cuántos polígonos apuntas?"/>
+    </message>  
+
+    <message tag="ask_string_remove">
+        <info text="Which section of the name should be deleted?" trans="¿Qué sección del nombre debería eliminarse?"/>
+    </message>  
+
+    <message tag="ask_string_replace_target">
+        <info text="Which section of the name should be replaced?" trans="¿Qué sección del nombre debería ser reemplazada?"/>
+    </message>  
+
+    <message tag="ask_string_replace_string">
+        <info text="With what should the section be replaced with?" trans="¿Con qué debe reemplazarse la sección?"/>
+    </message>  
+
+    <message tag="ask_folder_name">
+        <info text="How should the folder be named?" trans="¿Cómo debería llamarse la carpeta?"/>
+    </message>  
+
+<!-- STR ASK END-->
+
+<!-- System Messages -->
+    <message tag="old_version">
+        <info text="Your Version of ZBrush is not supporting FJTools" trans="Tu versión de ZBrush no es compatible con FJTools"/>
+    </message>  
+
+    <message tag="new_version_availible">
+        <info text="There is a newer version of FJTools available!" trans="¡Hay una versión más nueva de FJTools disponible!"/>
+    </message> 
+
+    <message tag="reinstall_plugin">
+        <info text="Please Reinstall FJTools" trans="Por favor, reinstala FJTools"/>
+    </message> 
+
+    <message tag="thank_you">
+        <info text="Thank you for installing FJTools! ZBrush will be closed now, to complete the installation. On the next startup FJTools will be available in your Zplugin palette." trans="¡Gracias por instalar FJTools! ZBrush se cerrará ahora para completar la instalación. En el próximo inicio, FJTools estará disponible en tu paleta de Zplugin."/>
+    </message> 
+
+    <message tag="reset_plugin">
+        <info text="Are you sure you want to reset FJTools?" trans="¿Estás seguro de que deseas restablecer FJTools?"/>
+    </message> 
+
+    <message tag="explorer_issue">
+        <info text="C:\Windows\explorer.exe was not found. Please select the Windows folder on your workstation" trans="No se encontró C:\Windows\explorer.exe. Por favor selecciona la carpeta de Windows en tu estación de trabajo"/>
+    </message> 
+
+
+<!-- System Messages End-->
+
+
+  <!-- <message tag=""
+    <title text="" trans=""/>
+    <info text="" trans=""/>
+  </message> -->
+
+
+</messages>

@@ -1,0 +1,15 @@
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_FountainofMana_A01\4_Marmoset\CH_SKM_PC_FountainofMana_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_Wisp_A01\4_Marmoset\CH_SKM_PC_Wisp_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_GatlingGun_A01\4_Marmoset\CH_SKM_PC_GatlingGun_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_Astrologist_A01\4_Marmoset\CH_RM_PC_Astrologist_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_CardSoldier_A01\4_Marmoset\CH_RM_PC_CardSoldier_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_MoonWarrior_A01\4_Marmoset\CH_RM_PC_MoonWarrior_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_Bomber_A01\4_Marmoset\CH_RM_PC_Bomber_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_MechaGolem_A01\4_Marmoset\CH_RM_PC_MechaGolem_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_Necromancer_A01\4_Marmoset\CH_RM_PC_Necromancer_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_AngryLamb_A01\4_Marmoset\CH_RM_PC_AngryLamb_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_LittleYetti_A01\4_Marmoset\CH_RM_PC_LittleYetti_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_FoolGiant_A01\4_Marmoset\CH_RM_PC_FoolZiant_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_Bombat_A01\04_Marmoset\CH_RM_PC_BombBat_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_Spectre_A01\4_Marmoset\CH_RM_PC_Spectre_A01_Pose.tbscene
+D:\ALIKE\03.Graphics\GraphicTrunk\Character\PC\CH_SKM_PC_FireFlyTree_A01\4_Marmoset\CH_SKM_PC_FireFlyTree_A01_Pose.tbscene

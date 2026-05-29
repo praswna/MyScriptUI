@@ -1,0 +1,399 @@
+//#############README#############
+//In this file you can customize your color swatches and their tooltips 
+////////////////
+//The first line [VarSet,FJToolsColorLabels(0),"Custom label 0"] contains the label, which is defined  by the text between "". 
+//In this example the label would read "Custom label 0" inside of ZBrush.
+//Please keep in mind that the label must written within the quotation marks.
+////////////////
+//The next three lines define the actual color value, that will be used from FJTools.
+//Hereby the first line always refers to the red value, the second to the green value and the third to the blue value.
+//These values may neither exceed 255 nor be negative.
+//Please note that only the last value of the line [MVarSet,FJToolsColors,0,>>>255<<<] refers to the color. 
+//################################
+
+
+
+
+
+
+//#############Please do not edit the following two lines#############
+[VarDef,FJToolsColorLabels(50),""]
+[MVarDef, FJToolsColors, 150,0]
+//####################################################################
+
+
+
+
+
+
+//#############Below you can adjust the color swatches#############
+
+
+	////Color 0
+	[VarSet,FJToolsColorLabels(0),"darkslategray"]
+	[MVarSet,FJToolsColors,0,47]		//red
+	[MVarSet,FJToolsColors,1,79]		//green
+	[MVarSet,FJToolsColors,2,79]		//blue
+
+
+	////Color 1
+	[VarSet,FJToolsColorLabels(1),"darkolivegreen"]
+	[MVarSet,FJToolsColors,3,85]		//red	
+	[MVarSet,FJToolsColors,4,107]		//green
+	[MVarSet,FJToolsColors,5,47]		//blue
+
+
+	////Color 2
+	[VarSet,FJToolsColorLabels(2),"sienna"]
+	[MVarSet,FJToolsColors,6,160]		//red	
+	[MVarSet,FJToolsColors,7,82]		//green
+	[MVarSet,FJToolsColors,8,45]		//blue
+
+
+	////Color 3
+	[VarSet,FJToolsColorLabels(3),"forestgreen"]
+	[MVarSet,FJToolsColors,9,34]		//red	
+	[MVarSet,FJToolsColors,10,139]		//green
+	[MVarSet,FJToolsColors,11,34]		//blue
+
+
+	////Color 4
+	[VarSet,FJToolsColorLabels(4),"maroon"]
+	[MVarSet,FJToolsColors,12,128]		//red	
+	[MVarSet,FJToolsColors,13,0]		//green
+	[MVarSet,FJToolsColors,14,0]		//blue
+
+
+	////Color 5
+	[VarSet,FJToolsColorLabels(5),"midnightblue"]
+	[MVarSet,FJToolsColors,15,25]		//red	
+	[MVarSet,FJToolsColors,16,25]		//green
+	[MVarSet,FJToolsColors,17,112]		//blue
+
+
+	////Color 6
+	[VarSet,FJToolsColorLabels(6),"slategray"]
+	[MVarSet,FJToolsColors,18,112]		//red	
+	[MVarSet,FJToolsColors,19,128]		//green
+	[MVarSet,FJToolsColors,20,144]		//blue
+
+
+	////Color 7
+	[VarSet,FJToolsColorLabels(7),"olive"]
+	[MVarSet,FJToolsColors,21,128]		//red	
+	[MVarSet,FJToolsColors,22,128]		//green
+	[MVarSet,FJToolsColors,23,0]		//blue
+
+
+	////Color 8
+	[VarSet,FJToolsColorLabels(8),"mediumseagreen"]
+	[MVarSet,FJToolsColors,24,60]		//red	
+	[MVarSet,FJToolsColors,25,179]		//green
+	[MVarSet,FJToolsColors,26,113]		//blue
+
+
+	////Color 9
+	[VarSet,FJToolsColorLabels(9),"rosybrown"]
+	[MVarSet,FJToolsColors,27,188]		//red	
+	[MVarSet,FJToolsColors,28,143]		//green
+	[MVarSet,FJToolsColors,29,143]		//blue
+
+
+	////Color 10
+	[VarSet,FJToolsColorLabels(10),"darkgoldenrod"]
+	[MVarSet,FJToolsColors,30,184]		//red	
+	[MVarSet,FJToolsColors,31,134]		//green
+	[MVarSet,FJToolsColors,32,11]		//blue
+
+
+	////Color 11
+	[VarSet,FJToolsColorLabels(11),"darkcyan"]
+	[MVarSet,FJToolsColors,33,0]		//red	
+	[MVarSet,FJToolsColors,34,139]		//green
+	[MVarSet,FJToolsColors,35,139]		//blue
+
+
+	////Color 12
+	[VarSet,FJToolsColorLabels(12),"steelblue"]
+	[MVarSet,FJToolsColors,36,70]		//red	
+	[MVarSet,FJToolsColors,37,130]		//green
+	[MVarSet,FJToolsColors,38,180]		//blue
+
+
+	////Color 13
+	[VarSet,FJToolsColorLabels(13),"navy"]
+	[MVarSet,FJToolsColors,39,0]		//red	
+	[MVarSet,FJToolsColors,40,0]		//green
+	[MVarSet,FJToolsColors,41,128]		//blue
+
+
+	////Color 14
+	[VarSet,FJToolsColorLabels(14),"chocolate"]
+	[MVarSet,FJToolsColors,42,210]		//red	
+	[MVarSet,FJToolsColors,43,105]		//green
+	[MVarSet,FJToolsColors,44,30]		//blue
+
+
+	////Color 15
+	[VarSet,FJToolsColorLabels(15),"yellowgreen"]
+	[MVarSet,FJToolsColors,45,154]		//red	
+	[MVarSet,FJToolsColors,46,205]		//green
+	[MVarSet,FJToolsColors,47,50]		//blue
+
+
+	////Color 16
+	[VarSet,FJToolsColorLabels(16),"limegreen"]
+	[MVarSet,FJToolsColors,48,50]		//red	
+	[MVarSet,FJToolsColors,49,205]		//green
+	[MVarSet,FJToolsColors,50,50]		//blue
+
+
+	////Color 17
+	[VarSet,FJToolsColorLabels(17),"purple2"]
+	[MVarSet,FJToolsColors,51,127]		//red	
+	[MVarSet,FJToolsColors,52,0]		//green
+	[MVarSet,FJToolsColors,53,127]		//blue
+
+
+	////Color 18
+	[VarSet,FJToolsColorLabels(18),"darkseagreen"]
+	[MVarSet,FJToolsColors,54,143]		//red	
+	[MVarSet,FJToolsColors,55,188]		//green
+	[MVarSet,FJToolsColors,56,143]		//blue
+
+
+	////Color 19
+	[VarSet,FJToolsColorLabels(19),"maroon3"]
+	[MVarSet,FJToolsColors,57,176]		//red	
+	[MVarSet,FJToolsColors,58,48]		//green
+	[MVarSet,FJToolsColors,59,96]		//blue
+
+
+	////Color 20
+	[VarSet,FJToolsColorLabels(20),"tan"]
+	[MVarSet,FJToolsColors,60,210]		//red
+	[MVarSet,FJToolsColors,61,180]		//green
+	[MVarSet,FJToolsColors,62,140]		//blue
+
+
+	////Color 21
+	[VarSet,FJToolsColorLabels(21),"darkorchid"]
+	[MVarSet,FJToolsColors,63,153]		//red	
+	[MVarSet,FJToolsColors,64,50]		//green
+	[MVarSet,FJToolsColors,65,204]		//blue
+
+
+	////Color 22
+	[VarSet,FJToolsColorLabels(22),"red"]
+	[MVarSet,FJToolsColors,66,255]		//red	
+	[MVarSet,FJToolsColors,67,0]		//green
+	[MVarSet,FJToolsColors,68,0]		//blue
+
+
+	////Color 23
+	[VarSet,FJToolsColorLabels(23),"darkturquoise"]
+	[MVarSet,FJToolsColors,69,0]		//red	
+	[MVarSet,FJToolsColors,70,206]		//green
+	[MVarSet,FJToolsColors,71,209]		//blue
+
+
+	////Color 24
+	[VarSet,FJToolsColorLabels(24),"darkorange"]
+	[MVarSet,FJToolsColors,72,255]		//red	
+	[MVarSet,FJToolsColors,73,140]		//green
+	[MVarSet,FJToolsColors,74,0]		//blue
+
+
+	////Color 25
+	[VarSet,FJToolsColorLabels(25),"gold"]
+	[MVarSet,FJToolsColors,75,255]		//red	
+	[MVarSet,FJToolsColors,76,215]		//green
+	[MVarSet,FJToolsColors,77,0]		//blue
+
+
+	////Color 26
+	[VarSet,FJToolsColorLabels(26),"slateblue"]
+	[MVarSet,FJToolsColors,78,106]		//red	
+	[MVarSet,FJToolsColors,79,90]		//green
+	[MVarSet,FJToolsColors,80,205]		//blue
+
+
+	////Color 27
+	[VarSet,FJToolsColorLabels(27),"yellow"]
+	[MVarSet,FJToolsColors,81,255]		//red	
+	[MVarSet,FJToolsColors,82,255]		//green
+	[MVarSet,FJToolsColors,83,0]		//blue
+
+
+	////Color 28
+	[VarSet,FJToolsColorLabels(28),"mediumblue"]
+	[MVarSet,FJToolsColors,84,0]		//red	
+	[MVarSet,FJToolsColors,85,0]		//green
+	[MVarSet,FJToolsColors,86,205]		//blue
+
+
+	////Color 29
+	[VarSet,FJToolsColorLabels(29),"lime"]
+	[MVarSet,FJToolsColors,87,0]		//red	
+	[MVarSet,FJToolsColors,88,255]		//green
+	[MVarSet,FJToolsColors,89,0]		//blue
+
+
+	////Color 30
+	[VarSet,FJToolsColorLabels(30),"mediumspringgreen"]
+	[MVarSet,FJToolsColors,90,0]		//red	
+	[MVarSet,FJToolsColors,91,250]		//green
+	[MVarSet,FJToolsColors,92,154]		//blue
+
+
+	////Color 31
+	[VarSet,FJToolsColorLabels(31),"crimson"]
+	[MVarSet,FJToolsColors,93,220]		//red	
+	[MVarSet,FJToolsColors,94,20]		//green
+	[MVarSet,FJToolsColors,95,60]		//blue
+
+
+	////Color 32
+	[VarSet,FJToolsColorLabels(32),"deepskyblue"]
+	[MVarSet,FJToolsColors,96,0]		//red	
+	[MVarSet,FJToolsColors,97,191]		//green
+	[MVarSet,FJToolsColors,98,255]		//blue
+
+
+	////Color 33
+	[VarSet,FJToolsColorLabels(33),"sandybrown"]
+	[MVarSet,FJToolsColors,99,244]		//red	
+	[MVarSet,FJToolsColors,100,164]		//green
+	[MVarSet,FJToolsColors,101,96]		//blue
+
+
+	////Color 34
+	[VarSet,FJToolsColorLabels(34),"blue"]
+	[MVarSet,FJToolsColors,102,0]		//red	
+	[MVarSet,FJToolsColors,103,0]		//green
+	[MVarSet,FJToolsColors,104,255]		//blue
+
+
+	////Color 35
+	[VarSet,FJToolsColorLabels(35),"purple3"]
+	[MVarSet,FJToolsColors,105,160]		//red	
+	[MVarSet,FJToolsColors,106,32]		//green
+	[MVarSet,FJToolsColors,107,240]		//blue
+
+
+	////Color 36
+	[VarSet,FJToolsColorLabels(36),"greenyellow"]
+	[MVarSet,FJToolsColors,108,173]		//red	
+	[MVarSet,FJToolsColors,109,255]		//green
+	[MVarSet,FJToolsColors,110,47]		//blue
+
+
+	////Color 37
+	[VarSet,FJToolsColorLabels(37),"tomato"]
+	[MVarSet,FJToolsColors,111,255]		//red	
+	[MVarSet,FJToolsColors,112,99]		//green
+	[MVarSet,FJToolsColors,113,71]		//blue
+
+
+	////Color 38
+	[VarSet,FJToolsColorLabels(38),"thistle"]
+	[MVarSet,FJToolsColors,114,216]		//red	
+	[MVarSet,FJToolsColors,115,191]		//green
+	[MVarSet,FJToolsColors,116,132166]		//blue
+
+
+	////Color 39
+	[VarSet,FJToolsColorLabels(39),"fuchsia"]
+	[MVarSet,FJToolsColors,117,255]		//red	
+	[MVarSet,FJToolsColors,118,0]		//green
+	[MVarSet,FJToolsColors,119,255]		//blue
+
+
+	////Color 40
+	[VarSet,FJToolsColorLabels(40),"khaki"]
+	[MVarSet,FJToolsColors,120,240]		//red	
+	[MVarSet,FJToolsColors,121,230]		//green
+	[MVarSet,FJToolsColors,122,140]		//blue
+
+
+	////Color 41
+	[VarSet,FJToolsColorLabels(41),"salmon"]
+	[MVarSet,FJToolsColors,123,250]		//red	
+	[MVarSet,FJToolsColors,124,128]		//green
+	[MVarSet,FJToolsColors,125,114]		//blue
+
+
+	////Color 42
+	[VarSet,FJToolsColorLabels(42),"cornflower"]
+	[MVarSet,FJToolsColors,126,100]		//red	
+	[MVarSet,FJToolsColors,127,149]		//green
+	[MVarSet,FJToolsColors,128,237]		//blue
+
+
+	////Color 43
+	[VarSet,FJToolsColorLabels(43),"plum"]
+	[MVarSet,FJToolsColors,129,221]		//red	
+	[MVarSet,FJToolsColors,130,160]		//green
+	[MVarSet,FJToolsColors,131,221]		//blue
+
+
+	////Color 44
+	[VarSet,FJToolsColorLabels(44),"lightblue"]
+	[MVarSet,FJToolsColors,132,173]		//red	
+	[MVarSet,FJToolsColors,133,216]		//green
+	[MVarSet,FJToolsColors,134,230]		//blue
+
+
+	////Color 45
+	[VarSet,FJToolsColorLabels(45),"deeppink"]
+	[MVarSet,FJToolsColors,135,255]		//red	
+	[MVarSet,FJToolsColors,136,20]		//green
+	[MVarSet,FJToolsColors,137,147]		//blue
+
+
+	////Color 46
+	[VarSet,FJToolsColorLabels(46),"violet"]
+	[MVarSet,FJToolsColors,138,238]		//red	
+	[MVarSet,FJToolsColors,139,130]		//green
+	[MVarSet,FJToolsColors,140,238]		//blue
+
+
+	////Color 47
+	[VarSet,FJToolsColorLabels(47),"palegreen"]
+	[MVarSet,FJToolsColors,141,152]		//red	
+	[MVarSet,FJToolsColors,142,251]		//green
+	[MVarSet,FJToolsColors,143,152]		//blue
+
+
+	////Color 48
+	[VarSet,FJToolsColorLabels(48),"aquamarine"]
+	[MVarSet,FJToolsColors,144,127]		//red	
+	[MVarSet,FJToolsColors,145,255]		//green
+	[MVarSet,FJToolsColors,146,212]		//blue
+
+
+	////Color 49
+	[VarSet,FJToolsColorLabels(49),"hotpink"]
+	[MVarSet,FJToolsColors,147,255]		//red	
+	[MVarSet,FJToolsColors,148,105]		//green
+	[MVarSet,FJToolsColors,149,180]		//blue
+
+
+//#############The ride ends here#############
+
+
+
+
+
+
+//#############Please do not edit the following two lines#############
+[MemSaveToFile, FJToolsColors, "FJToolsColorConfig.zvr", 1]
+[VarSave,FJToolsColorLabels(50),"FJToolsColorLabel.zvr"]
+
+[RoutineDef,Restart,
+	[IPress,"Zplugin:FJTools:Settings:Reload FJTools"]
+]
+
+[RoutineCall,Restart]
+//####################################################################
+

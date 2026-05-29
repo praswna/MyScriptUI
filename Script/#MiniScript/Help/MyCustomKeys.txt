@@ -1,0 +1,62 @@
+Open Edge Checker Toggle : \
+pickButton : F6
+X000 : capslook
+
+symmetry zero : Ctrl + Shift + S
+symmetry flip changer : Ctrl + Shift + F
+auto symmetry : Shift + S
+
+Z_Exp_PLY_Hotkey : Ctrl + [
+Z Exp Hotkey : [
+Z Imp Hotkey : ]
+Z_Imp_PLY_Hotkey : Ctrl + ]
+
+
+
+Use SS : B
+SS EdgeDistOnOff : J
+SS Initialized	: K
+
+
+Local_View : Y
+Screen_View : Shift + Y
+AlignPivotBasachi : U
+CreMod_switcher : Tab
+
+
+collapseTo : Shift + Q 
+Sel_Baseobject : `
+
+
+Material_Window : M
+Layer_Window : F8
+Sciprt_Window : F9
+
+
+
+
+Rotate_right_90 : right
+Rotate_left_90 : left
+Rotate_up_90 : up
+Rotate_down_90 : down
+
+
+Attach_hotket : Shift + A
+Attach_Mode_hotket : Ctrl + Shift + A
+Detach_hotket : Ctrl + Shift + D
+Detach_clone_hotket : Ctrl + Shift +Alt + D
+
+
+bridge2 : Shift + B
+split_Edges : Ctrl + B
+Normal_mod : Shift + N
+Snap_Mode : s
+UnwrapUVW_Editor_AutOOpen :F5
+TurboSmooth_mod : 6
+Legacy_Chamfer : Ctrl + Shift + L
+createShape : Shift + L
+
+
+Poly Shift : Alt + S
+PSUseSelectedSwitcher : Spcae
+ExtendOptimizeSwitcher  : Ctrl + Space

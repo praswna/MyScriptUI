@@ -1,0 +1,1309 @@
+<buttons>
+<!-- TITLE -->
+<button path="Zplugin:FJTools:Title">
+    <title text="Title" trans="标题"/> 
+    <info text="Opens your browser and forwards to the plugin's help page, where you can find tutorial videos explaining all aspects of the plugin" trans="打开浏览器并跳转到插件的帮助页面，在那里您可以找到解释插件所有方面的教程视频"/>
+</button>
+<!-- TITLE END-->
+
+<!-- SETTINGS -->
+<button path="Zplugin:FJTools:SettingsToggle">
+    <title text="SettingsToggle" trans="设置切换"/> 
+    <info text="Opens the settings, where you can adjust FJTools to you needs" trans="打开设置，您可以根据需要调整 FJTools"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:- Quickmenu">
+    <title text="- Quickmenu" trans="- 快捷菜单"/> 
+    <info text="The settings below affect the Quickmenu" trans="以下设置会影响快捷菜单"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Start with Pie menu">
+    <title text="Start with Pie menu" trans="从饼图菜单开始"/> 
+    <info text="When enabled the Quickmenu will open up in the state it was left in. Otherwise the pie menu will be the starting point" trans="启用时，快捷菜单会以其离开时的状态打开。否则饼图菜单将是起点"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:- QuickSelect">
+    <title text="- QuickSelect" trans="- 快速选择"/> 
+    <info text="The settings below affect the QuickSelect feature" trans="以下设置会影响快速选择功能"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Prevent QHiding activ Subtool">
+    <title text="Prevent QHiding activ Subtool" trans="防止快速隐藏活动子工具"/> 
+    <info text="When enabled, the currently selected Subtool will not be affected by QHide. Which prevents situations, where the selected Subtool got unintentionally hidden" trans="启用时，当前选择的子工具不会受到快速隐藏的影响。这可以防止选定的子工具被意外隐藏"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:- Color">
+    <title text="- Color" trans="- 颜色"/> 
+    <info text="The settings below affect the Color section" trans="以下设置会影响颜色部分"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Disable Texture when colorizing">
+    <title text="Disable Texture when colorizing" trans="着色时禁用纹理"/> 
+    <info text="When enabled, active Texturemaps will be disabled, as the Polypaint below would not be visible otherwise. The link to the textures will be still intact, and can be easily reenabled in Tool>Texture Map>Texture On" trans="启用时，活动的纹理贴图将被禁用，否则下方的多边形着色将不可见。纹理链接仍然完好无损，可以在工具>纹理贴图>启用纹理中轻松重新启用"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:- Naming">
+    <title text="- Naming" trans="- 命名"/> 
+    <info text="The settings below affect the Naming section" trans="以下设置会影响命名部分"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Prevent double affix">
+    <title text="Prevent double affix" trans="防止重复附加"/> 
+    <info text="When toggled, Add Prefix and Add Suffix will skip adding an affix if the same one is already in place. \C828282 _high would be added to arm, but not to arm_high" trans="启用时，如果已经存在相同的附加词，则添加前缀和添加后缀将跳过附加。例如，_high 会被添加到 arm，但不会添加到 arm_high"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:- Manage-Subtools">
+    <title text="- Manage-Subtools" trans="- 管理子工具"/> 
+    <info text="The settings below affect the Manage-Subtools section" trans="以下设置会影响管理子工具部分"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Paste folder structure">
+    <title text="Paste folder structure" trans="粘贴文件夹结构"/> 
+    <info text="When active the Paste Selected -function will recreate the folder structure of all pasted Subtools. If disabled no folders will be created when pasting" trans="激活时，粘贴选定功能将重建所有粘贴子工具的文件夹结构。如果禁用，粘贴时不会创建任何文件夹"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:- Modelling">
+    <title text="- Modelling" trans="- 建模"/> 
+    <info text="The settings below affect the Modelling section" trans="以下设置会影响建模部分"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Clear selection after placing">
+    <title text="Clear selection after placing" trans="放置后清除选择"/> 
+    <info text="The selection (mask/isolated areas) gets cleared after using EasyExtract/EasyRebuild and placing primitives" trans="使用 EasyExtract/EasyRebuild 并放置基本体后，选择（遮罩/隔离区域）将被清除"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:- Technical">
+    <title text="- Technical" trans="- 技术"/> 
+    <info text="The functions below are intended to help, should you run into issues with FJTools" trans="以下功能旨在帮助您解决使用 FJTools 时可能遇到的问题"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Reload FJTools">
+    <title text="Reload FJTools" trans="重新加载 FJTools"/> 
+    <info text="When pressed, FJTools will be reloaded. This can  help e.g. when switch buttons get unresponsive. After pressing FJTools be sorted to the buttom of the ZPlugin list and will remain there until the next restart" trans="按下此按钮后，FJTools 将重新加载。这在切换按钮无响应时很有帮助。重新加载后，FJTools 会被移动到 ZPlugin 列表底部，并保持在那里直到下次重启"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Reset FJTools">
+    <title text="Reset FJTools" trans="重置 FJTools"/> 
+    <info text="Reset FJTools back to defaults" trans="将 FJTools 重置为默认设置"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Monthly update check">
+    <title text="Monthly update check" trans="每月更新检查"/> 
+    <info text="When active once a month an update-check will be done" trans="启用时，每月将进行一次更新检查"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Check for update">
+    <title text="Check for update" trans="检查更新"/> 
+    <info text="Checks if there is a newer version of FJTools available" trans="检查是否有更新版本的 FJTools 可用"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:- Feedback">
+    <title text="- Feedback" trans="- 反馈"/> 
+    <info text="Use the buttons below to get in touch with other users and me to talk about the FJTools" trans="使用下面的按钮与其他用户和我联系，讨论 FJTools"/>
+</button>
+
+
+<button path="Zplugin:FJTools:Settings:- Social">
+    <title text="- Social" trans="- 社会"/> 
+    <info text="Use the buttons below to get in touch with other users and me to talk about the FJTools" trans="使用下面的按钮与其他用户和我取得联系，讨论 FJTools"/>
+</button>
+
+
+<button path="Zplugin:FJTools:Settings:Polycount">
+    <title text="Polycount" trans="多边形计数"/> 
+    <info text="Opens your browser and forwards to the plugin's thread on Polycount" trans="打开浏览器并跳转到 Polycount 上的插件主题"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:Discord">
+    <title text="Discord" trans="Discord"/>
+    <info text="Opens your browser and forwards to the FJTools Discord server" trans="打开浏览器并转发至 FJTools Discord 服务器"/>
+</button>
+
+<button path="Zplugin:FJTools:Settings:ArtStation">
+    <title text="ArtStation" trans="ArtStation"/> 
+    <info text="Opens your browser and forwards to ArtStation" trans="打开浏览器并跳转到 ArtStation"/>
+</button>
+<!-- SETTINGS END-->
+<!-- QUICK MENU-->
+<button path="Zplugin:FJTools:QuickMenu">
+    <info text="The QuickMenu offers an intuitive way to access all features of FJTool  via a pop-up menu\n\C828282assigning a hotkey is essential!" trans="快捷菜单提供了一种直观的方式，通过弹出菜单访问 FJTool 的所有功能\n\C828282分配一个快捷键是必不可少的！"/>
+</button>
+<!-- QUICK MENU END-->
+
+<!-- QUICKSELECT-->
+<button path="Zplugin:FJTools:Quickselect">
+    <title text="QuickSelect" trans="快速选择"/> 
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QuickSelect">
+    <info text="Depending on the set mode, this button executes the selected function on the Subtool/Polygroup below the cursor\n\C828282 assigning a hotkey is essential!" trans="根据设置的模式，此按钮将在光标下的子工具/多边形组上执行选定的功能\n\C828282分配一个快捷键是必不可少的！"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QHide">
+    <title text="QHide" trans="Q隐藏"/> 
+    <info text="Hides the Subtool below the cursor" trans="隐藏光标下的子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QHideGrp">
+    <title text="QHideGrp" trans="Q隐藏组"/> 
+    <info text="Hides all Subtools of the same group as the one below your cursor. The group is defined by the setting of the Visibility section" trans="隐藏与光标下子工具属于同一组的所有子工具。该组由可见性部分的设置定义"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QIsoGrp">
+    <title text="QIsoGrp" trans="Q隔离组"/> 
+    <info text="Isolates all Subtools of the same group as the one below your cursor. The group is defined by the setting of the Visibility section" trans="隔离与光标下子工具属于同一组的所有子工具。该组由可见性部分的设置定义"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QMerge">
+    <title text="QMerge" trans="Q合并"/> 
+    <info text="Merges the currently selected Subtool with the Subtool below the cursor" trans="将当前选择的子工具与光标下的子工具合并"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QSplit">
+    <title text="QSplit" trans="Q拆分"/> 
+    <info text="Splits the Polygroup below the cursor of the currently selected Subtool" trans="拆分当前选择的子工具光标下的多边形组"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QMask">
+    <title text="QMask" trans="Q遮罩"/> 
+    <info text="Masks the Polygroup below the cursor of the selected Subtool" trans="遮罩当前选择子工具光标下的多边形组"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QPick">
+    <title text="QPick" trans="Q选择"/> 
+    <info text="QPick will allow you select multiple Subtools, which then can be used by other features of the plugin. To prevent issues, make sure not to have name duplicates. Naming>Fix name duplicates might come in handy" trans="Q选择允许您选择多个子工具，然后可以由插件的其他功能使用。为避免问题，请确保没有名称重复。命名>修复名称重复可能会派上用场"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QColor">
+    <title text="QColor" trans="Q颜色"/> 
+    <info text="Colorize the Subtool below the cursor, with the color set in the Color section. Hovering over the selected Subtool will colorize the Polygroup below the cursor. Use QColor on the canvas to tint it as a whole" trans="为光标下的子工具着色，使用颜色部分中设置的颜色。将鼠标悬停在选定的子工具上会为光标下的多边形组着色。在画布上使用 Q颜色 可整体着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:QAlign">
+    <title text="QAlign" trans="Q对齐"/> 
+    <info text="Aligns the selected Subtool with the one below the cursor. A popup will give you different alignment options" trans="将选定的子工具与光标下的子工具对齐。弹出窗口将为您提供不同的对齐选项"/>
+</button>
+
+<button path="Zplugin:FJTools:Quickselect:ClearQPick">
+    <title text="ClearQPick" trans="清除Q选择"/> 
+    <info text="Deselects all QPicked Subtools. Should there still be Subtools selected after running the function, it indicates that these Subtools don't have unique names. To clear remaing Subtools QPick them twice, or use Color>Clear Material" trans="取消选择所有 Q选择的子工具。如果运行功能后仍然有子工具被选中，这表明这些子工具没有唯一的名称。要清除剩余的子工具，请对它们进行两次 Q选择，或使用 颜色>清除材质"/>
+</button>
+<!-- QUICKSELECT END-->
+
+
+<!-- COLOR -->
+<button path="Zplugin:FJTools:Color">
+    <title text="Color" trans="颜色"/> 
+</button>
+
+<button path="Zplugin:FJTools:Color:SwatchSet">
+    <title text="SwatchSet" trans="色板集"/> 
+    <info text="Use this slider to define which Swatch Set to load. The sets are defined in the FJTools_1_5_Data folder. New ones can easily be created by duplicating an existing set and counting up the number" trans="使用此滑块定义要加载的色板集。色板集定义在 FJTools_1_5_Data 文件夹中。可以通过复制现有集并增加编号轻松创建新的"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:OpenSwatchSetFolder">
+    <title text="OpenSwatchSetFolder" trans="打开色板集文件夹"/> 
+    <info text="Opens the folder in the explorer with the definition of the selected Swatch Set" trans="在资源管理器中打开定义所选色板集的文件夹"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:Random">
+    <info text="Random - Generates a random color once for all Subtool \n\C828282(all Subtools will have the same random color applied)" trans="随机 - 为所有子工具生成一次随机颜色 \n\C828282(所有子工具将应用相同的随机颜色)"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:Shuffle">
+    <info text="Shuffle - Generates a random color for each Subtool\n\C828282(each Subtool will have a unique color applied)" trans="打乱 - 为每个子工具生成随机颜色\n\C828282(每个子工具将应用唯一颜色)"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:User">
+    <info text="User - Uses the currently selected Main Color as fill color" trans="用户 - 使用当前选定的主颜色作为填充颜色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:ApplyMaterial">
+    <info text="Apply Material - Applies the currently selected material. Does not affect Polypaint" trans="应用材质 - 应用当前选定的材质。不影响多边形着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:ClearMaterial">
+    <info text="Clear Material - Removes the currently applied material. Does not affect Polypaint" trans="清除材质 - 移除当前应用的材质。不影响多边形着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:Range">
+    <info text="Range - Randomly selects colors within the defined range below" trans="范围 - 随机选择以下定义范围内的颜色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:ShuffleRandomToggle">
+    <info text="Shuffle Random - When active the Range-function doesn't select a random color of the defined range, but applies them in order. This makes sure the least multiples are applied" trans="随机打乱 - 激活时，范围功能不会选择定义范围的随机颜色，而是按顺序应用。这确保应用最少的重复颜色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:ShuffleRandomToggleActive">
+    <info text="Shuffle Random - When active the Range-function doesn't select a random color of the defined range, but applies them in order. This makes sure the least multiples are applied" trans="随机打乱 - 激活时，范围功能不会选择定义范围的随机颜色，而是按顺序应用。这确保应用最少的重复颜色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:ShowPolyPaint">
+    <info text="Displays Polypaint of all Subtool of the selected range" trans="显示选定范围内所有子工具的多边形着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:HidePolyPaint">
+    <info text="Hides Polypaint of all Subtool of the selected range" trans="隐藏选定范围内所有子工具的多边形着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:PolygroupToPolyPaint">
+    <info text="Uses the Subtools Polygroup colors to colorize the Subtools of the selected range" trans="使用子工具的多边形组颜色为选定范围内的子工具着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:AutoGrpToggle">
+    <info text="Runs the ZBrush Auto Groups function before converting to Polypaint. \C828282All individual meshes of a subtool will get a different color" trans="在转换为多边形着色之前运行 ZBrush 自动组功能。 \C828282子工具的所有单独网格都会获得不同的颜色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:RangeLength">
+    <title text="RangeLength" trans="抵达"/> 
+    <info text="Define the amount of colors which should be used for randomisation" trans="定义用于随机化的颜色数量"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:RangeOffset">
+    <title text="RangeOffset" trans="抵消"/> 
+    <info text="Offset the range of the selected colors which should be used for randomisation" trans="偏移选定颜色的范围，用于随机化"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:All">
+    <title text="All" trans="所有"/> 
+    <info text="Colorize all Subtools" trans="为所有子工具着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:Visible">
+    <info text="Colorize all visible Subtools" trans="为所有可见子工具着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:QPick">
+    <info text="Colorize all Subtools that are selected via QPick" trans="为通过 Q选择 的所有子工具着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:Folder">
+    <info text="Colorize all Subtools within the same folder" trans="为同一文件夹内的所有子工具着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:BGroup">
+    <info text="Colorize all Subtools within the same Boolean Group" trans="为同一布尔组内的所有子工具着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:Prefix">
+    <info text="Colorize all Subtools that share the same prefix as the selected" trans="为与选定工具具有相同前缀的所有子工具着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:Suffix">
+    <info text="Colorize all Subtools that share the same suffix as the selected" trans="为与选定工具具有相同后缀的所有子工具着色"/>
+</button>
+
+<button path="Zplugin:FJTools:Color:Selected">
+    <title text="Selected" trans="已选"/> 
+    <info text="Colorize the selected Subtool" trans="为选定的子工具着色"/>
+</button>
+<!-- COLOR END-->
+
+
+
+<!-- NAMING -->
+<button path="Zplugin:FJTools:Naming">
+    <title text="Naming" trans="命名"/> 
+</button>
+
+<button path="Zplugin:FJTools:Naming:All">
+    <info text="When toggled, the following naming functions will affect all Subtools" trans="启用时，以下命名功能将影响所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Visible">
+    <info text="When toggled, the following naming functions will affect all visible Subtools" trans="启用时，以下命名功能将影响所有可见子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:QPick">
+    <info text="When toggled, the following naming functions will affect all QPicked Subtools" trans="启用时，以下命名功能将影响所有 Q选择 的子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Folder">
+    <info text="When toggled, the following naming functions will affect all Subtools  within the same folder as the selected Subtool" trans="启用时，以下命名功能将影响与所选子工具位于同一文件夹内的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:BGroup">
+    <info text="When toggled, the following naming functions will affect all Subtools  within the same boolean group as the selected Subtool" trans="启用时，以下命名功能将影响与所选子工具位于同一布尔组内的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:New Name  >">
+    <title text="New Name  >" trans="新名称 >"/> 
+    <info text="Renames all Subtools of the selected range to the defined name" trans="将选定范围内的所有子工具重命名为定义的名称"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:NEWNAME">
+    <title text="NEWNAME" trans="新名称"/> 
+    <info text="Click here to define a new name" trans="点击此处定义新名称"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Use Folder Name">
+    <title text="Use Folder Name" trans="使用文件夹名称"/> 
+    <info text="Renames all Subtools of the selected range to the name of their parent folder" trans="将选定范围内的所有子工具重命名为其父文件夹的名称"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:+  pref">
+    <title text="+  pref" trans="+ 前缀"/> 
+    <info text="Adds the defined prefix to the New Name and the Use Folder Name function" trans="将定义的前缀添加到新名称和使用文件夹名称功能中"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Add prefix >">
+    <title text="Add prefix >" trans="添加前缀 >"/> 
+    <info text="Adds a prefix to all Subtools of the selected range" trans="为选定范围内的所有子工具添加前缀"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Prefix ">
+    <info text="Click here to define a new prefix" trans="点击此处定义新前缀"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:+  suf">
+    <title text="+  suf" trans="+ 后缀"/> 
+    <info text="Adds the defined suffix to the New Name and the Use Folder Name function" trans="将定义的后缀添加到新名称和使用文件夹名称功能中"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Add suffix >">
+    <title text="Add suffix >" trans="添加后缀 >"/> 
+    <info text="Adds a suffix to all Subtools of the selected range" trans="为选定范围内的所有子工具添加后缀"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Suffix ">
+    <info text="Click here to define a new suffix" trans="点击此处定义新后缀"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Remove">
+    <title text="Remove" trans="移除"/> 
+    <info text="Removes a name section of all Subtools of the selected mode" trans="移除选定模式中所有子工具的名称部分"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Replace">
+    <title text="Replace" trans="替换"/> 
+    <info text="Replaces a name section of all Subtools of the selected mode, with a new one" trans="用新名称替换选定模式中所有子工具的名称部分"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:- Mode independet">
+    <title text="- Mode independet" trans="- 模式独立"/> 
+    <info text="The functions below are not affected by the selected mode" trans="以下功能不受选定模式的影响"/>
+</button>
+
+<button path="Zplugin:FJTools:Naming:Fix name duplicates">
+    <title text="Fix name duplicates" trans="修复名称重复"/> 
+    <info text="Checks the Subtools of the current Tool for name duplicates  and fixes them by added an index and a _duplicate suffix" trans="检查当前工具的子工具是否有名称重复，并通过添加索引和 _duplicate 后缀来修复它们"/>
+</button>
+<!-- NAMING END-->
+
+
+<!-- Visibility -->
+<button path="Zplugin:FJTools:Visibility">
+    <title text="Visibility" trans="可见性"/> 
+</button>
+
+<button path="Zplugin:FJTools:Visibility:QPick">
+    <info text="When toggled, the following visibility functions will affect all QPicked Subtools \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="启用时，以下可见性功能将影响所有 Q选择 的子工具 \n\C828282(这也会影响 Q隐藏组 和 Q隔离组)"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:Folder">
+    <info text="When toggled, the following visibility functions will affect all Subtools within the same folder as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="启用时，以下可见性功能将影响与当前选定子工具位于同一文件夹内的所有子工具 \n\C828282(这也会影响 Q隐藏组 和 Q隔离组)"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:BGroup">
+    <info text="When toggled, the following visibility functions will affect all Subtools within the same boolean group as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="启用时，以下可见性功能将影响与当前选定子工具位于同一布尔组内的所有子工具 \n\C828282(这也会影响 Q隐藏组 和 Q隔离组)"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:Prefix">
+    <info text="When toggled, the following visibility functions will affect all Subtools with the same prefix as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="启用时，以下可见性功能将影响与当前选定子工具具有相同前缀的所有子工具 \n\C828282(这也会影响 Q隐藏组 和 Q隔离组)"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:Suffix">
+    <info text="When toggled, the following visibility functions will affect all Subtools with the same suffix as the currently selected one \n\C828282(This also affects QHideGrp & QIsoGrp)" trans="启用时，以下可见性功能将影响与当前选定子工具具有相同后缀的所有子工具 \n\C828282(这也会影响 Q隐藏组 和 Q隔离组)"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:Isolate">
+    <title text="Isolate" trans="隔离"/> 
+    <info text="Shows all Subtools of the selected mode and hides all others" trans="显示选定模式的所有子工具并隐藏所有其他子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:ShowBut">
+    <title text="ShowBut" trans="显示但隐藏其他"/> 
+    <info text="Hides all Subtools of the selected mode and shows all others" trans="隐藏选定模式的所有子工具并显示所有其他子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:Show">
+    <title text="Show" trans="显示"/> 
+    <info text="Shows all Subtools of the selected mode" trans="显示选定模式的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:Hide">
+    <title text="Hide" trans="隐藏"/> 
+    <info text="Hides all Subtools of the selected mode" trans="隐藏选定模式的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:- Mode independet">
+    <info text="The functions below are not affected by the selected mode" trans="以下功能不受选定模式的影响"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:Hide all">
+    <title text="Hide all" trans="全部隐藏"/> 
+    <info text="Hide all Subtools regardless of the selected range" trans="隐藏所有子工具，无论选定范围如何"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:Show all">
+    <title text="Show all" trans="全部显示"/> 
+    <info text="Show all Subtools regardless of the selected range" trans="显示所有子工具，无论选定范围如何"/>
+</button>
+
+<button path="Zplugin:FJTools:Visibility:InvertVisibility">
+    <title text="InvertVisibility" trans="反转可见性"/> 
+    <info text="Hides all unhidden and unhides all hidden Subtools" trans="隐藏所有未隐藏的子工具并显示所有隐藏的子工具"/>
+</button>
+<!-- Visibility END-->
+
+<!-- MANAGE SUBTOOLS-->
+<button path="Zplugin:FJTools:Manage-Subtools">
+    <title text="Manage-Subtools" trans="管理子工具"/> 
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:All">
+    <info text="When toggled, the following managing functions will affect all Subtools" trans="启用时，以下管理功能将影响所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Visible">
+    <info text="When toggled, the following managing functions will affect all visible Subtools" trans="启用时，以下管理功能将影响所有可见子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:QPick">
+    <info text="When toggled, the following managing functions will affect all QPicked Subtools" trans="启用时，以下管理功能将影响所有 Q选择 的子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Folder">
+    <info text="When toggled, the following managing functions will affect all Subtools  within the same folder as the selected Subtool" trans="启用时，以下管理功能将影响与选定子工具位于同一文件夹内的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:BGroup">
+    <info text="When toggled, the following managing functions will affect all Subtools  within the same boolean group as the selected Subtool" trans="启用时，以下管理功能将影响与选定子工具位于同一布尔组内的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Prefix ">
+    <info text="When toggled, the following managing functions will affect all Subtools with the same prefix as the currently selected one" trans="启用时，以下管理功能将影响与当前选定子工具具有相同前缀的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Suffix ">
+    <info text="When toggled, the following managing functions will affect all Subtools with the same suffix as the currently selected one" trans="启用时，以下管理功能将影响与当前选定子工具具有相同后缀的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Group Visible">
+    <title text="Group Visible" trans="组可见性"/> 
+    <info text="Runs the ZBrush GroupVisible function on all Subtools of the selected range" trans="对选定范围内的所有子工具运行 ZBrush 组可见性功能"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Auto Groups">
+    <title text="Auto Groups" trans="自动分组"/> 
+    <info text="Runs the ZBrush Auto Groups function on all Subtools of the selected range" trans="对选定范围内的所有子工具运行 ZBrush 自动分组功能"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Apply Dynamic">
+    <title text="Apply Dynamic" trans="应用动态"/> 
+    <info text="Applies the Dynamic Subdivisions of all Subtools of the selected mode" trans="应用选定模式中所有子工具的动态细分"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Apply Array">
+    <title text="Apply Array" trans="应用数组"/> 
+    <info text="Applies active Array Mesh  of all Subtools of the selected mode" trans="应用选定模式中所有子工具的活动数组网格"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Clear Mask">
+    <title text="Clear Mask" trans="清除遮罩"/> 
+    <info text="Applies the Dynamic Subdivisions of all Subtools of the selected mode" trans="应用选定模式中所有子工具的动态细分"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Bake Layers">
+    <title text="Bake Layers" trans="烘焙图层"/> 
+    <info text="Bake All Layers of all Subtools of the selected mode" trans="烘焙选定模式中所有子工具的所有图层"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:- Organize">
+    <title text="- Organize" trans="- 组织"/> 
+    <info text="The functions below help you to organize your subtools" trans="以下功能可帮助您组织子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:SortToTop*">
+    <title text="SortToTop*" trans="排序到顶部*"/> 
+    <info text="Sorts all Subtools of the selected mode to the top" trans="将选定模式的所有子工具排序到顶部"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:*KeepTopmost">
+    <title text="*KeepTopmost" trans="*保持顶部"/> 
+    <info text="When toggled SortToTop* will leave the current topmost Subtool at its position\n\C828282(Usefull when saving via Tool>Save As)" trans="启用时，排序到顶部* 会将当前最顶部的子工具保留在其位置\n\C828282(在通过工具>另存为保存时很有用)"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:SortToBottom">
+    <title text="SortToBottom" trans="排序到底部"/> 
+    <info text="Sorts all Subtools of the selected mode to the bottom" trans="将选定模式的所有子工具排序到底部"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:SortBelow">
+    <title text="SortBelow" trans="排序到下方"/> 
+    <info text="Sorts all Subtools of the selected mode below the currently selected Subtool" trans="将选定模式的所有子工具排序到当前选定子工具的下方"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Create Folder">
+    <title text="Create Folder" trans="创建文件夹"/> 
+    <info text="Creates a new folder at the bottom of the Subtool list with all Subtools of the selected mode" trans="在子工具列表底部创建一个新文件夹，其中包含选定模式的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Delete Selected">
+    <title text="Delete Selected" trans="删除选定"/> 
+    <info text="Deletes all Subtools of the selected mode" trans="删除选定模式的所有子工具"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Copy from Tool">
+    <title text="Copy from Tool" trans="从工具复制"/> 
+    <info text="Defines the currently selected tool as source to copy from" trans="将当前选定工具定义为复制源"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Paste Selected">
+    <title text="Paste Selected" trans="粘贴选定"/> 
+    <info text="Pastes all Subtools  of the selected mode from the previously defined source, into the current Tool \n\C828282Subtools will keep their name, which may cause issues if duplicates are created by this" trans="将之前定义源的选定模式中的所有子工具粘贴到当前工具中 \n\C828282子工具将保留其名称，这可能导致重复项造成问题"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:- Mode independet">
+    <info text="The functions below are not affected by the selected mode" trans="以下功能不受选定模式的影响"/>
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Delete Other Tools">
+    <title text="Delete Other Tools" trans="删除其他工具"/> 
+    <info text="Deletes all Tools all Tools except the selected one. This improves autosave stability and quicksave time" trans="删除除选定工具外的所有工具。这可以提高自动保存的稳定性和快速保存的时间"/>
+</button>
+<!-- MANAGE SUBTOOLS END-->
+
+<!-- MODELLING-->
+<button path="Zplugin:FJTools:Modelling">
+    <title text="Modelling" trans="建模"/> 
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Mesh per Island">
+    <title text="Mesh per Island" trans="每个岛屿一个网格"/> 
+    <info text="When active a mesh gets placed for every masked/isolated poly island" trans="启用时，将为每个遮罩/隔离的多边形岛屿放置一个网格"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Use Brush Size">
+    <title text="Use Brush Size" trans="使用画笔大小"/> 
+    <info text="When active the placed meshes get scaled to fit the currently set brush size. Using this with dynamic brush size is highly recommended!" trans="启用时，放置的网格会根据当前设置的画笔大小进行缩放。强烈推荐与动态画笔大小一起使用！"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Sphere">
+    <info text="Inserts a Sphere in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="在选定的子工具中心插入一个球体\n\C828282如果有遮罩，则使用遮罩的中心。大小取决于子工具/遮罩的大小。在启用对称时，会相应创建多个球体"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Cube">
+    <info text="Inserts a Cube in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="在选定的子工具中心插入一个立方体\n\C828282如果有遮罩，则使用遮罩的中心。大小取决于子工具/遮罩的大小。在启用对称时，会相应创建多个立方体"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Cylinder">
+    <info text="Inserts a Cylinder in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="在选定的子工具中心插入一个圆柱体\n\C828282如果有遮罩，则使用遮罩的中心。大小取决于子工具/遮罩的大小。在启用对称时，会相应创建多个圆柱体"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Ring">
+    <info text="Inserts a Ring in the center of the selected Subtool\n\C828282When a Mask is active its center will be used instead. Size depends on the size of the Subtool/Mask. When symmetry is active, multiple sphere will be created accordingly" trans="在选定的子工具中心插入一个环体\n\C828282如果有遮罩，则使用遮罩的中心。大小取决于子工具/遮罩的大小。在启用对称时，会相应创建多个环体"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Custom">
+    <title text="Custom" trans="自定义"/> 
+    <info text="Inserts a Custom Mesh from an IMM Brush\n\C828282Select a mesh from an IMM Brush then click on this button. The mesh will be placed just like the other primitives" trans="从IMM画笔插入一个自定义网格\n\C828282从IMM画笔中选择一个网格，然后点击此按钮。网格的放置方式与其他基本体相同"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Resolution">
+    <title text="Resolution" trans="分辨率"/> 
+    <info text="The Slider determines the resolution of the newly created mesh (EasyExtract/EasyRebuild). A value of 100 aims for a polycount of 100, though this is more of an estimate" trans="滑块决定新创建网格的分辨率（EasyExtract/EasyRebuild）。值为100时目标多边形数为100，但这更像是一个估算值"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:+">
+    <title text="+" trans="+"/> 
+    <info text="Opens the settings, where you can define how the ZRemesher function of EasyExtract, Half and EasyRebuild behaves" trans="打开设置，您可以定义EasyExtract、Half和EasyRebuild的ZRemesher功能行为"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:AdaptiveSize">
+    <title text="AdaptiveSize" trans="自适应大小"/> 
+    <info text="The lower this value, the more square ZRemesher will try to generate the Quads for EasyExtract, Half and EasyRebuild. Use a higher value for more filigree masks/meshes" trans="值越低，ZRemesher越会尝试为EasyExtract、Half和EasyRebuild生成更方正的四边形。对于更精细的遮罩/网格，请使用更高的值"/>
+</button>
+
+ <button path="Zplugin:FJTools:Modelling:Curves Strength">
+    <title text="Curves Strength" trans="曲线强度"/> 
+    <info text="This slider only needs to be adjusted when used together with ZRemesher Guid Curves. When guide curves are in place a higher value will try to match them more closely" trans="仅在与ZRemesher引导曲线一起使用时需要调整此滑块。当有引导曲线时，更高的值会更贴合它们"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:EasyExtract">
+    <title text="EasyExtract" trans="简单提取"/> 
+    <info text="Extracts the current selection and ZRemeshes the new Mesh to the set resolution. \C828282This is meant to be used on selections/single sided meshes and not with complete objects" trans="提取当前选择并ZRemesh网格到设置的分辨率。\C828282这适用于选择/单面网格，而不是完整对象"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Half">
+    <title text="Half" trans="减半"/> 
+    <info text="Halfs the polycount of the currently selected mesh. \C828282Uses ZRemesher" trans="将当前选择的网格多边形数减半。\C828282使用ZRemesher"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:EasyRebuild">
+    <title text="EasyRebuild" trans="简单重建"/> 
+    <info text="Clones and ZRemeshes the currently selected mesh to the set resolution. Then subdivides und reprojects the details" trans="克隆并将当前选择的网格ZRemesh到设置的分辨率。然后细分并重新投射细节"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling: Local">
+    <title text=" Local" trans="本地"/> 
+    <info text="When active the mirror function will use the objects center as the mirror axis" trans="启用时，镜像功能将使用对象中心作为镜像轴"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:  X">
+    <title text="  X" trans="  X"/> 
+    <info text="When toggled Subtools will be mirrored on the X axis" trans="启用时，子工具将在X轴上镜像"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:  Y">
+    <title text="  Y" trans="  Y"/> 
+    <info text="When toggled Subtools will be mirrored on the Y axis" trans="启用时，子工具将在Y轴上镜像"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:  Z">
+    <title text="  Z" trans="  Z"/> 
+    <info text="When toggled Subtools will be mirrored on the Z axis" trans="启用时，子工具将在Z轴上镜像"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:<< Sync">
+    <title text="<< Sync" trans="<< 同步"/> 
+    <info text="Syncs the currently set symmetry  settings of the Transform palette to be used for the mirror functions" trans="同步Transform面板中当前设置的对称性设置以用于镜像功能"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Mirror">
+    <title text="Mirror" trans="镜像"/> 
+    <info text="Mirrors the currently selected Subtool along the below defined axis. Maintains active Subdivisions" trans="沿下定义的轴镜像当前选择的子工具。保持活动细分"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:M & Weld">
+    <title text="M & Weld" trans="镜像和焊接"/> 
+    <info text="Mirror and welds the currently selected Subtool along the below defined axis. Maintains active Subdivision" trans="沿下定义的轴镜像并焊接当前选择的子工具。保持活动细分"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:M & Merge">
+    <title text="M & Merge" trans="镜像和合并"/> 
+    <info text="Adds a mirrored copy to the subtool without fusing the symmetry axis. Maintains active Subdivisions" trans="在不融合对称轴的情况下，为子工具添加一个镜像副本。保持活动细分"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Copy Panel">
+    <title text="Copy Panel" trans="复制面板"/> 
+    <info text="Copies the Panel Loops settings of the selected Subtool including the Bevel Profile\n\C828282Tool:Geometry:EdgeLoop" trans="复制选定子工具的面板环设置，包括倒角轮廓\n\C828282工具:几何:边环"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Paste Panel">
+    <title text="Paste Panel" trans="粘贴面板"/> 
+    <info text="Applies the previously copied Panel Loops settings" trans="应用之前复制的面板环设置"/>
+</button>
+
+<button path="Zplugin:FJTools:Modelling:Delete">
+    <title text="Delete" trans="删除"/> 
+    <info text="Deletes the previously copied Panel Loops settings" trans="删除之前复制的面板环设置"/>
+</button>
+<!-- MODELLING END-->
+
+
+
+<!-- EXPERT MODE-->
+<button path="Zplugin:FJTools:ExpertMode">
+    <title text="ExpertMode" trans="专家模式"/> 
+</button>
+
+<button path="Zplugin:FJTools:ExpertMode:ExpertMode">
+    <info text="Hides/Unhides elements of the ZBrush UI, which can be defined below" trans="隐藏/显示ZBrush用户界面中的元素，可在下方定义"/>
+</button>
+
+<button path="Zplugin:FJTools:ExpertMode:LTray">
+    <title text="LTray" trans="左侧托盘"/> 
+    <info text="Includes the left Tray in the ExpertMode" trans="在专家模式中包括左侧托盘"/>
+</button>  
+
+<button path="Zplugin:FJTools:ExpertMode:RTray">
+    <title text="RTray" trans="右侧托盘"/> 
+    <info text="Includes the right Tray in the ExpertMode" trans="在专家模式中包括右侧托盘"/>
+</button> 
+
+<button path="Zplugin:FJTools:ExpertMode:Float">
+    <title text="Float" trans="浮动菜单"/> 
+    <info text="Includes the Float Menu in the ExpertMode" trans="在专家模式中包括浮动菜单"/>
+</button> 
+
+<button path="Zplugin:FJTools:ExpertMode:TBorder">
+    <title text="TBorder" trans="变换边框"/> 
+    <info text="Includes the Transformation Border in the ExpertMode" trans="在专家模式中包括变换边框"/>
+</button> 
+
+<button path="Zplugin:FJTools:ExpertMode:Thbnail">
+    <title text="Thbnail" trans="缩略图"/> 
+    <info text="Includes the Thumbnail in the ExpertMode" trans="在专家模式中包括缩略图"/>
+</button> 
+
+<button path="Zplugin:FJTools:ExpertMode:CamView">
+    <title text="CamView" trans="相机视图"/> 
+    <info text="Includes the Camera View in the ExpertMode" trans="在专家模式中包括相机视图"/>
+</button> 
+
+<button path="Zplugin:FJTools:ExpertMode:UndoHis">
+    <title text="UndoHis" trans="撤销历史"/> 
+    <info text="Includes the Undo History Bar in the ExpertMode" trans="在专家模式中包括撤销历史栏"/>
+</button> 
+
+<button path="Zplugin:FJTools:ExpertMode:Menus">
+    <title text="Menus" trans="菜单栏"/> 
+    <info text="Includes the Menus Bar in the ExpertMode" trans="在专家模式中包括菜单栏"/>
+</button> 
+<!-- EXPERT MODE END-->
+
+<!-- GENERAL BUTTONS-->
+<button path="Zplugin:FJTools:Manage-Subtools:All">
+    <title text="All" trans="全部"/> 
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Visible">
+    <title text="Visible" trans="可见"/> 
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:QPick">
+    <title text="QPick" trans="快速选择"/> 
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Folder">
+    <title text="Folder" trans="文件夹"/> 
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:BGroup">
+    <title text="BGroup" trans="布尔组"/> 
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Prefix">
+    <title text="Prefix" trans="前缀"/> 
+</button>
+
+<button path="Zplugin:FJTools:Manage-Subtools:Suffix">
+    <title text="Suffix" trans="后缀"/> 
+</button>
+
+<button path="Zplugin:FJTools:Visibility:- Mode independet">
+    <title text="- Mode independet" trans="- 独立模式"/> 
+</button>
+<!-- GENERAL BUTTONS END-->
+
+
+
+
+  <!-- <button tag="">
+    <title text="" trans=""/>
+    <info text="" trans=""/>
+  </button>  -->
+</buttons>
+
+<messages>
+  <message tag="processing">
+    <info text="..processing.." trans="..处理中.."/>
+</message>
+
+<message tag="prefix_missing">
+    <info text="Could not find a propper prefix!" trans="未找到正确的前缀！"/>
+</message>
+
+<message tag="suffix_missing">
+    <info text="Could not find a propper suffix!" trans="未找到正确的后缀！"/>
+</message>
+
+<message tag="name_missing">
+    <info text="Please define a new name first!" trans="请先定义一个新名称！"/>
+</message>
+
+<message tag="no_qpick">
+    <info text="No QPicked meshes were found!" trans="未找到快速选择的网格！"/>
+</message>
+
+<message tag="no_bgroup">
+    <info text="Please select a Subtool within a Bolean Group!" trans="请选择一个布尔组中的子工具！"/>
+</message>
+
+<message tag="no_folder">
+    <info text="Please select a Subtool within a folder!" trans="请选择一个文件夹中的子工具！"/>
+</message>
+
+<message tag="short_name">
+    <info text="Subtools were the resulting name would be less then 2 characters long got skipped!" trans="子工具的结果名称少于2个字符，被跳过！"/>
+</message>
+
+<message tag="qmerge">
+    <info text="Can't merge the Subtool with itself!" trans="无法将子工具与自身合并！"/>
+</message>
+
+<message tag="qpick_material">
+    <info text="QPick does not support the Apply/Clear Material functions!" trans="快速选择不支持应用/清除材质功能！"/>
+</message>
+
+<message tag="no_PolyMesh3D">
+    <info text="Please select a PolyMesh3D!" trans="请选择一个PolyMesh3D！"/>
+</message>
+
+<message tag="fjtools_rest">
+    <info text="FJTools was reset" trans="FJTools已重置"/>
+</message>
+
+<message tag="update_check">
+    <info text="..checking for update.." trans="..检查更新中.."/>
+</message>
+
+<message tag="potential_update">
+    <info text="You can check one of the store pages to see if an update is available:\n" trans="您可以检查商店页面以查看是否有可用更新：\n"/>
+</message>
+
+<message tag="no_update">
+    <info text="There is no update available" trans="没有可用更新"/>
+</message>
+
+<message tag="new_update">
+    <info text="A new version of FJTools is available. You can get it from one of the stores below:\n" trans="FJTools的新版本可用。您可以从以下商店获取：\n"/>
+</message>
+
+<message tag="expert_modes">
+    <info text="Please select at least one mode from below" trans="请从以下至少选择一种模式"/>
+</message>
+
+<message tag="qpick_rename">
+    <info text="You have an active QPick selection. Renaming a selected mesh will cause issues. Do you want to clear the selection?" trans="您有一个活动的快速选择。重命名选定的网格会导致问题。您想清除选择吗？"/>
+</message>
+
+<message tag="no_duplicates">
+    <info text="No duplicates were found" trans="未发现重复项"/>
+</message>
+
+<message tag="some_duplicates">
+    <info text="Duplicate(s) was/were fixed and tagged with a _duplicate suffix" trans="重复项已修复并标记为_duplicate后缀"/>
+</message>
+
+<message tag="sort_below">
+    <info text="Boolean Groups and folders are not supported!" trans="不支持布尔组和文件夹！"/>
+</message>
+
+<message tag="create_folder_folder">
+    <info text="Folders are not supported!" trans="不支持文件夹！"/>
+</message>
+
+<message tag="create_folder_characters">
+    <info text="The name must contain at least 2 characters!" trans="名称必须包含至少2个字符！"/>
+</message>
+
+<message tag="no_source">
+    <info text="Not a valid source to copy from" trans="无效的复制来源"/>
+</message>
+
+<message tag="no_valid_source">
+    <info text="Not a valid source to copy from" trans="无效的复制来源"/>
+</message>
+
+<message tag="no_source_defined">
+    <info text="You need to define a source via 'Copy from Tool'" trans="您需要通过“从工具复制”定义一个来源"/>
+</message>
+
+<message tag="same_target">
+    <info text="You can not paste in the same Tool you copied from!" trans="不能粘贴到与复制来源相同的工具中！"/>
+</message>
+
+<message tag="delete_all">
+    <info text="Are you sure you want to proceed to delete all loaded tools, except the currently active one?" trans="您确定要删除所有加载的工具，除了当前活动的工具吗？"/>
+</message>
+
+<message tag="delete_all">
+    <info text="Are you sure you want to proceed to delete all loaded tools, except the currently active one?" trans="您确定要删除所有加载的工具，除了当前活动的工具吗？"/>
+</message>
+
+<message tag="swatch_txt_missing">
+    <info text="No Swatch_Values.txt was found" trans="未找到Swatch_Values.txt"/>
+</message>
+
+<message tag="no_imm">
+    <info text="Please Select an IMM Brush" trans="请选择一个IMM画笔"/>
+</message>
+
+<message tag="writing_debug">
+    <info text="..writing debug file.." trans="..写入调试文件.."/>
+</message>
+
+<message tag="debug_written">
+    <info text="A debug.txt file was added to the FJTools_1_5_Data folder" trans="debug.txt文件已添加到FJTools_1_5_Data文件夹"/>
+</message>
+
+
+
+
+  <!-- QUICK MENU General -->
+  <message tag="qm_QuickSelect">
+      <info text="QuickSelect" trans="快速选择"/>
+  </message>
+
+  <message tag="qm_Color">
+      <info text="Color" trans="颜色"/>
+  </message>
+
+  <message tag="qm_Naming">
+      <info text="Naming" trans="命名"/>
+  </message>
+
+  <message tag="qm_Visibility">
+      <info text="Visibility" trans="可见性"/>
+  </message>
+
+  <message tag="qm_Manage">
+      <info text="Manage" trans="管理"/>
+  </message>
+
+  <message tag="qm_Modelling">
+      <info text="Modelling" trans="建模"/>
+  </message>
+
+  <message tag="qm_All">
+      <info text="All" trans="全部"/>
+  </message>
+
+  <message tag="qm_Visible">
+      <info text="Visible" trans="可见"/>
+  </message>
+
+  <message tag="qm_QPick">
+      <info text="QPick" trans="快速选择"/>
+  </message>
+
+  <message tag="qm_Folder">
+      <info text="Folder" trans="文件夹"/>
+  </message>
+
+  <message tag="qm_BGroup">
+      <info text="BGroup" trans="布尔组"/>
+  </message>
+
+  <message tag="qm_Prefix">
+      <info text="Prefix" trans="前缀"/>
+  </message>
+
+  <message tag="qm_Suffix">
+      <info text="Suffix" trans="后缀"/>
+  </message>
+
+  <message tag="qm_Selected">
+      <info text="Selected" trans="已选择"/>
+  </message>
+  <!-- QUICK MENU General END -->
+<!-- QUICK MENU -->
+  <message tag="qm_QMerge">
+      <info text="QMerge" trans="Q合并"/>
+  </message>
+
+  <message tag="qm_QColor">
+      <info text="QColor" trans="Q颜色"/>
+  </message>
+
+  <message tag="qm_QHideGrp">
+      <info text="QHideGrp" trans="Q隐藏组"/>
+  </message>
+
+  <message tag="qm_QHide">
+      <info text="QHide" trans="Q隐藏"/>
+  </message>
+
+  <message tag="qm_QIsoGrp">
+      <info text="QIsoGrp" trans="Q隔离组"/>
+  </message>
+
+  <message tag="qm_QSplit">
+      <info text="QSplit" trans="Q拆分"/>
+  </message>
+
+  <message tag="qm_QMask">
+      <info text="QMask" trans="Q遮罩"/>
+  </message>
+
+  <message tag="qm_QPick">
+      <info text="QPick" trans="Q选择"/>
+  </message>
+
+  <message tag="qm_QAlign">
+      <info text="QAlign" trans="Q对齐"/>
+  </message>
+
+  <message tag="qm_ClearQpick">
+      <info text="ClearQpick" trans="清除Q选择"/>
+  </message>
+
+  <message tag="qm_Swatchset">
+      <info text="Swatchset:" trans="色板:"/>
+  </message>
+
+<message tag="qm_Length">
+    <info text="Length:" trans="抵达:"/>
+</message>
+
+<message tag="qm_Offset">
+    <info text="Offset:" trans="抵消:"/>
+</message>
+
+
+  <message tag="qm_Isolate">
+      <info text="Isolate" trans="隔离"/>
+  </message>
+
+  <message tag="qm_ShowBut">
+      <info text="ShowBut" trans="显示按钮"/>
+  </message>
+
+  <message tag="qm_Show">
+      <info text="Show" trans="显示"/>
+  </message>
+
+  <message tag="qm_SingleHide">
+      <info text="Hide" trans="隐藏"/>
+  </message>
+
+  <message tag="qm_HideAll">
+      <info text="Hide All" trans="隐藏所有"/>
+  </message>
+
+  <message tag="qm_Show_All">
+      <info text="Show All" trans="显示所有"/>
+  </message>
+
+  <message tag="qm_Invert_Visibility">
+      <info text="Invert Visibility" trans="反转可见性"/>
+  </message>
+
+  <message tag="qm_New_Name">
+      <info text="New Name" trans="新名称"/>
+  </message>
+
+  <message tag="qm_Match_folder_name">
+      <info text="Match folder name" trans="匹配文件夹名称"/>
+  </message>
+
+  <message tag="qm_add_prefix">
+      <info text="Add prefix >" trans="添加前缀 >"/>
+  </message>
+
+  <message tag="qm_add_suffix">
+      <info text="Add suffix >" trans="添加后缀 >"/>
+  </message>
+
+  <message tag="qm_Remove">
+      <info text="Remove" trans="删除"/>
+  </message>
+
+  <message tag="qm_Replace">
+      <info text="Replace" trans="替换"/>
+  </message>
+
+  <message tag="qm_Fix_name_duplicates">
+      <info text="Fix name duplicates" trans="修复名称重复"/>
+  </message>
+
+  <message tag="qm_Grp_Vis">
+      <info text="Grp Vis" trans="组可见性"/>
+  </message>
+
+  <message tag="qm_Auto_Grp">
+      <info text="Auto Grp" trans="自动分组"/>
+  </message>
+
+  <message tag="qm_BakeLayers">
+      <info text="BakeLayers" trans="烘焙图层"/>
+  </message>
+
+  <message tag="qm_ApplyDyn">
+      <info text="ApplyDyn" trans="应用动态"/>
+  </message>
+
+  <message tag="qm_ApplyArray">
+      <info text="ApplyArray" trans="应用阵列"/>
+  </message>
+
+  <message tag="qm_Clear_Mask">
+      <info text="Clear Mask" trans="清除遮罩"/>
+  </message>   
+
+  <message tag="qm_SortToTop">
+      <info text="SortToTop*" trans="排序到顶部*"/>
+  </message>
+
+  <message tag="qm_KeepTop">
+      <info text="*KeepTop" trans="*保持顶部"/>
+  </message>
+
+  <message tag="qm_SortToBot">
+      <info text="SortToBot" trans="排序到底部"/>
+  </message>   
+
+  <message tag="qm_SortBelow">
+      <info text="SortBelow*" trans="排序到下方*"/>
+  </message>
+
+  <message tag="qm_ToFolder">
+      <info text="ToFolder" trans="到文件夹"/>
+  </message>
+
+  <message tag="qm_Delete">
+      <info text="Delete" trans="删除"/>
+  </message>   
+
+  <message tag="qm_Copy_Subt">
+      <info text="Copy_Subt" trans="复制子工具"/>
+  </message>
+
+  <message tag="qm_Paste_Subt">
+      <info text="PasteSubt" trans="粘贴子工具"/>
+  </message>
+
+  <message tag="qm_Delete_other_Tools">
+      <info text="Delete other Tools" trans="删除其他工具"/>
+  </message>  
+
+  <message tag="qm_Mesh_per_Island">
+      <info text="Mesh per Island" trans="每个岛屿一个网格"/>
+  </message>   
+
+  <message tag="qm_Use_Brush_Size">
+      <info text="Use Brush Size" trans="使用刷子大小"/>
+  </message>   
+
+  <message tag="qm_EasyExtract">
+      <info text="EasyExtract" trans="简易提取"/>
+  </message>    
+
+  <message tag="qm_Half">
+      <info text="Half" trans="减半"/>
+  </message>     
+
+  <message tag="qm_EasyRebuild">
+      <info text="EasyRebuild" trans="简易重建"/>
+  </message>       
+
+  <message tag="qm_Mirror">
+      <info text="Mirror" trans="镜像"/>
+  </message>      
+
+  <message tag="qm_M_Weld">
+      <info text="M&Weld" trans="镜像与焊接"/>
+  </message>      
+
+  <message tag="qm_M_Merge">
+      <info text="M&Merge" trans="镜像与合并"/>
+  </message>    
+
+  <message tag="qm_Local">
+      <info text="Local" trans="局部"/>
+  </message>    
+
+  <message tag="qm_X">
+      <info text="X" trans="X"/>
+  </message>    
+
+  <message tag="qm_Y">
+      <info text="Y" trans="Y"/>
+  </message>  
+
+  <message tag="qm_Z">
+      <info text="Z" trans="Z"/>
+  </message>  
+
+  <message tag="qm_Sync">
+      <info text="<< Sync" trans="<< 同步"/>
+  </message>   
+
+  <message tag="qm_CopyPanel">
+      <info text="Copy Panel" trans="复制面板"/>
+  </message>  
+
+  <message tag="qm_PastePanel">
+      <info text="Paste Panel" trans="粘贴面板"/>
+  </message>  
+
+  <message tag="qm_Delete">
+      <info text="Delete" trans="删除"/>
+  </message>  
+
+<!-- QUICK MENU END-->
+<!-- STR ASK -->
+    <message tag="ask_subtool_name">
+        <info text="How do you want to name your Subtools?" trans="你想如何命名你的子工具？"/>
+    </message>  
+
+    <message tag="ask_subtool_prefix">
+        <info text="Which prefix should be added?" trans="应该添加哪个前缀？"/>
+    </message>  
+
+    <message tag="ask_subtool_suffix">
+        <info text="Which suffix should be added?" trans="应该添加哪个后缀？"/>
+    </message>  
+
+    <message tag="ask_color_range">
+        <info text="How many colors should be randomized" trans="应该随机多少种颜色？"/>
+    </message>  
+
+    <message tag="ask_swatch_set">
+        <info text="Which Swatch Set do you want to use?" trans="你想使用哪个色板集？"/>
+    </message>  
+
+    <message tag="ask_color_offset">
+        <info text="How far do you want to offset your color range?" trans="你想将颜色范围偏移多少？"/>
+    </message>  
+
+    <message tag="ask_remesh_resolution">
+        <info text="How many polygons are you aiming for?" trans="你希望多少多边形？"/>
+    </message>  
+
+    <message tag="ask_string_remove">
+        <info text="Which section of the name should be deleted?" trans="应该删除名称的哪部分？"/>
+    </message>  
+
+    <message tag="ask_string_replace_target">
+        <info text="Which section of the name should be replaced?" trans="应该替换名称的哪部分？"/>
+    </message>  
+
+    <message tag="ask_string_replace_string">
+        <info text="With what should the section be replaced?" trans="应该用什么替换该部分？"/>
+    </message>  
+
+    <message tag="ask_folder_name">
+        <info text="How should the folder be named?" trans="文件夹应该怎么命名？"/>
+    </message>  
+
+<!-- STR ASK END-->
+
+<!-- System Messages -->
+    <message tag="old_version">
+        <info text="Your Version of ZBrush is not supporting FJTools" trans="你当前的 ZBrush 版本不支持 FJTools"/>
+    </message>  
+
+    <message tag="new_version_availible">
+        <info text="There is a newer version of FJTools available!" trans="有一个更新的 FJTools 版本可以使用！"/>
+    </message> 
+
+    <message tag="reinstall_plugin">
+        <info text="Please Reinstall FJTools" trans="请重新安装 FJTools"/>
+    </message> 
+
+    <message tag="thank_you">
+        <info text="Thank you for installing FJTools! ZBrush will be closed now, to complete the installation. On the next startup FJTools will be available in your Zplugin palette." trans="感谢安装 FJTools！ZBrush 将会关闭以完成安装。下一次启动时，FJTools 将在 ZPlugin 面板中可用。"/>
+    </message> 
+
+    <message tag="reset_plugin">
+        <info text="Are you sure you want to reset FJTools?" trans="你确定要重置 FJTools 吗？"/>
+    </message> 
+
+    <message tag="explorer_issue">
+        <info text="C:\Windows\explorer.exe was not found. Please select the Windows folder on your workstation" trans="找不到 C:\Windows\explorer.exe。请选择工作站上的 Windows 文件夹"/>
+    </message>  
+
+
+<!-- System Messages End-->
+
+
+  <!-- <message tag=""
+    <title text="" trans=""/>
+    <info text="" trans=""/>
+  </message> -->
+
+
+</messages>

@@ -1,0 +1,1460 @@
+//Maya Preference 2020 (Release 1)
+//
+//
+
+//
+// The runtime commands referenced by the hotkeys
+//
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("select -r `shadingNode -asLight VRayLightDomeShape`;")
+	Vray_Dome_light;
+
+runTimeCommand
+	-annotation ""
+	-category ""
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("CombinePolygons;\nDeleteHistory;\n")
+	combine_del_history;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("{\nstring $TWire_currPanel = `getPanel -withFocus`;\nif (\"\" != $TWire_currPanel && (\"modelPanel\" == `getPanel -to $TWire_currPanel`))\n{\nint $TWire_panelWos = `modelEditor -q -wos $TWire_currPanel`;\nswitch ($TWire_panelWos)\n{\ncase 0:\nmodelEditor -e -wos 1 $TWire_currPanel;\nbreak;\ncase 1: \nmodelEditor -e -wos 0 $TWire_currPanel;\nbreak;\ndefault: break;\n}\n} \nelse \n{\nerror \"No modeling panel selected or invalid\";\n}\n}")
+	wire_on_shaded;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("string $currPanels = `getPanel -withFocus`;\nlookThroughSelected 0 $currPanels;")
+	look_thorough_selected;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("ShowAll; \nhide persp;\nhide side;\nhide front;\nhide top;")
+	showall_except_cam;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("polyChipOff -ch 1 -kft 1 -dup 1 -off 0;")
+	duplicate_face_add;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("select -r `shadingNode -asLight VRayLightIESShape`;")
+	Vray_IES_Light;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("switchModelView front;")
+	front_cam;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("performTransferAttributes 0;")
+	Transfer_Attribute;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("polyPerformBooleanAction 1 o 0;\ndelete -ch;")
+	union_del_his;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("SoftPolyEdgeElements 1;")
+	Soften_Edge;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("polyPerformBooleanAction 2 o 0;\ndelete -ch;")
+	difference_del_his;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("texCutContext -edit -mode Cut texCutUVContext;setToolTo superCutUVContext;\ntexTranConstSet \"none\";\n\n")
+	uv_3D_cut;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("moveNurbsSurfaceSeam;")
+	Move_Seam;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("hyperShade -smn `ls -sl`;")
+	select_materials_from_object;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("performPolyAutoProj 0;\ntexTranConstSet \"none\";\n")
+	Automatic_mapping;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("hyperShade -objects `ls -sl`;")
+	Select_objects_with_material;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("DetachComponent;\nchangeSelectMode -object;\nSeparatePolygon;\nDeleteHistory;\npickWalkUp;\nUngroup;\nCenterPivot;")
+	edge_separate;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("SoftPolyEdgeElements 0;")
+	Harden_Edge;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("dR_DoCmd(\"viewBottom\");")
+	bottom_cam;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("if(`symmetricModelling -query -symmetry` == 0)\n{\n    reflectionSetMode objectz; \n} else {\n    reflectionSetMode none;\n}")
+	Symmetry_Z_Toggle;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("UVToolkitUVShellModeCB;")
+	select_UVshell;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("vrayCreateVRaySettingsNode;setIntAttrIfDifferent(\"vraySettings.vfbOn\", 1);vrayShowVFB;")
+	Vray_VFB;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("polySphere -r 1 -sx 20 -sy 20 -ax 0 1 0 -cuv 2 -ch 1;\nsetAttr \"pSphere1.translateY\" 1;\npolyPlane -w 24 -h 24 -sx 10 -sy 10 -ax 0 1 0 -cuv 2 -ch 1;\ndefaultDirectionalLight(1, 1,1,1, \"0\", 0,0,0, 0);\nsetAttr \"directionalLight1.rotateX\" -60;\nsetAttr \"directionalLight1.rotateZ\" 45;\nsetAttr \"directionalLightShape1.useRayTraceShadows\" 1;\nsetAttr \"directionalLight1.translateX\" -5;\nsetAttr \"directionalLight1.translateY\" 6;\nsetAttr \"directionalLight1.translateZ\" 5;\nselect -cl  ;")
+	sample_scene;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("if(`symmetricModelling -query -symmetry` == 0)\n{\n    reflectionSetMode objecty; \n} else {\n    reflectionSetMode none;\n}")
+	symmetry_y_toggle;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("toggleMainWindowFullScreenMode")
+	Expert_Mode;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("performPolyProjectionArgList \"1\" {\"1\", \"Planar\", \"ls -sl\", \"0\"} \"\";\ntexTranConstSet \"none\";\n")
+	Planar_Mapping;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("switchModelView top;")
+	top_cam;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("SeparatePolygon;\npickWalkUp;\nUngroup;\nDeleteHistory;\nCenterPivot;\n\n")
+	seperate_arrange;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("select -r `shadingNode -asLight VRayLightSphereShape`;")
+	Vray_Sphere_Light;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("performPolyProjectionArgList \"1\" {\"0\", \"Cylindrical\", \"ls -sl\", \"0\"} \"\";\ntexTranConstSet \"none\";")
+	Cylindrical_Mapping;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("setToolTo texSmoothSuperContext; txtWndUpdateEditor(\"polyTexturePlacementPanel1\", \"textureWindow\", \"null\", 101);\neditMenuUpdate MayaWindow|mainEditMenu;\nupdateEditPivot;\nchangeToolIcon;\nUnfold3DContextHotkeyScriptJob;\nSetLastUVBrushTool;\nuvTkUpdateSelectionStyleInfo;\ndR_contextChanged;\ncurrentCtx;")
+	unflod_relax;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("ShowAll; \nhide persp;\nhide side;\nhide front;\nhide top;\nsetAttr \"perspShape.visibility\" 0;\nsetAttr \"sideShape.visibility\" 0;\nsetAttr \"frontShape.visibility\" 0;\nsetAttr \"topShape.visibility\" 0;")
+	Show_All_Except_Camera;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("performPolyForceUVArgList \"1\" {\"0\", \"camera\", \"ls -sl\", \"0\"} \"\";\ntexTranConstSet \"none\";")
+	Camera_based_Mapping;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("ExtractFace;\nDeleteHistory;\npickWalkUp;\nungroup;\nchangeSelectMode -object;\nCenterPivot;\nMoveTool;")
+	Extact_Arrange;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("select -r `shadingNode -asLight VRayLightRectShape`;")
+	Vray_Rect_Light;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("dR_DoCmd(\"viewLeft\");")
+	left_cam;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("dR_DoCmd(\"viewBack\");")
+	back_cam;
+
+runTimeCommand
+	-annotation ""
+	-category "User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("switchModelView side;")
+	side_cam;
+
+runTimeCommand
+	-annotation ""
+	-category "Custom Scripts.User"
+	-hotkeyCtx ""
+	-commandLanguage "mel"
+	-command ("if(`symmetricModelling -query -symmetry` == 0)\n{\n    reflectionSetMode objectx; \n} else {\n    reflectionSetMode none;\n}")
+	symmetry_x_toggle;
+
+//
+// The name commands referenced by the hotkeys
+//
+nameCommand
+	-annotation "HypershadeWindowNameCommand"
+	-sourceType "mel"
+	-command ("HypershadeWindow")
+	HypershadeWindowNameCommand;
+
+nameCommand
+	-annotation "DeleteHistoryNameCommand"
+	-sourceType "mel"
+	-command ("DeleteHistory")
+	DeleteHistoryNameCommand;
+
+nameCommand
+	-annotation "FreezeTransformationsNameCommand"
+	-sourceType "mel"
+	-command ("FreezeTransformations")
+	FreezeTransformationsNameCommand;
+
+nameCommand
+	-annotation "CenterPivotNameCommand"
+	-sourceType "mel"
+	-command ("CenterPivot")
+	CenterPivotNameCommand;
+
+nameCommand
+	-annotation "SlideEdgeToolNameCommand"
+	-sourceType "mel"
+	-command ("SlideEdgeTool")
+	SlideEdgeToolNameCommand;
+
+nameCommand
+	-annotation "ConnectComponentsNameCommand"
+	-sourceType "mel"
+	-command ("ConnectComponents")
+	ConnectComponentsNameCommand;
+
+nameCommand
+	-annotation "CreateLatticeNameCommand"
+	-sourceType "mel"
+	-command ("CreateLattice")
+	CreateLatticeNameCommand;
+
+nameCommand
+	-annotation "TextureViewWindowNameCommand"
+	-sourceType "mel"
+	-command ("TextureViewWindow")
+	TextureViewWindowNameCommand;
+
+nameCommand
+	-annotation "PolyEditEdgeFlowNameCommand"
+	-sourceType "mel"
+	-command ("PolyEditEdgeFlow")
+	PolyEditEdgeFlowNameCommand;
+
+nameCommand
+	-annotation "ImportNameCommand"
+	-sourceType "mel"
+	-command ("Import")
+	ImportNameCommand;
+
+nameCommand
+	-annotation "ExportSelectionNameCommand"
+	-sourceType "mel"
+	-command ("ExportSelection")
+	ExportSelectionNameCommand;
+
+nameCommand
+	-annotation "HotkeyPreferencesWindowNameCommand"
+	-sourceType "mel"
+	-command ("HotkeyPreferencesWindow")
+	HotkeyPreferencesWindowNameCommand;
+
+nameCommand
+	-annotation "SelectVertexMaskNameCommand"
+	-sourceType "mel"
+	-command ("SelectVertexMask")
+	SelectVertexMaskNameCommand;
+
+nameCommand
+	-annotation "SelectEdgeMaskNameCommand"
+	-sourceType "mel"
+	-command ("SelectEdgeMask")
+	SelectEdgeMaskNameCommand;
+
+nameCommand
+	-annotation "SelectFacetMaskNameCommand"
+	-sourceType "mel"
+	-command ("SelectFacetMask")
+	SelectFacetMaskNameCommand;
+
+nameCommand
+	-annotation "SelectUVMaskNameCommand"
+	-sourceType "mel"
+	-command ("SelectUVMask")
+	SelectUVMaskNameCommand;
+
+nameCommand
+	-annotation "SelectToggleModeNameCommand"
+	-sourceType "mel"
+	-command ("SelectToggleMode")
+	SelectToggleModeNameCommand;
+
+nameCommand
+	-annotation "DeleteNameCommand"
+	-sourceType "mel"
+	-command ("Delete")
+	DeleteNameCommand;
+
+nameCommand
+	-annotation "GraphEditorNameCommand"
+	-sourceType "mel"
+	-command ("GraphEditor")
+	GraphEditorNameCommand;
+
+nameCommand
+	-annotation "AppendToPolygonToolNameCommand"
+	-sourceType "mel"
+	-command ("AppendToPolygonTool")
+	AppendToPolygonToolNameCommand;
+
+nameCommand
+	-annotation "PolyExtrudeNameCommand"
+	-sourceType "mel"
+	-command ("PolyExtrude")
+	PolyExtrudeNameCommand;
+
+nameCommand
+	-annotation "SelectContiguousEdgesNameCommand"
+	-sourceType "mel"
+	-command ("SelectContiguousEdges")
+	SelectContiguousEdgesNameCommand;
+
+nameCommand
+	-annotation "ReversePolygonNormalsNameCommand"
+	-sourceType "mel"
+	-command ("ReversePolygonNormals")
+	ReversePolygonNormalsNameCommand;
+
+nameCommand
+	-annotation "ToggleBorderEdgesNameCommand"
+	-sourceType "mel"
+	-command ("ToggleBorderEdges")
+	ToggleBorderEdgesNameCommand;
+
+nameCommand
+	-annotation "FillHoleNameCommand"
+	-sourceType "mel"
+	-command ("FillHole")
+	FillHoleNameCommand;
+
+nameCommand
+	-annotation "SmoothPolygonNameCommand"
+	-sourceType "mel"
+	-command ("SmoothPolygon")
+	SmoothPolygonNameCommand;
+
+nameCommand
+	-annotation "PolyMergeNameCommand"
+	-sourceType "mel"
+	-command ("PolyMerge")
+	PolyMergeNameCommand;
+
+nameCommand
+	-annotation "BevelPolygonNameCommand"
+	-sourceType "mel"
+	-command ("BevelPolygon")
+	BevelPolygonNameCommand;
+
+nameCommand
+	-annotation "SetToFaceNormalsNameCommand"
+	-sourceType "mel"
+	-command ("SetToFaceNormals")
+	SetToFaceNormalsNameCommand;
+
+nameCommand
+	-annotation "ChangeNormalSizeNameCommand"
+	-sourceType "mel"
+	-command ("ChangeNormalSize")
+	ChangeNormalSizeNameCommand;
+
+nameCommand
+	-annotation "UngroupNameCommand"
+	-sourceType "mel"
+	-command ("Ungroup")
+	UngroupNameCommand;
+
+nameCommand
+	-annotation "DopeSheetEditorNameCommand"
+	-sourceType "mel"
+	-command ("DopeSheetEditor")
+	DopeSheetEditorNameCommand;
+
+nameCommand
+	-annotation "PlaybackToggleNameCommand"
+	-sourceType "mel"
+	-command ("PlaybackToggle")
+	PlaybackToggleNameCommand;
+
+nameCommand
+	-annotation "RenderViewWindowNameCommand"
+	-sourceType "mel"
+	-command ("RenderViewWindow")
+	RenderViewWindowNameCommand;
+
+nameCommand
+	-annotation "RenderGlobalsWindowNameCommand"
+	-sourceType "mel"
+	-command ("RenderGlobalsWindow")
+	RenderGlobalsWindowNameCommand;
+
+nameCommand
+	-annotation "PluginManagerNameCommand"
+	-sourceType "mel"
+	-command ("PluginManager")
+	PluginManagerNameCommand;
+
+nameCommand
+	-annotation "BendNameCommand"
+	-sourceType "mel"
+	-command ("Bend")
+	BendNameCommand;
+
+nameCommand
+	-annotation "SquashNameCommand"
+	-sourceType "mel"
+	-command ("Squash")
+	SquashNameCommand;
+
+nameCommand
+	-annotation "PlayblastOptionsNameCommand"
+	-sourceType "mel"
+	-command ("PlayblastOptions")
+	PlayblastOptionsNameCommand;
+
+nameCommand
+	-annotation "ProjectWindowNameCommand"
+	-sourceType "mel"
+	-command ("ProjectWindow")
+	ProjectWindowNameCommand;
+
+nameCommand
+	-annotation "SetProjectNameCommand"
+	-sourceType "mel"
+	-command ("SetProject")
+	SetProjectNameCommand;
+
+nameCommand
+	-annotation "DetachSurfacesNameCommand"
+	-sourceType "mel"
+	-command ("DetachSurfaces")
+	DetachSurfacesNameCommand;
+
+nameCommand
+	-annotation "RevolveNameCommand"
+	-sourceType "mel"
+	-command ("Revolve")
+	RevolveNameCommand;
+
+nameCommand
+	-annotation "LoftNameCommand"
+	-sourceType "mel"
+	-command ("Loft")
+	LoftNameCommand;
+
+nameCommand
+	-annotation "InsertKnotNameCommand"
+	-sourceType "mel"
+	-command ("InsertKnot")
+	InsertKnotNameCommand;
+
+nameCommand
+	-annotation "ReverseCurveNameCommand"
+	-sourceType "mel"
+	-command ("ReverseCurve")
+	ReverseCurveNameCommand;
+
+nameCommand
+	-annotation "DuplicateSpecialOptionsNameCommand"
+	-sourceType "mel"
+	-command ("DuplicateSpecialOptions")
+	DuplicateSpecialOptionsNameCommand;
+
+nameCommand
+	-annotation "DuplicateCurveNameCommand"
+	-sourceType "mel"
+	-command ("DuplicateCurve")
+	DuplicateCurveNameCommand;
+
+nameCommand
+	-annotation "CVCurveToolNameCommand"
+	-sourceType "mel"
+	-command ("CVCurveTool")
+	CVCurveToolNameCommand;
+
+nameCommand
+	-annotation "RebuildCurveOptionsNameCommand"
+	-sourceType "mel"
+	-command ("RebuildCurveOptions")
+	RebuildCurveOptionsNameCommand;
+
+nameCommand
+	-annotation "ToggleSurfaceOriginNameCommand"
+	-sourceType "mel"
+	-command ("ToggleSurfaceOrigin")
+	ToggleSurfaceOriginNameCommand;
+
+nameCommand
+	-annotation "CreateCameraOnlyNameCommand"
+	-sourceType "mel"
+	-command ("CreateCameraOnly")
+	CreateCameraOnlyNameCommand;
+
+nameCommand
+	-annotation "CreateAreaLightNameCommand"
+	-sourceType "mel"
+	-command ("CreateAreaLight")
+	CreateAreaLightNameCommand;
+
+nameCommand
+	-annotation "CreateSpotLightNameCommand"
+	-sourceType "mel"
+	-command ("CreateSpotLight")
+	CreateSpotLightNameCommand;
+
+nameCommand
+	-annotation "ReverseSurfaceDirectionOptionsNameCommand"
+	-sourceType "mel"
+	-command ("ReverseSurfaceDirectionOptions")
+	ReverseSurfaceDirectionOptionsNameCommand;
+
+nameCommand
+	-annotation "CreateLocatorNameCommand"
+	-sourceType "mel"
+	-command ("CreateLocator")
+	CreateLocatorNameCommand;
+
+nameCommand
+	-annotation "wire_on_shadedNameCommand"
+	-sourceType "mel"
+	-command ("wire_on_shaded")
+	wire_on_shadedNameCommand;
+
+nameCommand
+	-annotation "CreateDirectionalLightNameCommand"
+	-sourceType "mel"
+	-command ("CreateDirectionalLight")
+	CreateDirectionalLightNameCommand;
+
+nameCommand
+	-annotation "CreatePointLightNameCommand"
+	-sourceType "mel"
+	-command ("CreatePointLight")
+	CreatePointLightNameCommand;
+
+nameCommand
+	-annotation "CreateAmbientLightNameCommand"
+	-sourceType "mel"
+	-command ("CreateAmbientLight")
+	CreateAmbientLightNameCommand;
+
+nameCommand
+	-annotation "LayoutUVNameCommand"
+	-sourceType "mel"
+	-command ("LayoutUV")
+	LayoutUVNameCommand;
+
+nameCommand
+	-annotation "TwistNameCommand"
+	-sourceType "mel"
+	-command ("Twist")
+	TwistNameCommand;
+
+nameCommand
+	-annotation "look_thorough_selectedNameCommand"
+	-sourceType "mel"
+	-command ("look_thorough_selected")
+	look_thorough_selectedNameCommand;
+
+nameCommand
+	-annotation "combine_del_historyNameCommand"
+	-sourceType "mel"
+	-command ("combine_del_history")
+	combine_del_historyNameCommand;
+
+nameCommand
+	-annotation "duplicate_face_addNameCommand"
+	-sourceType "mel"
+	-command ("duplicate_face_add")
+	duplicate_face_addNameCommand;
+
+nameCommand
+	-annotation "MoveSewUVsNameCommand"
+	-sourceType "mel"
+	-command ("MoveSewUVs")
+	MoveSewUVsNameCommand;
+
+nameCommand
+	-annotation "sample_sceneNameCommand"
+	-sourceType "mel"
+	-command ("sample_scene")
+	sample_sceneNameCommand;
+
+nameCommand
+	-annotation "seperate_arrangeNameCommand"
+	-sourceType "mel"
+	-command ("seperate_arrange")
+	seperate_arrangeNameCommand;
+
+nameCommand
+	-annotation "edge_separateNameCommand"
+	-sourceType "mel"
+	-command ("edge_separate")
+	edge_separateNameCommand;
+
+nameCommand
+	-annotation "ToggleGridNameCommand"
+	-sourceType "mel"
+	-command ("ToggleGrid")
+	ToggleGridNameCommand;
+
+nameCommand
+	-annotation "top_camNameCommand"
+	-sourceType "mel"
+	-command ("top_cam")
+	top_camNameCommand;
+
+nameCommand
+	-annotation "front_camNameCommand"
+	-sourceType "mel"
+	-command ("front_cam")
+	front_camNameCommand;
+
+nameCommand
+	-annotation "side_camNameCommand"
+	-sourceType "mel"
+	-command ("side_cam")
+	side_camNameCommand;
+
+nameCommand
+	-annotation "Select_objects_with_materialNameCommand"
+	-sourceType "mel"
+	-command ("Select_objects_with_material")
+	Select_objects_with_materialNameCommand;
+
+nameCommand
+	-annotation "select_materials_from_objectNameCommand"
+	-sourceType "mel"
+	-command ("select_materials_from_object")
+	select_materials_from_objectNameCommand;
+
+nameCommand
+	-annotation "back_camNameCommand"
+	-sourceType "mel"
+	-command ("back_cam")
+	back_camNameCommand;
+
+nameCommand
+	-annotation "left_camNameCommand"
+	-sourceType "mel"
+	-command ("left_cam")
+	left_camNameCommand;
+
+nameCommand
+	-annotation "bottom_camNameCommand"
+	-sourceType "mel"
+	-command ("bottom_cam")
+	bottom_camNameCommand;
+
+nameCommand
+	-annotation "dR_multiCutToolNameCommand"
+	-sourceType "mel"
+	-command ("dR_multiCutTool")
+	dR_multiCutToolNameCommand;
+
+nameCommand
+	-annotation "showall_except_camNameCommand"
+	-sourceType "mel"
+	-command ("showall_except_cam")
+	showall_except_camNameCommand;
+
+nameCommand
+	-annotation "dR_quadDrawToolNameCommand"
+	-sourceType "mel"
+	-command ("dR_quadDrawTool")
+	dR_quadDrawToolNameCommand;
+
+nameCommand
+	-annotation "select_UVshellNameCommand"
+	-sourceType "mel"
+	-command ("select_UVshell")
+	select_UVshellNameCommand;
+
+nameCommand
+	-annotation "PolyCircularizeNameCommand"
+	-sourceType "mel"
+	-command ("PolyCircularize")
+	PolyCircularizeNameCommand;
+
+nameCommand
+	-annotation "unflod_relaxNameCommand"
+	-sourceType "mel"
+	-command ("unflod_relax")
+	unflod_relaxNameCommand;
+
+nameCommand
+	-annotation "UnfoldUVNameCommand"
+	-sourceType "mel"
+	-command ("UnfoldUV")
+	UnfoldUVNameCommand;
+
+nameCommand
+	-annotation "OptimzeUVsNameCommand"
+	-sourceType "mel"
+	-command ("OptimzeUVs")
+	OptimzeUVsNameCommand;
+
+nameCommand
+	-annotation "Automatic_mappingNameCommand"
+	-sourceType "mel"
+	-command ("Automatic_mapping")
+	Automatic_mappingNameCommand;
+
+nameCommand
+	-annotation "MovePolygonComponentNameCommand"
+	-sourceType "mel"
+	-command ("MovePolygonComponent")
+	MovePolygonComponentNameCommand;
+
+nameCommand
+	-annotation "Planar_MappingNameCommand"
+	-sourceType "mel"
+	-command ("Planar_Mapping")
+	Planar_MappingNameCommand;
+
+nameCommand
+	-annotation "Cylindrical_MappingNameCommand"
+	-sourceType "mel"
+	-command ("Cylindrical_Mapping")
+	Cylindrical_MappingNameCommand;
+
+nameCommand
+	-annotation "Camera_based_MappingNameCommand"
+	-sourceType "mel"
+	-command ("Camera_based_Mapping")
+	Camera_based_MappingNameCommand;
+
+nameCommand
+	-annotation "CutUVsNameCommand"
+	-sourceType "mel"
+	-command ("CutUVs")
+	CutUVsNameCommand;
+
+nameCommand
+	-annotation "StitchTogetherNameCommand"
+	-sourceType "mel"
+	-command ("StitchTogether")
+	StitchTogetherNameCommand;
+
+nameCommand
+	-annotation "UVStraightenNameCommand"
+	-sourceType "mel"
+	-command ("UVStraighten")
+	UVStraightenNameCommand;
+
+nameCommand
+	-annotation "FlipUVsNameCommand"
+	-sourceType "mel"
+	-command ("FlipUVs")
+	FlipUVsNameCommand;
+
+nameCommand
+	-annotation "RotateUVsNameCommand"
+	-sourceType "mel"
+	-command ("RotateUVs")
+	RotateUVsNameCommand;
+
+nameCommand
+	-annotation "UVOrientShellsNameCommand"
+	-sourceType "mel"
+	-command ("UVOrientShells")
+	UVOrientShellsNameCommand;
+
+nameCommand
+	-annotation "UnitizeUVsNameCommand"
+	-sourceType "mel"
+	-command ("UnitizeUVs")
+	UnitizeUVsNameCommand;
+
+nameCommand
+	-annotation "uv_3D_cutNameCommand"
+	-sourceType "mel"
+	-command ("uv_3D_cut")
+	uv_3D_cutNameCommand;
+
+nameCommand
+	-annotation "SelectEdgeRingSpNameCommand"
+	-sourceType "mel"
+	-command ("SelectEdgeRingSp")
+	SelectEdgeRingSpNameCommand;
+
+nameCommand
+	-annotation "BakeNonDefHistoryNameCommand"
+	-sourceType "mel"
+	-command ("BakeNonDefHistory")
+	BakeNonDefHistoryNameCommand;
+
+nameCommand
+	-annotation "CreateCurveFromPolyNameCommand"
+	-sourceType "mel"
+	-command ("CreateCurveFromPoly")
+	CreateCurveFromPolyNameCommand;
+
+nameCommand
+	-annotation "TogglePolyCountNameCommand"
+	-sourceType "mel"
+	-command ("TogglePolyCount")
+	TogglePolyCountNameCommand;
+
+nameCommand
+	-annotation "ToggleObjectDetailsNameCommand"
+	-sourceType "mel"
+	-command ("ToggleObjectDetails")
+	ToggleObjectDetailsNameCommand;
+
+nameCommand
+	-annotation "ToggleFaceNormalDisplayNameCommand"
+	-sourceType "mel"
+	-command ("ToggleFaceNormalDisplay")
+	ToggleFaceNormalDisplayNameCommand;
+
+nameCommand
+	-annotation "TogglePolyNonPlanarFaceDisplayNameCommand"
+	-sourceType "mel"
+	-command ("TogglePolyNonPlanarFaceDisplay")
+	TogglePolyNonPlanarFaceDisplayNameCommand;
+
+nameCommand
+	-annotation "ToggleBackfaceGeometryNameCommand"
+	-sourceType "mel"
+	-command ("ToggleBackfaceGeometry")
+	ToggleBackfaceGeometryNameCommand;
+
+nameCommand
+	-annotation "ToggleIsolateSelectNameCommand"
+	-sourceType "mel"
+	-command ("ToggleIsolateSelect")
+	ToggleIsolateSelectNameCommand;
+
+nameCommand
+	-annotation "boolean_del_hisNameCommand"
+	-sourceType "mel"
+	-command ("union_del_his")
+	boolean_del_hisNameCommand;
+
+nameCommand
+	-annotation "difference_del_hisNameCommand"
+	-sourceType "mel"
+	-command ("difference_del_his")
+	difference_del_hisNameCommand;
+
+nameCommand
+	-annotation "SetKeyNameCommand"
+	-sourceType "mel"
+	-command ("SetKey")
+	SetKeyNameCommand;
+
+nameCommand
+	-annotation "Transfer_AttributeNameCommand"
+	-sourceType "mel"
+	-command ("Transfer_Attribute")
+	Transfer_AttributeNameCommand;
+
+nameCommand
+	-annotation "Soften_EdgeNameCommand"
+	-sourceType "mel"
+	-command ("Soften_Edge")
+	Soften_EdgeNameCommand;
+
+nameCommand
+	-annotation "Harden_EdgeNameCommand"
+	-sourceType "mel"
+	-command ("Harden_Edge")
+	Harden_EdgeNameCommand;
+
+nameCommand
+	-annotation "InvertSelectionNameCommand"
+	-sourceType "mel"
+	-command ("InvertSelection")
+	InvertSelectionNameCommand;
+
+nameCommand
+	-annotation "AddPointsToolNameCommand"
+	-sourceType "mel"
+	-command ("AddPointsTool")
+	AddPointsToolNameCommand;
+
+nameCommand
+	-annotation "OpenCloseCurveNameCommand"
+	-sourceType "mel"
+	-command ("OpenCloseCurve")
+	OpenCloseCurveNameCommand;
+
+nameCommand
+	-annotation "AttachCurveNameCommand"
+	-sourceType "mel"
+	-command ("AttachCurve")
+	AttachCurveNameCommand;
+
+nameCommand
+	-annotation "DetachCurveNameCommand"
+	-sourceType "mel"
+	-command ("DetachCurve")
+	DetachCurveNameCommand;
+
+nameCommand
+	-annotation "CutCurveNameCommand"
+	-sourceType "mel"
+	-command ("CutCurve")
+	CutCurveNameCommand;
+
+nameCommand
+	-annotation "ExtrudeNameCommand"
+	-sourceType "mel"
+	-command ("Extrude")
+	ExtrudeNameCommand;
+
+nameCommand
+	-annotation "Move_SeamNameCommand"
+	-sourceType "mel"
+	-command ("Move_Seam")
+	Move_SeamNameCommand;
+
+nameCommand
+	-annotation "TrimToolNameCommand"
+	-sourceType "mel"
+	-command ("TrimTool")
+	TrimToolNameCommand;
+
+nameCommand
+	-annotation "CircularFilletNameCommand"
+	-sourceType "mel"
+	-command ("CircularFillet")
+	CircularFilletNameCommand;
+
+nameCommand
+	-annotation "DuplicateNameCommand"
+	-sourceType "mel"
+	-command ("Duplicate")
+	DuplicateNameCommand;
+
+nameCommand
+	-annotation "Expert_ModeNameCommand"
+	-sourceType "mel"
+	-command ("Expert_Mode")
+	Expert_ModeNameCommand;
+
+nameCommand
+	-annotation "Extact_ArrangeNameCommand"
+	-sourceType "mel"
+	-command ("Extact_Arrange")
+	Extact_ArrangeNameCommand;
+
+nameCommand
+	-annotation "SubdividePolygonOptionsNameCommand"
+	-sourceType "mel"
+	-command ("SubdividePolygonOptions")
+	SubdividePolygonOptionsNameCommand;
+
+nameCommand
+	-annotation "dR_viewXrayTGLNameCommand"
+	-sourceType "mel"
+	-command ("dR_viewXrayTGL")
+	dR_viewXrayTGLNameCommand;
+
+nameCommand
+	-annotation "Show_All_Except_CameraNameCommand"
+	-sourceType "mel"
+	-command ("Show_All_Except_Camera")
+	Show_All_Except_CameraNameCommand;
+
+nameCommand
+	-annotation "symmetry_y_toggleNameCommand"
+	-sourceType "mel"
+	-command ("symmetry_y_toggle")
+	symmetry_y_toggleNameCommand;
+
+nameCommand
+	-annotation "SelectSimilarNameCommand"
+	-sourceType "mel"
+	-command ("SelectSimilar")
+	SelectSimilarNameCommand;
+
+nameCommand
+	-annotation "Symmetry_Z_ToggleNameCommand"
+	-sourceType "mel"
+	-command ("Symmetry_Z_Toggle")
+	Symmetry_Z_ToggleNameCommand;
+
+nameCommand
+	-annotation "symmetry_x_toggleNameCommand"
+	-sourceType "mel"
+	-command ("symmetry_x_toggle")
+	symmetry_x_toggleNameCommand;
+
+nameCommand
+	-annotation "PreferencesWindowNameCommand"
+	-sourceType "mel"
+	-command ("PreferencesWindow")
+	PreferencesWindowNameCommand;
+
+nameCommand
+	-annotation "Vray_Sphere_LightNameCommand"
+	-sourceType "mel"
+	-command ("Vray_Sphere_Light")
+	Vray_Sphere_LightNameCommand;
+
+nameCommand
+	-annotation "Vray_Dome_lightNameCommand"
+	-sourceType "mel"
+	-command ("Vray_Dome_light")
+	Vray_Dome_lightNameCommand;
+
+nameCommand
+	-annotation "Vray_IES_LightNameCommand"
+	-sourceType "mel"
+	-command ("Vray_IES_Light")
+	Vray_IES_LightNameCommand;
+
+nameCommand
+	-annotation "Vray_Rect_LightNameCommand"
+	-sourceType "mel"
+	-command ("Vray_Rect_Light")
+	Vray_Rect_LightNameCommand;
+
+nameCommand
+	-annotation "Vray_VFBNameCommand"
+	-sourceType "mel"
+	-command ("Vray_VFB")
+	Vray_VFBNameCommand;
+
+nameCommand
+	-annotation "HighQualityDisplayNameCommand"
+	-sourceType "mel"
+	-command ("HighQualityDisplay")
+	HighQualityDisplayNameCommand;
+
+nameCommand
+	-annotation "DisplayWireframeNameCommand"
+	-sourceType "mel"
+	-command ("DisplayWireframe")
+	DisplayWireframeNameCommand;
+
+nameCommand
+	-annotation "DisplayShadedNameCommand"
+	-sourceType "mel"
+	-command ("DisplayShaded")
+	DisplayShadedNameCommand;
+
+nameCommand
+	-annotation "LowQualityDisplayNameCommand"
+	-sourceType "mel"
+	-command ("LowQualityDisplay")
+	LowQualityDisplayNameCommand;
+
+nameCommand
+	-annotation "AverageVertexNameCommand"
+	-sourceType "mel"
+	-command ("AverageVertex")
+	AverageVertexNameCommand;
+
+nameCommand
+	-annotation "SelectMeshUVShellNameCommand"
+	-sourceType "mel"
+	-command ("SelectMeshUVShell")
+	SelectMeshUVShellNameCommand;
+
+nameCommand
+	-annotation "RotateToolNameCommand"
+	-sourceType "mel"
+	-command ("RotateTool")
+	RotateToolNameCommand;
+
+nameCommand
+	-annotation "SelectEdgeLoopSpNameCommand"
+	-sourceType "mel"
+	-command ("SelectEdgeLoopSp")
+	SelectEdgeLoopSpNameCommand;
+
+nameCommand
+	-annotation "FrameSelectedInAllViewsNameCommand"
+	-sourceType "mel"
+	-command ("FrameSelectedInAllViews")
+	FrameSelectedInAllViewsNameCommand;
+
+nameCommand
+	-annotation "dR_selectAllNameCommand"
+	-sourceType "mel"
+	-command ("dR_selectAll")
+	dR_selectAllNameCommand;
+
+nameCommand
+	-annotation "CutUVsWithoutHotkeyNameCommand"
+	-sourceType "mel"
+	-command ("CutUVsWithoutHotkey")
+	CutUVsWithoutHotkeyNameCommand;
+
+//
+// The user hotkeys
+//
+//
+// The hotkey set
+//
+hotkeySet -source "Maya_Default" -current DW_Custom_01;
+//
+// The hotkey contexts and hotkeys
+//
+hotkey -keyShortcut "j" -ctl -name ("");
+hotkey -keyShortcut "t" -alt -name ("");
+hotkey -keyShortcut "m" -releaseName ("");
+hotkey -keyShortcut "m" -name ("HypershadeWindowNameCommand");
+hotkey -keyShortcut "t" -ctl -sht -name ("AttachCurveNameCommand");
+hotkey -keyShortcut "#" -name ("front_camNameCommand");
+hotkey -keyShortcut "!" -name ("FreezeTransformationsNameCommand");
+hotkey -keyShortcut "x" -alt -name ("duplicate_face_addNameCommand");
+hotkey -keyShortcut "a" -sht -name ("combine_del_historyNameCommand");
+hotkey -keyShortcut "e" -alt -sht -name ("ToggleBorderEdgesNameCommand");
+hotkey -keyShortcut "`" -alt -name ("SelectToggleModeNameCommand");
+hotkey -keyShortcut "z" -ctl -sht -name ("Planar_MappingNameCommand");
+hotkey -keyShortcut "p" -ctl -name ("ProjectWindowNameCommand");
+hotkey -keyShortcut "F8" -name ("DopeSheetEditorNameCommand");
+hotkey -keyShortcut "f" -ctl -name ("FillHoleNameCommand");
+hotkey -keyShortcut "@" -ctl -name ("Expert_ModeNameCommand");
+hotkey -keyShortcut "F1" -sht -name ("Vray_VFBNameCommand");
+hotkey -keyShortcut "&" -name ("bottom_camNameCommand");
+hotkey -keyShortcut "b" -ctl -name ("CutUVsWithoutHotkeyNameCommand");
+hotkey -keyShortcut "r" -sht -name ("");
+hotkey -keyShortcut ";" -name ("symmetry_y_toggleNameCommand");
+hotkey -keyShortcut "p" -ctl -alt -sht -name ("CreatePointLightNameCommand");
+hotkey -keyShortcut "i" -alt -sht -name ("ChangeNormalSizeNameCommand");
+hotkey -keyShortcut "a" -ctl -sht -name ("Automatic_mappingNameCommand");
+hotkey -keyShortcut "a" -alt -name ("AppendToPolygonToolNameCommand");
+hotkey -keyShortcut "3" -alt -name ("");
+hotkey -keyShortcut "i" -ctl -name ("ImportNameCommand");
+hotkey -keyShortcut "k" -ctl -alt -sht -name ("");
+hotkey -keyShortcut "r" -ctl -alt -sht -name ("Vray_Rect_LightNameCommand");
+hotkey -keyShortcut "w" -alt -name ("PolyExtrudeNameCommand");
+hotkey -keyShortcut "a" -ctl -alt -sht -name ("CreateAreaLightNameCommand");
+hotkey -keyShortcut "f" -name ("FrameSelectedInAllViewsNameCommand");
+hotkey -keyShortcut "@" -name ("top_camNameCommand");
+hotkey -keyShortcut "d" -alt -sht -name ("BakeNonDefHistoryNameCommand");
+hotkey -keyShortcut "5" -alt -name ("select_UVshellNameCommand");
+hotkey -keyShortcut "u" -alt -name ("boolean_del_hisNameCommand");
+hotkey -keyShortcut "F6" -name ("");
+hotkey -keyShortcut "e" -ctl -sht -name ("ExtrudeNameCommand");
+hotkey -keyShortcut "u" -ctl -sht -name ("CutCurveNameCommand");
+hotkey -keyShortcut "F11" -ctl -name ("ConvertSelectionToFacesNameCommand");
+hotkey -keyShortcut "r" -ctl -sht -name ("ReverseCurveNameCommand");
+hotkey -keyShortcut "k" -ctl -sht -name ("TrimToolNameCommand");
+hotkey -keyShortcut "F1" -name ("LowQualityDisplayNameCommand");
+hotkey -keyShortcut "l" -alt -sht -name ("");
+hotkey -keyShortcut "c" -alt -sht -name ("ToggleBackfaceGeometryNameCommand");
+hotkey -keyShortcut "i" -alt -name ("SubdividePolygonOptionsNameCommand");
+hotkey -keyShortcut "l" -alt -name ("SelectEdgeLoopSpNameCommand");
+hotkey -keyShortcut "r" -ctl -name ("");
+hotkey -keyShortcut "e" -ctl -alt -sht -name ("Vray_IES_LightNameCommand");
+hotkey -keyShortcut "i" -sht -name ("InvertSelectionNameCommand");
+hotkey -keyShortcut ":" -name ("SquashNameCommand");
+hotkey -keyShortcut "t" -alt -sht -name ("SetToFaceNormalsNameCommand");
+hotkey -keyShortcut "a" -name ("AverageVertexNameCommand");
+hotkey -keyShortcut "a" -releaseName ("");
+hotkey -keyShortcut "3" -name ("SelectFacetMaskNameCommand");
+hotkey -keyShortcut "Left" -ctl -alt -name ("");
+hotkey -keyShortcut "w" -alt -sht -name ("wire_on_shadedNameCommand");
+hotkey -keyShortcut "F3" -name ("DisplayWireframeNameCommand");
+hotkey -keyShortcut "2" -alt -name ("");
+hotkey -keyShortcut "x" -alt -sht -name ("dR_viewXrayTGLNameCommand");
+hotkey -keyShortcut "F12" -name ("HotkeyPreferencesWindowNameCommand");
+hotkey -keyShortcut "d" -ctl -sht -name ("DuplicateSpecialOptionsNameCommand");
+hotkey -keyShortcut "d" -alt -name ("DeleteHistoryNameCommand");
+hotkey -keyShortcut "`" -name ("select_materials_from_objectNameCommand");
+hotkey -keyShortcut "`" -releaseName ("");
+hotkey -keyShortcut "m" -ctl -alt -sht -name ("CreateAmbientLightNameCommand");
+hotkey -keyShortcut "2" -ctl -name ("CreateCurveFromPolyNameCommand");
+hotkey -keyShortcut "g" -alt -name ("PolyCircularizeNameCommand");
+hotkey -keyShortcut "g" -ctl -sht -name ("ReverseSurfaceDirectionOptionsNameCommand");
+hotkey -keyShortcut "k" -ctl -name ("PreferencesWindowNameCommand");
+hotkey -keyShortcut "l" -sht -name ("CreateLatticeNameCommand");
+hotkey -keyShortcut "c" -ctl -sht -name ("Camera_based_MappingNameCommand");
+hotkey -keyShortcut "c" -alt -name ("SelectContiguousEdgesNameCommand");
+hotkey -keyShortcut "y" -alt -name ("edge_separateNameCommand");
+hotkey -keyShortcut "y" -alt -sht -name ("TogglePolyNonPlanarFaceDisplayNameCommand");
+hotkey -keyShortcut "q" -alt -releaseName ("");
+hotkey -keyShortcut "a" -ctl -name ("dR_selectAllNameCommand");
+hotkey -keyShortcut "q" -alt -name ("ToggleIsolateSelectNameCommand");
+hotkey -keyShortcut "t" -ctl -name ("SetProjectNameCommand");
+hotkey -keyShortcut "x" -sht -name ("Extact_ArrangeNameCommand");
+hotkey -keyShortcut "u" -alt -sht -name ("ToggleSurfaceOriginNameCommand");
+hotkey -keyShortcut "x" -sht -releaseName ("");
+hotkey -keyShortcut "q" -ctl -sht -name ("CircularFilletNameCommand");
+hotkey -keyShortcut "4" -alt -name ("");
+hotkey -keyShortcut "%" -name ("back_camNameCommand");
+hotkey -keyShortcut "s" -alt -sht -name ("Soften_EdgeNameCommand");
+hotkey -keyShortcut "w" -ctl -alt -sht -name ("Vray_Dome_lightNameCommand");
+hotkey -keyShortcut "l" -ctl -sht -name ("LoftNameCommand");
+hotkey -keyShortcut "z" -ctl -alt -sht -name ("dR_quadDrawToolNameCommand");
+hotkey -keyShortcut "l" -releaseName ("");
+hotkey -keyShortcut "y" -sht -name ("seperate_arrangeNameCommand");
+hotkey -keyShortcut "l" -name ("symmetry_x_toggleNameCommand");
+hotkey -keyShortcut "e" -ctl -name ("ExportSelectionNameCommand");
+hotkey -keyShortcut "F4" -name ("DisplayShadedNameCommand");
+hotkey -keyShortcut "o" -ctl -sht -name ("OpenCloseCurveNameCommand");
+hotkey -keyShortcut "f" -alt -name ("");
+hotkey -keyShortcut "c" -name ("PolySpinEdgeBackwardNameCommand");
+hotkey -keyShortcut "c" -releaseName ("");
+hotkey -keyShortcut "x" -ctl -alt -name ("showall_except_camNameCommand");
+hotkey -keyShortcut "w" -ctl -sht -name ("Move_SeamNameCommand");
+hotkey -keyShortcut "x" -ctl -sht -name ("Cylindrical_MappingNameCommand");
+hotkey -keyShortcut "F10" -ctl -name ("PlayblastOptionsNameCommand");
+hotkey -keyShortcut "\"" -name ("TwistNameCommand");
+hotkey -keyShortcut "Del" -ctl -name ("");
+hotkey -keyShortcut "^" -name ("left_camNameCommand");
+hotkey -keyShortcut "g" -alt -sht -name ("ToggleGridNameCommand");
+hotkey -keyShortcut "k" -sht -name ("BendNameCommand");
+hotkey -keyShortcut "F11" -name ("PluginManagerNameCommand");
+hotkey -keyShortcut "e" -name ("RotateToolNameCommand");
+hotkey -keyShortcut "e" -releaseName ("");
+hotkey -keyShortcut "s" -alt -name ("dR_multiCutToolNameCommand");
+hotkey -keyShortcut "f" -alt -sht -name ("Harden_EdgeNameCommand");
+hotkey -keyShortcut "Return" -sht -name ("");
+hotkey -keyShortcut "1" -ctl -name ("ConvertSelectionToUVsNameCommand");
+hotkey -keyShortcut "4" -name ("SelectUVMaskNameCommand");
+hotkey -keyShortcut "d" -ctl -name ("DuplicateNameCommand");
+hotkey -keyShortcut "b" -alt -sht -name ("SelectSimilarNameCommand");
+hotkey -keyShortcut "s" -sht -releaseName ("");
+hotkey -keyShortcut "s" -sht -name ("PolyEditEdgeFlowNameCommand");
+hotkey -keyShortcut ":" -ctl -name ("DetachSurfacesNameCommand");
+hotkey -keyShortcut "/" -releaseName ("");
+hotkey -keyShortcut "/" -name ("PlaybackToggleNameCommand");
+hotkey -keyShortcut "F7" -name ("GraphEditorNameCommand");
+hotkey -keyShortcut "~" -name ("");
+hotkey -keyShortcut "n" -alt -sht -name ("ToggleFaceNormalDisplayNameCommand");
+hotkey -keyShortcut "q" -alt -sht -name ("");
+hotkey -keyShortcut "p" -ctl -sht -name ("AddPointsToolNameCommand");
+hotkey -keyShortcut "y" -ctl -sht -name ("DetachCurveNameCommand");
+hotkey -keyShortcut "s" -ctl -alt -sht -name ("CreateSpotLightNameCommand");
+hotkey -keyShortcut "F2" -name ("HighQualityDisplayNameCommand");
+hotkey -keyShortcut "f" -sht -name ("");
+hotkey -keyShortcut "b" -sht -name ("BevelPolygonNameCommand");
+hotkey -keyShortcut "b" -sht -releaseName ("");
+hotkey -keyShortcut "`" -ctl -name ("DeleteNameCommand");
+hotkey -keyShortcut "j" -ctl -sht -name ("DuplicateCurveNameCommand");
+hotkey -keyShortcut "g" -sht -name ("UngroupNameCommand");
+hotkey -keyShortcut "o" -alt -sht -name ("ToggleObjectDetailsNameCommand");
+hotkey -keyShortcut "f" -ctl -sht -name ("unflod_relaxNameCommand");
+hotkey -keyShortcut "b" -ctl -sht -name ("RebuildCurveOptionsNameCommand");
+hotkey -keyShortcut "v" -ctl -alt -sht -name ("CVCurveToolNameCommand");
+hotkey -keyShortcut "t" -name ("ConnectComponentsNameCommand");
+hotkey -keyShortcut "n" -alt -name ("SlideEdgeToolNameCommand");
+hotkey -keyShortcut "z" -alt -sht -name ("look_thorough_selectedNameCommand");
+hotkey -keyShortcut "n" -sht -name ("ReversePolygonNormalsNameCommand");
+hotkey -keyShortcut "q" -sht -releaseName ("");
+hotkey -keyShortcut "q" -sht -name ("SmoothPolygonNameCommand");
+hotkey -keyShortcut "1" -alt -name ("");
+hotkey -keyShortcut "r" -alt -name ("SelectEdgeRingSpNameCommand");
+hotkey -keyShortcut "q" -ctl -name ("PolyMergeNameCommand");
+hotkey -keyShortcut "v" -ctl -sht -name ("uv_3D_cutNameCommand");
+hotkey -keyShortcut "5" -name ("SelectMeshUVShellNameCommand");
+hotkey -keyShortcut "Home" -name ("CenterPivotNameCommand");
+hotkey -keyShortcut "F5" -name ("TextureViewWindowNameCommand");
+hotkey -keyShortcut "d" -ctl -alt -sht -name ("CreateDirectionalLightNameCommand");
+hotkey -keyShortcut "o" -alt -name ("difference_del_hisNameCommand");
+hotkey -keyShortcut "q" -ctl -alt -sht -name ("Vray_Sphere_LightNameCommand");
+hotkey -keyShortcut "i" -ctl -sht -name ("InsertKnotNameCommand");
+hotkey -keyShortcut "F9" -name ("RenderViewWindowNameCommand");
+hotkey -keyShortcut "0" -name ("Select_objects_with_materialNameCommand");
+hotkey -keyShortcut "$" -name ("side_camNameCommand");
+hotkey -keyShortcut "s" -name ("SetKeyNameCommand");
+hotkey -keyShortcut "o" -sht -name ("Transfer_AttributeNameCommand");
+hotkey -keyShortcut "p" -alt -sht -name ("TogglePolyCountNameCommand");
+hotkey -keyShortcut "*" -name ("sample_sceneNameCommand");
+hotkey -keyShortcut "c" -ctl -alt -sht -name ("CreateCameraOnlyNameCommand");
+hotkey -keyShortcut "z" -alt -name ("MovePolygonComponentNameCommand");
+hotkey -keyShortcut "w" -name ("TranslateToolWithSnapMarkingMenuNameCommand");
+hotkey -keyShortcut "F12" -ctl -name ("");
+hotkey -keyShortcut "w" -releaseName ("TranslateToolWithSnapMarkingMenuPopDownNameCommand");
+hotkey -keyShortcut "l" -ctl -alt -sht -name ("CreateLocatorNameCommand");
+hotkey -keyShortcut "3" -ctl -name ("ConvertSelectionToFacesNameCommand");
+hotkey -keyShortcut "n" -ctl -sht -name ("RevolveNameCommand");
+hotkey -keyShortcut "r" -alt -sht -name ("Show_All_Except_CameraNameCommand");
+hotkey -keyShortcut "F10" -name ("RenderGlobalsWindowNameCommand");
+hotkey -keyShortcut "2" -name ("SelectEdgeMaskNameCommand");
+hotkey -keyShortcut "'" -releaseName ("");
+hotkey -keyShortcut "'" -name ("Symmetry_Z_ToggleNameCommand");
+hotkey -keyShortcut "e" -alt -name ("");
+hotkey -keyShortcut "1" -name ("SelectVertexMaskNameCommand");
+hotkey -keyShortcut "a" -alt -sht -name ("");
+hotkey -keyShortcut "F12" -alt -name ("");
+hotkeyCtx -type "Editor" -addClient "shapePanel";
+hotkeyCtx -type "Editor" -addClient "posePanel";
+hotkeyCtx -type "Editor" -addClient "polyTexturePlacementPanel";
+hotkey -keyShortcut "s" -name ("OptimzeUVsNameCommand");
+hotkey -keyShortcut "l" -ctl -name ("") -ctxClient "polyTexturePlacementPanel";
+hotkey -keyShortcut "c" -name ("") -ctxClient "polyTexturePlacementPanel";
+hotkey -keyShortcut "Right" -name ("RotateUVsNameCommand");
+hotkey -keyShortcut "x" -sht -name ("") -ctxClient "polyTexturePlacementPanel";
+hotkey -keyShortcut "z" -name ("") -ctxClient "polyTexturePlacementPanel";
+hotkey -keyShortcut "u" -ctl -name ("") -ctxClient "polyTexturePlacementPanel";
+hotkey -keyShortcut "v" -sht -name ("MoveSewUVsNameCommand");
+hotkey -keyShortcut "t" -name ("UVStraightenNameCommand");
+hotkey -keyShortcut "d" -name ("UnfoldUVNameCommand");
+hotkey -keyShortcut "c" -sht -name ("CutUVsNameCommand");
+hotkey -keyShortcut "l" -name ("LayoutUVNameCommand");
+hotkey -keyShortcut "v" -name ("FlipUVsNameCommand");
+hotkey -keyShortcut "x" -name ("UVOrientShellsNameCommand");
+hotkey -keyShortcut "u" -name ("UnitizeUVsNameCommand");
+hotkey -keyShortcut "t" -sht -name ("StitchTogetherNameCommand");
+hotkeyCtx -type "Editor" -addClient "graphEditor";
+hotkeyCtx -type "Editor" -addClient "nodeEditorPanel";
+hotkeyCtx -type "Editor" -addClient "timeEditorPanel";
+hotkeyCtx -type "Editor" -addClient "outlinerPanel";
+hotkeyCtx -type "Editor" -addClient "hyperShadePanel";
+hotkeyCtx -type "Editor" -addClient "hyperGraphPanel";
+hotkeyCtx -type "Editor" -addClient "profilerPanel";
+hotkeyCtx -type "Tool" -addClient "Unfold3DBrush";
+hotkeyCtx -type "Tool" -addClient "polyCutUV";
+hotkeyCtx -type "Tool" -addClient "SymmetrizeUVBrush";
+hotkeyCtx -type "Tool" -addClient "sculptMeshCache";
+hotkeyCtx -type "Tool" -addClient "texCutContext";
+hotkeyCtx -type "Tool" -addClient "texSculptCacheContext";
+hotkeyCtx -type "Tool" -addClient "xgmIGBrush";

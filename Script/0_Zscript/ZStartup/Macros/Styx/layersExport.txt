@@ -1,0 +1,147 @@
+//ZBRUSH MACRO - Recorded in ZBrush version 4.6
+//Created by Daniel Molnar
+//Contact me: kmolnardaniel@gmail.com
+//www.artstation.com/artist/kmdan
+
+
+
+/************************************************/
+/********Routine to Check that DLL exists********/
+/************************************************/
+// Checks ZBrush and DLL used for file utilities.
+[RoutineDef, CheckSystem,	
+	//check ZBrush version
+	[VarSet,Zvers,[ZBrushInfo,0]]
+	
+	[If,[Val,Zvers*10] >= 40,,		
+		[Note,"\Cff9923  Plugin\Cffffff is not designed for this version of \Cff9923ZBrush\Cffffff.",,3,4737096,,300]
+		[Exit]
+	]	
+	[VarSet,isMac, [ZBrushInfo,6]]	//check Mac or PC
+	// Make sure we have the dll and set its path
+	[If,isMac,
+			[Note,"\Cff9923Note :\Cc0c0c0 The \Cff9923Plugin \CffffffDLL\Cc0c0c0 is not yet implemented for MacOSX."]
+			[Exit]				
+		,		//else WIN
+		[If,[ZBrushInfo,16]==64,
+			[VarSet,dllPath,"ImportLayersData\LayerToolsDLL64.dll"]		
+			,//else 32bit
+			[VarSet,dllPath,"ImportLayersData\LayerToolsDLL32.dll"]			
+		]
+	]
+	[If, [FileExists, [Var,dllPath]],
+//		//check that correct version
+		[VarSet, dllVersion, [FileExecute, [Var,dllPath], Version]]
+		[If, [Val,dllVersion] >= 1.0,//dll version
+			//OK
+			,//else earlier version			
+			[Note,"\Cff9923Note :\Cc0c0c0 The \Cff9923Plugin \CffffffDLL\Cc0c0c0 is an earlier version which does not support this plugin.  Please install correct version."]
+			[Exit]
+		]			
+	, // else no DLL.
+		[Note,"\Cff9923Note :\Cc0c0c0 The \Cff9923Plugin \CffffffDLL\Cc0c0c0 could not be found at the correct location.  Please re-install the plugin, making sure the relevant files and folders are in the \CffffffZStartup/ZPlugs\Cc0c0c0 folder."]
+		[Exit]
+	]	
+]//end routine
+
+[RoutineDef,CheckState,//check for mesh
+	[If,([IExists,Tool:Geometry:SDiv])&&([IExists,Tool:Geometry:Divide]),	
+		[If,[IsEnabled,Transform:Edit],
+			[If,[IGet,Transform:Edit],,
+			[Note,"\Cff9923No Mesh in Edit mode",,2,4737096]
+			[Exit]
+			]
+			,		
+			[Note,"\Cff9923No Mesh in Edit mode",,2,4737096]
+			[Exit]
+		]		
+	,
+		[Note,"\Cff9923Please select a polymesh",,2,4737096]
+		[Exit]
+	]	
+]//end routine
+
+
+
+
+
+[ISubPalette,"ZPlugin:Styx"]
+[ISubPalette,"ZPlugin:Styx:Layer"]
+
+[IButton,"ZPlugin:Styx:Layer:layersExport","Export multiple layers to Maya",
+[IShowActions,0]
+[IConfig,4.6]
+[VarDef,counter,0]
+[VarSet,counter,100]
+[VarDef,layerCount,0]
+[VarDef, layerName, ""]
+[VarDef, layerPath, ""]
+[VarDef,message,""]
+[VarDef, test, "Layer0-1"]
+[VarDef, exportName, "C:\temp\blend\blendshapes.OBJ"]
+[VarDef, deleteCount, 0]
+[VarDef, loopsCount,50]
+
+[IUnPress,Tool:Export:Txr]
+[ISet,Tool:Geometry:SDiv,1]
+
+[Loop, counter,
+
+[IPress,Tool:Layers:SelectUp]
+[VarSet,counter,(counter-1)]
+]
+
+[VarSet,counter,100]
+
+
+[Loop, counter,
+[VarSet,layerName,[IGetTitle,"Tool:Layers:Layer Intensity"]]
+[VarSet,layerPath,[StrMerge,"Tool:Layers:",#layerName]]
+[ISet,layerPath,0]		
+
+[IPress,Tool:Layers:SelectDown]
+[VarSet,counter,(counter-1)]
+]
+
+[VarSet,counter,100]
+
+[Loop, counter,
+
+[IPress,Tool:Layers:SelectUp]
+[VarSet,counter,(counter-1)]
+]
+
+
+
+
+[VarSet,counter,100]
+[Loop,counter, 
+		
+        [VarSet,counter,(counter-1)] 
+		
+		[VarSet,layerName,[IGetTitle,"Tool:Layers:Layer Intensity"]]
+		[VarSet,layerPath,[StrMerge,"Tool:Layers:",#layerName]]
+		[ISet,layerPath,1]		
+		[If, #layerName=#test, [VarSet,counter,0] ]
+		[VarSet, layerCounter, (layerCounter+1)]
+		
+		[VarSet, exportName, [StrMerge,"C:\temp\blend\",#layerName]]
+		[VarSet, exportName, [StrMerge,#exportName,".OBJ"]]
+		
+		
+		[FileNameSetNext, exportName]
+		[IPress,Tool:Export]
+		[ISet,layerPath,0]	
+		[IPress,Tool:Layers:SelectDown]
+		[VarSet,layerName,[IGetTitle,"Tool:Layers:Layer Intensity"]]
+		[VarSet,layerPath,[StrMerge,"Tool:Layers:",#layerName]] 
+		[If, layerName==test, [VarSet,counter,0] ]
+		
+    ]		
+	
+
+
+	
+
+[IPress,Tool:Export:Txr]
+]

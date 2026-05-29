@@ -1,0 +1,12 @@
+//RECORDED ZSCRIPT 2022
+
+[ISubPalette,"ZPlugin:MoveUpFirst"]
+
+[IButton,"ZPlugin:MoveUpFirst:MoveUpFirst","MoveUpFirst",
+
+[IShowActions,0]
+[IConfig,2022]
+
+[IKeyPress,SHIFT,[IPress,Tool:SubTool:MoveUp]]
+
+]

@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MaxHotkeyTransformations Locked="false">
+    <Assign_Hotkey Shortcut="Shift+2" Id="0-59236"/>
+    <Assign_Hotkey Shortcut="Shift+1" Id="0-59232"/>
+    <Assign_Hotkey Shortcut="Space" Id="2077580866-40020"/>
+    <Assign_Hotkey Shortcut="S" Id="2077580866-40066"/>
+    <Assign_Hotkey Shortcut="Home" Id="647394-CenterPivot`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+S" Id="647394-PolyShiftMove`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+F" Id="647394-SwiftLoop`PolyTools"/>
+    <Assign_Hotkey Shortcut="Ctrl+C" Id="647394-EPoly_Collapse`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="B" Id="647394-EPoly_SoftSel_Toggle`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="N" Id="647394-EditSoftSelectionRibbonButton`Ribbon - Modeling"/>
+    <Assign_Hotkey Shortcut="Ctrl+T" Id="647394-EPoly_TargetWeld`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+A" Id="647394-EPoly_Autosmooth`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="Shift+`" Id="647394-NURMSShowCage`Ribbon - Modeling"/>
+    <Assign_Hotkey Shortcut="Alt+D" Id="647394-PolyDrawExtend`PolyTools"/>
+    <Unassign_Hotkey Shortcut="Ctrl+L" Id="2077580866-40020"/>
+    <Unassign_Hotkey Shortcut="Shift+`" Id="0-40067"/>
+    <Unassign_Hotkey Shortcut="Shift+4" Id="0-217"/>
+    <Unassign_Hotkey Shortcut="B" Id="0-40063"/>
+    <Unassign_Hotkey Shortcut="Ctrl+B" Id="0-40205"/>
+    <Unassign_Hotkey Shortcut="N" Id="0-50024"/>
+    <Unassign_Hotkey Shortcut="Shift+P" Id="0-40189"/>
+    <Unassign_Hotkey Shortcut="End" Id="0-50023"/>
+    <Unassign_Hotkey Shortcut="Home" Id="0-50019"/>
+    <Unassign_Hotkey Shortcut="Ctrl+E" Id="0-278"/>
+    <Unassign_Hotkey Shortcut="Shift+S" Id="0-40191"/>
+    <Unassign_Hotkey Shortcut="`" Id="0-40130"/>
+    <Unassign_Hotkey Shortcut="Num+8" Id="0-362"/>
+    <Unassign_Hotkey Shortcut="Shift+A" Id="0-49"/>
+    <Unassign_Hotkey Shortcut="Alt+D" Id="0-40904"/>
+    <Unassign_Hotkey Shortcut="Alt+S" Id="0-40906"/>
+    <Unassign_Hotkey Shortcut="Alt+Shift+S" Id="0-40345"/>
+    <Unassign_Hotkey Shortcut="PgDown" Id="0-40194"/>
+    <Unassign_Hotkey Shortcut="Shift+Q" Id="0-50031"/>
+    <Unassign_Hotkey Shortcut="Alt+E" Id="647394-EPoly_Extrude_Along_Spline`Editable Polygon Object"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Alt+C" Id="647394-EPoly_Collapse`Editable Polygon Object"/>
+    <Unassign_Hotkey Shortcut="Ctrl+C" Id="647394-PhysicalCamera_CreateFromView`Lights and Cameras"/>
+    <Unassign_Hotkey Shortcut="Shift+E" Id="647394-EPoly_FExtrude`Editable Polygon Object"/>
+    <Unassign_Hotkey Shortcut="F12" Description="Transform Type-In Dialog Toggle" Id="0-40093"/>
+    <Assign_Hotkey Shortcut="F12" Description="Hotkey Editor" Id="0-59245"/>
+    <Unassign_Hotkey Shortcut="B" Description="Edit Soft Selection" Id="951718758-40061"/>
+    <Assign_Hotkey Shortcut="B" Description="Soft Selection" Id="951718758-40029"/>
+    <Unassign_Hotkey Shortcut="Shift+B" Description="Soft Selection" Id="951718758-40029"/>
+    <Unassign_Hotkey Shortcut="Shift+B" Description="Soft Selection" Id="2077580866-40239"/>
+    <Assign_Hotkey Shortcut="B" Description="Soft Selection" Id="2077580866-40239"/>
+    <Unassign_Hotkey Shortcut="Shift+B" Description="Soft Selection" Id="888304868-30035"/>
+    <Assign_Hotkey Shortcut="B" Description="Soft Selection" Id="888304868-30035"/>
+    <Assign_Hotkey Shortcut="N" Description="Edit Soft Selection" Id="399778779-40002"/>
+    <Unassign_Hotkey Shortcut="B" Description="Edit Soft Selection" Id="399778779-40002"/>
+    <Assign_Hotkey Shortcut="N" Description="Edit Soft Selection" Id="695602969-40001"/>
+    <Unassign_Hotkey Shortcut="B" Description="Edit Soft Selection" Id="695602969-40001"/>
+    <Unassign_Hotkey Shortcut="B" Description="Edit Soft Selection" Id="679479131-40001"/>
+    <Unassign_Hotkey Shortcut="B" Description="Edit Soft Selection Mode" Id="1250838234-40119"/>
+    <Unassign_Hotkey Shortcut="Shift+B" Description="Use Soft Selection" Id="1250838234-40029"/>
+    <Assign_Hotkey Shortcut="B" Description="Use Soft Selection" Id="1250838234-40029"/>
+    <Unassign_Hotkey Shortcut="Shift+B" Description="Use Soft Selection" Id="369982487-40029"/>
+    <Unassign_Hotkey Shortcut="B" Description="Edit Soft Selection Mode" Id="369982487-41016"/>
+    <Assign_Hotkey Shortcut="B" Description="Use Soft Selection" Id="369982487-40029"/>
+    <Unassign_Hotkey Shortcut="F11" Description="MAXScript Listener" Id="0-40472"/>
+    <Assign_Hotkey Shortcut="F11" Description="Unit Setup" Id="0-40025"/>
+    <Unassign_Hotkey Shortcut="H" Description="Select By Name" Id="0-50029"/>
+    <Unassign_Hotkey Shortcut="Alt+H" Description="Hide Selected" Id="5-2100"/>
+    <Assign_Hotkey Shortcut="H" Description="Hide Selected" Id="5-2100"/>
+    <Unassign_Hotkey Shortcut="Alt+H" Description="Hide Selection" Id="0-223"/>
+    <Assign_Hotkey Shortcut="H" Description="Hide Selected" Id="951718758-40021"/>
+    <Unassign_Hotkey Shortcut="Alt+H" Description="Hide Selected" Id="951718758-40021"/>
+    <Assign_Hotkey Shortcut="Ctrl+F12" Description="SmoothBoolean Repositioner" Id="647394-SB_RepositionFix`KM-3D.COM Tools"/>
+    <Unassign_Hotkey Shortcut="Space" Description="Lock" Id="1261319018-Lock"/>
+    <Unassign_Hotkey Shortcut="Shift+G" Description="Hide Geometry Toggle" Id="0-40190"/>
+    <Unassign_Hotkey Shortcut="Shift+R" Description="Break Selected Vertices" Id="2077580866-40013"/>
+    <Assign_Hotkey Shortcut="Ctrl+B" Description="Break Selected Vertices" Id="2077580866-40013"/>
+    <Assign_Hotkey Shortcut="X" Description="ActiveType" Id="647394-activeType`Terabyte"/>
+    <Assign_Hotkey Shortcut="D" Description="Affect Pivot Only Mode Toggle" Id="647394-PivotMode_Toggle`Tools"/>
+    <Unassign_Hotkey Shortcut="Alt+1" Description="Swift Loop" Id="647394-SwiftLoop`PolyTools"/>
+    <Assign_Hotkey Shortcut="Ctrl+E" Description="Export Selected" Id="0-40373"/>
+    <Unassign_Hotkey Shortcut="F5" Description="Transform Gizmo X Constraint" Id="0-50004"/>
+    <Assign_Hotkey Shortcut="Ctrl+G" Description="Group" Id="0-40140"/>
+    <Assign_Hotkey Shortcut="Shift+G" Description="Ungroup" Id="0-40141"/>
+    <Unassign_Hotkey Shortcut="Q" Description="Smart Select" Id="647394-SmartSelect`Selection"/>
+    <Assign_Hotkey Shortcut="Q" Description="Select Object" Id="0-50027"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Alt+X" Description="Expert Mode Toggle" Id="0-40264"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Shift+C" Description="Chamfer Mode" Id="369982487-40055"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Shift+C" Description="Chamfer Mode" Id="1250838234-40055"/>
+    <Unassign_Hotkey Shortcut="Shift+E" Description="Extrude Mode" Id="1250838234-40017"/>
+    <Unassign_Hotkey Shortcut="Shift+E" Description="Extrude Mode" Id="369982487-40017"/>
+    <Assign_Hotkey Shortcut="Shift+E" Description="Connect Edge Settings" Id="1250838234-40062"/>
+    <Assign_Hotkey Shortcut="Shift+E" Description="Connect Edge Settings" Id="369982487-40062"/>
+    <Unassign_Hotkey Shortcut="F6" Description="Transform Gizmo Y Constraint" Id="0-50006"/>
+    <Assign_Hotkey Shortcut="Alt+L" Description="TV Loop Select" Id="2077580866-40202"/>
+    <Unassign_Hotkey Shortcut="Alt+R" Description="Relax Brush Type Cycle" Id="2077580866-45348"/>
+    <Assign_Hotkey Shortcut="Alt+R" Description="TV Ring Select" Id="2077580866-40199"/>
+    <Unassign_Hotkey Shortcut="F7" Description="Transform Gizmo Z Constraint" Id="0-50007"/>
+    <Unassign_Hotkey Shortcut="F8" Description="Transform Gizmo Plane Constraint Cycle" Id="0-59229"/>
+    <Unassign_Hotkey Shortcut="Ctrl+E" Description="Edit UVW's" Id="2077580866-40005"/>
+    <Assign_Hotkey Shortcut="F5" Description="Edit UVW's" Id="2077580866-40005"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Shift+B" Description="Bevel Mode" Id="1250838234-40013"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+B" Description="Bevel Settings" Id="1250838234-40063"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Shift+B" Description="Bevel Mode" Id="369982487-40013"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+B" Description="Bevel Settings" Id="369982487-40063"/>
+    <Assign_Hotkey Shortcut="L" Description="Pack" Id="2077580866-40074"/>
+    <Assign_Hotkey Shortcut="Alt+R" Description="Select Edge Ring" Id="1250838234-40041"/>
+    <Assign_Hotkey Shortcut="Alt+R" Description="Select Edge Ring" Id="369982487-40041"/>
+    <Unassign_Hotkey Shortcut="Ctrl+1" Description="Add/Edit Parameters... (TV)" Id="647394-TVCustom_Attributes`Track View"/>
+    <Assign_Hotkey Shortcut="Shift+D" Description="Affect Backfacing" Id="1250838234-40019"/>
+    <Unassign_Hotkey Shortcut="Shift+V" Description="Create Animated Sequence File..." Id="0-40033"/>
+    <Unassign_Hotkey Shortcut="F9" Description="Render Last" Id="0-50030"/>
+    <Assign_Hotkey Shortcut="F7" Description="Toggle Scene Explorer" Id="647394-SESceneExplorer`Scene Explorer"/>
+    <Unassign_Hotkey Shortcut="H" Description="Select Sub-Object By Name" Id="888304868-30001"/>
+    <Unassign_Hotkey Shortcut="Shift+H" Description="Hide Helpers Toggle" Id="0-40187"/>
+    <Unassign_Hotkey Shortcut="G" Description="Hide Grids Toggle" Id="0-40077"/>
+    <Assign_Hotkey Shortcut="H" Description="Hide Selection" Id="0-223"/>
+    <Unassign_Hotkey Shortcut="Alt+U" Description="Unhide All" Id="0-277"/>
+    <Assign_Hotkey Shortcut="Shift+H" Description="Unhide All" Id="0-277"/>
+    <Assign_Hotkey Shortcut="Shift+H" Description="Unhide All" Id="369982487-40033"/>
+    <Assign_Hotkey Shortcut="Shift+H" Description="Unhide All" Id="951718758-40033"/>
+    <Assign_Hotkey Shortcut="Shift+H" Description="Unhide All" Id="1250838234-40033"/>
+    <Assign_Hotkey Shortcut="Shift+H" Description="Unhide All" Id="2077580866-40022"/>
+    <Assign_Hotkey Shortcut="G" Description="Show All Grids Toggle" Id="0-340"/>
+    <Assign_Hotkey Shortcut="F2" Description="Shaded Face Toggle" Id="369982487-40073"/>
+    <Assign_Hotkey Shortcut="F2" Description="Shaded Face Toggle" Id="1250838234-40073"/>
+    <Assign_Hotkey Shortcut="I" Description="Align to Edge" Id="2077580866-45309"/>
+    <Assign_Hotkey Shortcut="Right" Description="Rotate +90" Id="2077580866-40255"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Right" Description="Rotate +90" Id="2077580866-40255"/>
+    <Assign_Hotkey Shortcut="Left" Description="Rotate -90" Id="2077580866-40256"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Left" Description="Rotate -90" Id="2077580866-40256"/>
+    <Unassign_Hotkey Shortcut="I" Description="Pan Viewport" Id="0-322"/>
+    <Assign_Hotkey Shortcut="Shift+B" Description=" bridge2" Id="647394-bridge2` bridge2"/>
+    <Unassign_Hotkey Shortcut="Ctrl+PgUp" Description="Grow Selection" Id="1250838234-40037"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Up" Description="Grow Selection" Id="1250838234-40037"/>
+    <Unassign_Hotkey Shortcut="Alt+G" Description="Geometry Selection Visibility Toggle" Id="647394-ProjectioModToggleNodeVisibility`Projection Modifier"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Down" Description="Shrink Selection (Poly)" Id="647394-EPoly_Shrink`Editable Polygon Object"/>
+    <Unassign_Hotkey Shortcut="Ctrl+PgDown" Description="Shrink Selection (Poly)" Id="647394-EPoly_Shrink`Editable Polygon Object"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Shift+S" Description="Save File As" Id="0-40007"/>
+    <Unassign_Hotkey Shortcut="Ctrl+PgUp" Description="Grow Selection (Poly)" Id="647394-EPoly_Grow`Editable Polygon Object"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Up" Description="Grow Selection (Poly)" Id="647394-EPoly_Grow`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+G" Description="Grow Selection (Poly)" Id="647394-EPoly_Grow`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="I" Description="Add a Pop-up Note" Id="647394-AddPopupNote`Pop up Note"/>
+    <Unassign_Hotkey Shortcut="Shift+O" Description="Window / Crossing Toggle" Id="0-202"/>
+    <Assign_Hotkey Shortcut="Shift+O" Description="Group Open" Id="0-40142"/>
+    <Unassign_Hotkey Shortcut="Shift+W" Description="Toggle SteeringWheels" Id="2103320270-0"/>
+    <Unassign_Hotkey Shortcut="Shift+C" Description="Hide Cameras Toggle" Id="0-40185"/>
+    <Assign_Hotkey Shortcut="Shift+C" Description="Group Close" Id="0-40143"/>
+    <Unassign_Hotkey Shortcut="Alt+Shift+1" Description="Refine (Spline)" Id="647394-ESpline_Refine`Editable Spline Object"/>
+    <Unassign_Hotkey Shortcut="R" Description="Smart Scale" Id="647394-SmartScale`Tools"/>
+    <Unassign_Hotkey Shortcut="Num+2" Description="Virtual Viewport Pan Down" Id="0-363"/>
+    <Unassign_Hotkey Shortcut="Num+6" Description="Virtual Viewport Pan Right" Id="0-365"/>
+    <Unassign_Hotkey Shortcut="Num+4" Description="Virtual Viewport Pan Left" Id="0-364"/>
+    <Assign_Hotkey Shortcut="Num+5" Description="Front" Id="647394-vz_F`0_Views+zoom"/>
+    <Assign_Hotkey Shortcut="Num+4" Description="Left" Id="647394-vz_L`0_Views+zoom"/>
+    <Assign_Hotkey Shortcut="Num+6" Description="Right" Id="647394-vz_R`0_Views+zoom"/>
+    <Assign_Hotkey Shortcut="Num+8" Description="Top" Id="647394-vz_T`0_Views+zoom"/>
+    <Assign_Hotkey Shortcut="Num+2" Description="Bottom" Id="647394-vz_Bot`0_Views+zoom"/>
+    <Unassign_Hotkey Shortcut="Y" Description="Smart Place" Id="647394-SmartPlace`Tools"/>
+    <Assign_Hotkey Shortcut="Alt+Shift+Q" Description="Isolate Selection Toggle" Id="0-268"/>
+    <Assign_Hotkey Shortcut="R" Description="Scale" Id="647394-Scale`Tools"/>
+    <Assign_Hotkey Shortcut="Shift+R" Description="Relax Selection Options" Id="647394-RelaxSelectionOptions`Ribbon - Modeling"/>
+    <Unassign_Hotkey Shortcut="Shift+R" Description="Break" Id="369982487-40011"/>
+    <Unassign_Hotkey Shortcut="Shift+R" Description="Break" Id="1250838234-40011"/>
+    <Unassign_Hotkey Shortcut="Shift+R" Description="Break Vertices" Id="951718758-40011"/>
+    <Assign_Hotkey Shortcut="'" Description="Viewport Clipping" Id="0-374"/>
+    <Assign_Hotkey Shortcut="Tab" Description="Create-Modify switcher" Id="647394-CreMod_switcher`0_Niklit Scripts"/>
+    <Assign_Hotkey Shortcut="Num+1" Description="Snap To Face Toggle" Id="1259304063-50061"/>
+    <Assign_Hotkey Shortcut="Num+2" Description="Snap To Face Toggle" Id="1259304063-80006"/>
+    <Unassign_Hotkey Shortcut="Alt+4" Description="PolyShift Move" Id="647394-PolyShiftMove`PolyTools"/>
+    <Unassign_Hotkey Shortcut="Alt+3" Description="Insert Loop" Id="647394-InsertLoop`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+1" Description="PolyShift Move" Id="647394-PolyShiftMove`PolyTools"/>
+    <Unassign_Hotkey Shortcut="Alt+2" Description="Set Flow" Id="647394-SetFlow`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+2" Description="PolyShiftUseSelectedToggle" Id="647394-PolyShiftUseSelectedToggle`Ribbon - Modeling"/>
+    <Unassign_Hotkey Shortcut="Alt+5" Description="Spin Edge" Id="647394-SpinEdge`PolyTools"/>
+    <Assign_Hotkey Shortcut="F9" Description="LayerHideShow" Id="647394-LayerHideShow`0_MS"/>
+    <Unassign_Hotkey Shortcut="Alt+I" Description="Hide Unselected" Id="1250838234-40086"/>
+    <Assign_Hotkey Shortcut="Ctrl+H" Description="Hide Unselected" Id="369982487-40086"/>
+    <Unassign_Hotkey Shortcut="Ctrl+H" Description="Hold" Id="0-40087"/>
+    <Assign_Hotkey Shortcut="Ctrl+H" Description="Hide Unselected" Id="0-281"/>
+    <Assign_Hotkey Shortcut="Alt+U" Description="Unhide Scene Explorer Selection" Id="647394-SEUnhideSelected`Scene Explorer"/>
+    <Assign_Hotkey Shortcut="Shift+D" Description="Affect Pivot" Id="647394-Affect_Pivot`MC Tools"/>
+    <Unassign_Hotkey Shortcut="9" Description="Advanced Lighting Panel" Id="1195574973-102"/>
+    <Assign_Hotkey Shortcut="9" Description="Quick_XView" Id="647394-Quick_XView`Michele71_Tools"/>
+    <Unassign_Hotkey Shortcut="U" Description="Orthographic User View" Id="0-40183"/>
+    <Unassign_Hotkey Shortcut="[" Description="Zoom Viewport In" Id="0-321"/>
+    <Assign_Hotkey Shortcut="[" Description="Z_Exp_Hotkey" Id="647394-Z_Exp_Hotkey`0_Z_ImpExp_Hotkey"/>
+    <Unassign_Hotkey Shortcut="]" Description="Zoom Viewport Out" Id="0-320"/>
+    <Assign_Hotkey Shortcut="]" Description="Z_Imp_Hotkey" Id="647394-Z_Imp_Hotkey`0_Z_ImpExp_Hotkey"/>
+    <Assign_Hotkey Shortcut="Alt+4" Description="PolyDraw Conform" Id="647394-PolyDrawConform`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+5" Description="PolyDraw Conform Relax" Id="647394-PolyDrawConformRelax`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+6" Description="PolyDraw Conform Move" Id="647394-PolyDrawConformMove`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+3" Description="PaintDeform PushPull" Id="647394-PaintDeformPushPull`PolyTools"/>
+    <Assign_Hotkey Shortcut="Shift+Tab" Description="Show Command Panel Toggle" Id="0-408"/>
+    <Assign_Hotkey Shortcut="End" Description="Place Pivot Surface" Id="0-40848"/>
+    <Assign_Hotkey Shortcut="Shift+B" Description=" bridge2" Id="647394-bridge2`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="K" Description="Set Keys" Id="0-40800"/>
+    <Assign_Hotkey Shortcut="U" Description="Align Pivot Basachi" Id="647394-AlignPivotBasachi`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Y" Description="Local_View_Changer" Id="647394-Local_View`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="J" Description=" Edge Distance on/off" Id="647394-SS_EdgeDist`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="K" Description="Soft Selection Initialized" Id="647394-SS_Init`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="F5" Description="UnwrapUVW Editor AutOOpen" Id="647394-UnwrapUVW_Editor_AutOOpen`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Shift+V" Description="Paint Connect" Id="647394-PaintConnect`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+E" Description="Point To Point Selection" Id="369982487-41019"/>
+    <Unassign_Hotkey Shortcut="Alt+E" Description="Show Seams In Viewport" Id="2077580866-40141"/>
+    <Unassign_Hotkey Shortcut="Alt+4" Description="UV Paint Movement" Id="2077580866-45345"/>
+    <Assign_Hotkey Shortcut="Alt+5" Description="Show Seams In Viewport" Id="2077580866-40141"/>
+    <Assign_Hotkey Shortcut="H" Description="Hide Selected" Id="2077580866-40021"/>
+    <Unassign_Hotkey Shortcut="Alt+H" Description="Hide Selected" Id="2077580866-40021"/>
+    <Unassign_Hotkey Shortcut="Alt+U" Description="Unhide All" Id="2077580866-40022"/>
+    <Assign_Hotkey Shortcut="Shift+B" Description=" bridge2" Id="647394-Bridge2`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="]" Description="Z_Imp_Hotkey" Id="647394-Z_Imp_Hotkey`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="[" Description="Z_Exp_Hotkey" Id="647394-Z_Exp_Hotkey`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Shift+S" Description="Stitch" Id="2077580866-40043"/>
+    <Assign_Hotkey Shortcut="Shift+Space" Description="Use Object Filters" Id="427416257-10"/>
+    <Assign_Hotkey Shortcut="Ctrl+B" Description="split_Edges" Id="647394-split_Edges`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Ctrl+Alt+Shift+D" Description="Detach_clone_hotket" Id="647394-Detach_clone_hotket`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Shift+D" Description="Disable Viewport" Id="0-40126"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+D" Description="Detach_hotket" Id="647394-Detach_hotket`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Ctrl+[" Description="Z_Exp_PLY" Id="647394-Z_Exp_PLY_Hotkey`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Ctrl+]" Description="Z_Imp_PLY" Id="647394-Z_Imp_PLY_Hotkey`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="Shift+Y" Description="Redo Viewport Operation" Id="0-40101"/>
+    <Assign_Hotkey Shortcut="Shift+Y" Description="Screen_View_Changer" Id="647394-Screen_View`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+F" Description="symmetry_flip_changer" Id="647394-symmetry_flip_changer`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Shift+S" Description="edge_symmetry" Id="647394-edge_symmetry`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+S" Description="symmetry_changer" Id="647394-symmetry_changer`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="Up" Description="WalkThrough View Mode" Id="647394-WalkThroughToggle`Views"/>
+    <Assign_Hotkey Shortcut="Down" Description="Rotate_down_90" Id="647394-Rotate_down_90`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Left" Description="Rotate_left_90" Id="647394-Rotate_left_90`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Right" Description="Rotate_right_90" Id="647394-Rotate_right_90`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Up" Description="Rotate_up_90" Id="647394-Rotate_up_90`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="Ins" Description="Affect Pivot Only Mode Toggle" Id="647394-PivotMode_Toggle`Tools"/>
+    <Assign_Hotkey Shortcut="V" Description="Select Overlapped Polygons" Id="2077580866-40183"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Shift+N" Description="Selection Lock Toggle" Id="0-59231"/>
+    <Assign_Hotkey Shortcut="F6" Description="OpenSubdiv_Mod" Id="647394-OpenSubdiv_Mod`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="Alt+Shift+D" Description="Attach" Id="1250838234-40010"/>
+    <Unassign_Hotkey Shortcut="Alt+Shift+D" Description="Attach" Id="369982487-40010"/>
+    <Unassign_Hotkey Shortcut="Alt+Shift+D" Description="Attach Mode" Id="951718758-40010"/>
+    <Unassign_Hotkey Shortcut="Ctrl+Shift+A" Description="Attenuate" Id="1909744250-40021"/>
+    <Assign_Hotkey Shortcut="Ctrl+Alt+Shift+A" Description="Attach Mode" Id="951718758-40010"/>
+    <Assign_Hotkey Shortcut="Ctrl+Alt+Shift+A" Description="Attach Mode" Id="647394-AttachMode`Ribbon - Modeling"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+1" Description="Planar Threshold" Id="2077580866-40065"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+1" Description="Select By Angle" Id="647394-SelectByAngle`Ribbon - Modeling"/>
+    <Unassign_Hotkey Shortcut="6" Description="Particle View Toggle" Id="135018554-32771"/>
+    <Assign_Hotkey Shortcut="6" Description="Turbo_Mod" Id="647394-TurboSmooth_Mod`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="6" Description="Turbo_Mod" Id="647394-TurboSmooth_mod`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Shift+N" Description="Normal_mod" Id="647394-Normal_mod`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Ctrl+Alt+Shift+S" Description="symmetry_zero" Id="647394-symmetry_zero`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="F9" Description="Sciprt_Window" Id="647394-Sciprt_Window`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="F8" Description="Layer_Window" Id="647394-Layer_Window`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="M" Description="Material Editor Toggle" Id="0-50048"/>
+    <Assign_Hotkey Shortcut="M" Description="Material_Window" Id="647394-Material_Window`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Shift+F5" Description="Reset_Window" Id="647394-Reset_Window`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="Alt+`" Description="Show End Result" Id="647394-Show_End_Result_Toggle`Modifier Stack"/>
+    <Assign_Hotkey Shortcut="Alt+Shift+1" Description="Align X" Id="647394-AlignX`Ribbon - Modeling"/>
+    <Unassign_Hotkey Shortcut="Alt+Shift+2" Description="Straighten Loops" Id="647394-Straighten_Loops`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+Shift+2" Description="Align Y" Id="647394-AlignY`Ribbon - Modeling"/>
+    <Unassign_Hotkey Shortcut="Alt+Shift+3" Description="Circle Loops" Id="647394-Circle_Loops`PolyTools"/>
+    <Assign_Hotkey Shortcut="Alt+Shift+3" Description="Align Z" Id="647394-AlignZ`Ribbon - Modeling"/>
+    <Assign_Hotkey Shortcut="Alt+Shift+D" Description="PolyDraw PickButton" Id="647394-PolyDrawPickButton`Ribbon - Modeling"/>
+    <Assign_Hotkey Shortcut="Shift+S" Description="Auto_symmetry" Id="647394-Auto_symmetry`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Ctrl+Shift+C" Description="Legacy_Chamfer" Id="647394-Legacy_Chamfer`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Alt+V" Description="UV_CHK" Id="647394-UV_CHK`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Ctrl+1" Description="Convert to Vertex (Poly)" Id="647394-EPoly_Convert_Sel_To_Vertex`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="Ctrl+2" Description="Convert to Edge (Poly)" Id="647394-EPoly_Convert_Sel_To_Edge`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="Ctrl+3" Description="Convert to Face (Poly)" Id="647394-EPoly_Convert_Sel_To_Face`Editable Polygon Object"/>
+    <Assign_Hotkey Shortcut="Shift+A" Description="Attach" Id="1250838234-40010"/>
+    <Assign_Hotkey Shortcut="Shift+A" Description="Attach" Id="369982487-40010"/>
+    <Assign_Hotkey Shortcut="F6" Description="Show Ribbon" Id="60545-26914"/>
+    <Assign_Hotkey Shortcut="Shift+CapsLock" Description="Show Command Panel Toggle" Id="0-408"/>
+    <Assign_Hotkey Shortcut="Tab" Description="Create-Modify switcher" Id="647394-CreMod_switcher`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="`" Description="Sel_Baseobject" Id="647394-Sel_Baseobject`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Space" Description="Show End Result" Id="647394-ShowEndResultToggle`Ribbon - Modeling"/>
+    <Assign_Hotkey Shortcut="Shift+A" Description="Attach_hotket" Id="647394-Attach_hotket`00_My_Custum_Hotkeys"/>
+    <Unassign_Hotkey Shortcut="Shift+L" Description="Hide Lights Toggle" Id="0-40186"/>
+    <Assign_Hotkey Shortcut="Shift+L" Description="createShape" Id="647394-createShape`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="9" Description="TB_Pro" Id="647394-TB_Pro`00_My_Custum_Hotkeys"/>
+    <Assign_Hotkey Shortcut="Shift+Q" Description="collapseTo" Id="647394-collapseTo`00_My_Custum_Hotkeys"/>
+</MaxHotkeyTransformations>

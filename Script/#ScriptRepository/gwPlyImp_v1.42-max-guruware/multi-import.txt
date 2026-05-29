@@ -1,0 +1,20 @@
+how to import multiple ply-files
+
+-------
+create a list of ply-files to import:
+
+use explorer to navigate to a folder containing ply-files
+click in adress bar of eplorer and type "cmd", hit enter
+this should open a cmd window inside  your choosen folder
+now type following:
+   dir /b *.ply > anyName.ply-list (extension has to be "ply-list")
+   this will create a list of all ply-files in current folder
+ or
+   dir /b /s *.ply > anyName.ply-list
+   this will create a list of all ply-fils in current folder incl. all subfolders
+
+in max just choose your *.ply-list file, lots of ply files should be imported
+common materials/maps of multiple ply-files import as instanced materials/maps
+
+01.04.2022
+guruware

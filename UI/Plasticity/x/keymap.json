@@ -1,0 +1,24 @@
+{
+    'orbit-controls': {
+        mouse1: 'orbit:pan',
+        'alt-mouse1': 'orbit:rotate',
+        'ctrl-alt-mouse1': 'orbit:dolly',
+    },
+    'body:not([gizmo])': {
+        'alt-q': 'command:isolate',
+        'shift-v': 'command:split-segment',
+        'shift-s': 'command:mirror',
+        'ctrl-e': 'command:export-obj',
+        'ctrl-alt-shift-s': 'command:raise-degree',
+        i: 'file:import',
+        'ctrl-shift-i': 'command:project',
+    },
+    'body:not([gizmo]) plasticity-viewport': {
+        z: 'viewport:focus',
+    },
+    "body:not([gizmo]) plasticity-viewport, body[gizmo='point-picker'] plasticity-viewport": {
+        f4: 'viewport:toggle-edges',
+        t: 'viewport:navigate:top',
+        f: 'viewport:navigate:front',
+    },
+}
